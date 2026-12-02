@@ -84,7 +84,7 @@ Dependencies
 .. _admin_install_eurooffice:
 
 Euro-Office (optional)
-"""""""""""""""""""""
+""""""""""""""""""""""
 
 Euro-Office applications (Spreadsheet, Document, and Presentation) are not bundled with CryptPad anymore. You can install/update Euro-Office by running the installation script provided:
 
@@ -420,12 +420,13 @@ For further customization, you can follow the :ref:`Instance customization guide
    .. code:: docker
 
       docker build -t cryptpad/cryptpad:local-latest .
+
    Then, change the value of the ``image`` parameter in ``docker-compose.yml`` to ``cryptpad/cryptpad:local-latest``.
 
 .. _admin_install_eurooffice_manually:
 
 Install Euro-Office manually
-~~~~~~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 It is easier to use the :ref:`script <admin_install_eurooffice>` to install Euro-Office. However, it is also possible to install Euro-Office manually.
 

@@ -186,7 +186,7 @@ The way encryption is currently used in CryptPad does not allow syncing with the
 .. _FAQ_OOintegration:
 
 What is the relationship between CryptPad and Euro-Office?
----------------------------------------------------------
+----------------------------------------------------------
 
 The CryptPad :ref:`app_documents`, :ref:`app_presentation` & :ref:`app_sheets` applications are an `Euro-Office Docs <https://github.com/Euro-Office/>`_ integration. However, this only concerns the client-side code, CryptPad does not make use of the Euro-Office Document Server. CryptPad's encrypted collaboration, used for document, presentation & spreadsheets and other applications, is completely different from the encryption system used in parts of upstream Euro-Office. Some of CryptPad's file format conversion tools are based on Euro-Office code, but substantial work has been done to make it run in the browser rather than on the server, therefore avoiding the need to reveal the contents of users' documents when converting.
 
