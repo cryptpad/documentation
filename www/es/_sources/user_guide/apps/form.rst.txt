@@ -58,7 +58,7 @@ Split the form into pages. Only displayed to participants.
 1. In the form editor, use the |plus| **Add** buttons between questions, or the list at the bottom of the form, to add a |cptools form-conditional| **Conditional Section**.
 2. Ensure that there is at least one :ref:`form_Q_choice` or :ref:`form_Q_checkbox` before the section (a hint will be displayed if not). Only questions placed *before* the section will be available to use in the conditions.
 3. Add some content (description text, questions) to the section using the |plus| **Add** button or by dragging questions into the section area.
-4. Set some conditions using the selection menus. AND conditions must all be true together, only of the OR conditions needs to be true.
+4. Set some conditions using the selection menus. AND conditions must all be true together, only one of the OR conditions needs to be true.
 5. In the participant view, the section will only be displayed if the conditions are true.
 
 Question types
