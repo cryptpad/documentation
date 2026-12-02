@@ -63,6 +63,10 @@ Clone the `latest release <https://github.com/cryptpad/cryptpad/releases/latest>
 
    git clone -b 2026.10.2 --depth 1 https://github.com/cryptpad/cryptpad.git cryptpad
 
+.. note::
+
+   Please note that the version number can differ from |release| if the documentation is not up to date.
+
 Move to the newly cloned repository
 
 .. code:: bash
