@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version:  CryptPad\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-05-18 16:39+0100\n"
+"POT-Creation-Date: 2026-12-02 12:18+0100\n"
 "PO-Revision-Date: 2025-04-08 11:06+0000\n"
 "Last-Translator: Mathilde <mathilde@users.noreply.weblate.cryptpad.org>\n"
 "Language: fr\n"
@@ -80,8 +80,8 @@ msgstr "Gestion des documents"
 msgid "Folders"
 msgstr "Dossiers"
 
-#: ../../user_guide/drive.rst:38 ../../user_guide/drive.rst:135
-#: ../../user_guide/drive.rst:161
+#: ../../user_guide/drive.rst:38 ../../user_guide/drive.rst:158
+#: ../../user_guide/drive.rst:184
 msgid ":badge_user:`Logged in users`"
 msgstr ":badge_user:`Utilisateur·ices enregistré·es`"
 
@@ -135,11 +135,66 @@ msgstr ""
 "``Clic droit`` sur le dossier > |share-alt| **Partager**. Le dossier sera"
 " alors converti en :ref:`dossier partagé <shared_folders>`."
 
-#: ../../user_guide/drive.rst:57
+#: ../../user_guide/drive.rst:59
+msgid "Open in"
+msgstr ""
+
+#: ../../user_guide/drive.rst:61
+msgid ""
+"Files uploaded to CryptDrive are stored as static files for secure "
+"storage and sharing. Compatible files can be converted into editable "
+"CryptPad documents with **Open in**:"
+msgstr ""
+
+#: ../../user_guide/drive.rst:63
+msgid "Upload the file to CryptDrive."
+msgstr ""
+
+#: ../../user_guide/drive.rst:64
+#, fuzzy
+msgid "``Right click`` on the file > **Open in** > select the application."
+msgstr "``Clic droit`` sur le dossier > |cptools palette| **Changer la couleur**."
+
+#: ../../user_guide/drive.rst:66
+msgid ""
+"This converts the uploaded file into a collaborative document that can be"
+" edited real-time in the selected CryptPad application."
+msgstr ""
+
+#: ../../user_guide/drive.rst:68
+msgid "**Open in** is available for:"
+msgstr ""
+
+#: ../../user_guide/drive.rst:70
+msgid ":ref:`app_documents`: Microsoft Word ``.docx`` and OpenDocument ``.odt``"
+msgstr ""
+
+#: ../../user_guide/drive.rst:71
+msgid ""
+":ref:`app_presentation`: Microsoft PowerPoint ``.pptx`` and OpenDocument "
+"``.odp``"
+msgstr ""
+
+#: ../../user_guide/drive.rst:72
+msgid ":ref:`app_sheets`: Microsoft Excel ``.xlsx`` and OpenDocument ``.ods``"
+msgstr ""
+
+#: ../../user_guide/drive.rst:73
+msgid ":ref:`app_code`: plain text files"
+msgstr ""
+
+#: ../../user_guide/drive.rst:77
+msgid ""
+"Alternatively, create a blank document and use |file-o| **File** > "
+"|upload| **Import** in the appropriate application. For further details "
+"and known limitations, please see :ref:`faq_import_export`."
+msgstr ""
+
+#: ../../user_guide/drive.rst:80
 msgid "Renaming"
 msgstr "Renommer"
 
-#: ../../user_guide/drive.rst:59
+#: ../../user_guide/drive.rst:82
 msgid ""
 "There are two ways to rename documents on CryptPad. One changes the "
 "document title for all users, the other changes it only in your drive."
@@ -147,7 +202,7 @@ msgstr ""
 "Il y a deux manières de renommer un document dans CryptPad. L'une change "
 "le titre pour tou·tes les utilisateur·ices, l'autre uniquement pour vous."
 
-#: ../../user_guide/drive.rst:61
+#: ../../user_guide/drive.rst:84
 msgid ""
 "To change the title of a documents for all users that have it in their "
 "drive:"
@@ -155,7 +210,7 @@ msgstr ""
 "Pour changer le titre d'un document pour tou·tes les utilisateur·ices qui"
 " ont ce document dans leur drive :"
 
-#: ../../user_guide/drive.rst:63
+#: ../../user_guide/drive.rst:86
 msgid ""
 "``Click`` on the title or the |pencil| button in the toolbar of the "
 "document."
@@ -163,31 +218,31 @@ msgstr ""
 "``Clic`` sur le titre ou sur le bouton |pencil| dans la barre d'outils du"
 " document."
 
-#: ../../user_guide/drive.rst:64
+#: ../../user_guide/drive.rst:87
 msgid "Type the new title."
 msgstr "Entrer le nouveau titre."
 
-#: ../../user_guide/drive.rst:65
+#: ../../user_guide/drive.rst:88
 msgid "Save with the |check| button or :kbd:`Enter` key."
 msgstr "Valider avec le bouton |check| ou la touche :kbd:`Entrée`."
 
-#: ../../user_guide/drive.rst:67
+#: ../../user_guide/drive.rst:90
 msgid "To change the title of a document only in your drive:"
 msgstr "Pour renommer un document uniquement dans votre drive :"
 
-#: ../../user_guide/drive.rst:69
+#: ../../user_guide/drive.rst:92
 msgid "``Right click`` on the document in your drive > |pencil| **Rename**."
 msgstr "``Clic droit`` sur le document dans votre drive > |pencil| **Renommer**."
 
-#: ../../user_guide/drive.rst:70
+#: ../../user_guide/drive.rst:93
 msgid "Type the new name."
 msgstr "Entrer le nouveau titre."
 
-#: ../../user_guide/drive.rst:71
+#: ../../user_guide/drive.rst:94
 msgid "Save with the :kbd:`Enter` key."
 msgstr "Valider avec la touche :kbd:`Entrée`."
 
-#: ../../user_guide/drive.rst:73
+#: ../../user_guide/drive.rst:96
 msgid ""
 "The |flag| icon indicates that the title of a document is different in "
 "your drive than for other users."
@@ -195,15 +250,15 @@ msgstr ""
 "L’icône |flag| indique les documents qui ont été renommés dans votre "
 "drive uniquement."
 
-#: ../../user_guide/drive.rst:78
+#: ../../user_guide/drive.rst:101
 msgid "Deleting"
 msgstr "Supprimer"
 
-#: ../../user_guide/drive.rst:80
+#: ../../user_guide/drive.rst:103
 msgid "There are two ways of deleting a document on CryptPad:"
 msgstr "Il y a deux manières de supprimer un document sur CryptPad :"
 
-#: ../../user_guide/drive.rst:82
+#: ../../user_guide/drive.rst:105
 msgid ""
 "|trash| **Removing** a document means it stops appearing in the drive but"
 " remains in the database. The document remains in the drive of other "
@@ -215,7 +270,7 @@ msgstr ""
 "utilisateur·ices qui l'ont stocké et peut être restauré par "
 "l':ref:`historique <drive_history>`."
 
-#: ../../user_guide/drive.rst:83
+#: ../../user_guide/drive.rst:106
 msgid ""
 "|cptools destroy| **Destroying** a document deletes it from the database "
 "permanently. The document is deleted from all drives that store it, and "
@@ -227,7 +282,7 @@ msgstr ""
 "drives où il est stocké, et il ne peut pas être restauré par "
 "l'historique. :badge_owner:`Propriétaires du document`"
 
-#: ../../user_guide/drive.rst:87
+#: ../../user_guide/drive.rst:110
 msgid ""
 "If a document is not stored in any drive, it is **destroyed** from the "
 "database after 90 days (the length of this delay can be set by the "
@@ -237,25 +292,25 @@ msgstr ""
 "base de données après 90 jours d'inactivité (ce délai peut être réglé par"
 " les administrateur·ices du service)."
 
-#: ../../user_guide/drive.rst:89
+#: ../../user_guide/drive.rst:112
 msgid "To **remove** a document from CryptDrive."
 msgstr "Pour **supprimer** un document dans CryptDrive."
 
-#: ../../user_guide/drive.rst:91
+#: ../../user_guide/drive.rst:114
 msgid "Drag the document from the drive into the |trash| **Trash**."
 msgstr ""
 "Faire glisser le document depuis le drive jusque dans la |trash| "
 "**Corbeille**."
 
-#: ../../user_guide/drive.rst:92
+#: ../../user_guide/drive.rst:115
 msgid "``Right click`` > |trash| **Move to trash**"
 msgstr "``Clic droit`` > |trash| **Déplacer vers la corbeille**"
 
-#: ../../user_guide/drive.rst:93
+#: ../../user_guide/drive.rst:116
 msgid "Select the document and press the :kbd:`Del` key."
 msgstr "Sélectionner le document puis appuyer sur la touche :kbd:`Suppr`."
 
-#: ../../user_guide/drive.rst:95
+#: ../../user_guide/drive.rst:118
 msgid ""
 "To **remove** the document from CryptDrive without storing it in the "
 "trash first:"
@@ -263,15 +318,15 @@ msgstr ""
 "Pour **supprimer** directement un document depuis CryptDrive sans passer "
 "par la corbeille :"
 
-#: ../../user_guide/drive.rst:97
+#: ../../user_guide/drive.rst:120
 msgid "Select the document and press the :kbd:`Shift + Del` keys."
 msgstr "Sélectionner le document puis appuyer sur les touches :kbd:`Maj + Suppr`."
 
-#: ../../user_guide/drive.rst:99
+#: ../../user_guide/drive.rst:122
 msgid "To empty the trash:"
 msgstr "Pour vider la corbeille :"
 
-#: ../../user_guide/drive.rst:101
+#: ../../user_guide/drive.rst:124
 msgid ""
 "``Right click`` on the |trash| **Trash** tab to the left of the drive > "
 "|trash-o| **Empty the trash**."
@@ -279,7 +334,7 @@ msgstr ""
 "``Clic droit`` sur l'onglet |trash| **Corbeille** à gauche du drive > "
 "|trash-o| **Vider la Corbeille**."
 
-#: ../../user_guide/drive.rst:102
+#: ../../user_guide/drive.rst:125
 msgid ""
 "``Click`` on the |trash| **Trash** tab to access the trash > |trash-o| "
 "**Empty the trash**."
@@ -287,7 +342,7 @@ msgstr ""
 "``Clic`` sur l'onglet |trash| **Corbeille** pour accéder à la corbeille >"
 " |trash-o| **Vider la Corbeille**."
 
-#: ../../user_guide/drive.rst:104
+#: ../../user_guide/drive.rst:127
 msgid ""
 "If you are an :ref:`owner <owners>` of some documents in the trash when "
 "you empty it, you are prompted to decide if you want to **remove** or "
@@ -297,11 +352,11 @@ msgstr ""
 "lorsque vous la videz, il vous est demandé si vous souhaitez les "
 "**supprimer** ou les **détruire**."
 
-#: ../../user_guide/drive.rst:106
+#: ../../user_guide/drive.rst:129
 msgid "To **destroy** a document without storing it in the trash first:"
 msgstr "Pour **détruire** un document sans le stocker dans la corbeille :"
 
-#: ../../user_guide/drive.rst:108
+#: ../../user_guide/drive.rst:131
 msgid ""
 "``Right click`` on the document in the drive > |cptools destroy| "
 "**Destroy**. :badge_owner:`Document owners`"
@@ -309,7 +364,7 @@ msgstr ""
 "``Clic droit`` sur le document dans le drive > |cptools destroy| "
 "**Détruire**. :badge_owner:`Propriétaires du document`"
 
-#: ../../user_guide/drive.rst:111
+#: ../../user_guide/drive.rst:134
 msgid ""
 "Once destroyed, documents may still appear in other user's drives. Once a"
 " document has been added to someone's drive, the encrypted nature of "
@@ -324,23 +379,23 @@ msgstr ""
 "dans le drive d'un·e utilisateur·ice s'iel l'avait précédemment stocké. "
 "Le document ne pourra cependant pas être ouvert."
 
-#: ../../user_guide/drive.rst:116
+#: ../../user_guide/drive.rst:139
 msgid "History"
 msgstr "Historique"
 
-#: ../../user_guide/drive.rst:118
+#: ../../user_guide/drive.rst:141
 msgid "The drive history is saved and can be restored if needed. From the drive:"
 msgstr ""
 "L'historique du drive est sauvegardé et peut être restauré en cas de "
 "besoin. Depuis le drive :"
 
-#: ../../user_guide/drive.rst:120
+#: ../../user_guide/drive.rst:143
 msgid ""
 "``Click`` on the |history| history button at the top-right (under the "
 "avatar)."
 msgstr "``Clic`` sur le bouton |history| en haut à droite (sous l'avatar)."
 
-#: ../../user_guide/drive.rst:121
+#: ../../user_guide/drive.rst:144
 msgid ""
 "Use the arrows |fast-backward| |step-backward| and |step-forward| |fast-"
 "forward| to step through the history."
@@ -348,7 +403,7 @@ msgstr ""
 "Utiliser les flèches |fast-backward| |step-backward| et |step-forward| "
 "|fast-forward| pour remonter dans l'historique."
 
-#: ../../user_guide/drive.rst:122
+#: ../../user_guide/drive.rst:145
 msgid ""
 "Restore the displayed version with |check| **Restore**, or exit the "
 "history without restoring with |times| **Close**."
@@ -356,7 +411,7 @@ msgstr ""
 "Restaurer la version affichée avec |check| **Restaurer** ou sortir de "
 "l'historique sans restaurer avec |times| **Fermer**."
 
-#: ../../user_guide/drive.rst:124
+#: ../../user_guide/drive.rst:147
 msgid ""
 "To save storage space CryptDrive history can be deleted in the :ref:`user"
 " settings <user_settings_cryptDrive>`."
@@ -365,7 +420,7 @@ msgstr ""
 "être supprimé dans les :ref:`préférences utilisateur·ice "
 "<user_settings_cryptDrive>`."
 
-#: ../../user_guide/drive.rst:128
+#: ../../user_guide/drive.rst:151
 msgid ""
 ":ref:`Shared folders <shared_folders>` have their own history, separate "
 "from CryptDrive history. Restoring the history of the drive does not "
@@ -378,11 +433,11 @@ msgstr ""
 "dossier partagé peut être restauré ou supprimé sans affecter le reste du "
 "drive."
 
-#: ../../user_guide/drive.rst:133
+#: ../../user_guide/drive.rst:156
 msgid "Tags"
 msgstr "Mots-Clés"
 
-#: ../../user_guide/drive.rst:137
+#: ../../user_guide/drive.rst:160
 msgid ""
 "Group documents in multiple categories by using tags. Your tags are not "
 "visible by other users."
@@ -391,7 +446,7 @@ msgstr ""
 "multiples. Vos mots-clés ne sont pas visibles par d'autres "
 "utilisateur·ices."
 
-#: ../../user_guide/drive.rst:139
+#: ../../user_guide/drive.rst:162
 msgid ""
 "The |hashtag| **Tags** tab in the drive displays all tags in use and "
 "their associated documents."
@@ -399,31 +454,31 @@ msgstr ""
 "L'onglet |hashtag| **Mots-clés** dans le drive permet de voir tous les "
 "mots-clés utilisés et leurs documents associés."
 
-#: ../../user_guide/drive.rst:144
+#: ../../user_guide/drive.rst:167
 msgid "To add or remove tags from a document:"
 msgstr "Pour ajouter ou supprimer des mots-clés à un document :"
 
-#: ../../user_guide/drive.rst:146
+#: ../../user_guide/drive.rst:169
 msgid "From the drive: ``Right click`` on the document > |hashtag| **Tags**."
 msgstr "Dans le drive : ``Clic droit`` sur le document> |hashtag| **Mots-clés**."
 
-#: ../../user_guide/drive.rst:147
+#: ../../user_guide/drive.rst:170
 msgid "From a document: |file-o| **File** > |hashtag| **Tags**."
 msgstr "Dans un document : |file-o| **Fichier** > |hashtag| **Mots-clés**."
 
-#: ../../user_guide/drive.rst:149
+#: ../../user_guide/drive.rst:172
 msgid "To manage tags for multiple documents:"
 msgstr "Pour gérer les mots-clés de plusieurs documents :"
 
-#: ../../user_guide/drive.rst:151
+#: ../../user_guide/drive.rst:174
 msgid "Select the documents with :kbd:`Ctrl` + ``Click`` in CryptDrive."
 msgstr "Sélectionner les documents avec :kbd:`Ctrl` + ``Clic`` dans CryptDrive."
 
-#: ../../user_guide/drive.rst:152
+#: ../../user_guide/drive.rst:175
 msgid "``Right click`` on the documents > |hashtag| **Tags**."
 msgstr "``Clic droit`` sur les documents > |hashtag| **Mots-clés**."
 
-#: ../../user_guide/drive.rst:154
+#: ../../user_guide/drive.rst:177
 msgid ""
 "Only the tags assigned to all the documents are then displayed. Any tags "
 "added and/or removed are applied to all the selected documents."
@@ -432,11 +487,11 @@ msgstr ""
 "alors affichés. Les ajouts et/ou suppressions de mots-clés sont "
 "appliquées à toute la sélection."
 
-#: ../../user_guide/drive.rst:159
+#: ../../user_guide/drive.rst:182
 msgid "Templates"
 msgstr "Modèles"
 
-#: ../../user_guide/drive.rst:163
+#: ../../user_guide/drive.rst:186
 msgid ""
 "Templates provide reusable starting points to create documents of a "
 "similar structure, for example invoices, letterheads, reports, and so on."
@@ -444,23 +499,23 @@ msgstr ""
 "Les modèles sont des gabarits réutilisables pour créer des documents de "
 "même type, par exemple facture, papier à lettre, rapport, etc."
 
-#: ../../user_guide/drive.rst:165
+#: ../../user_guide/drive.rst:188
 msgid "To create a template:"
 msgstr "Créer un modèle :"
 
-#: ../../user_guide/drive.rst:167
+#: ../../user_guide/drive.rst:190
 msgid "Select the |cptools template| **Templates** tab in the drive."
 msgstr "Sélectionner l'onglet |cptools template| **Modèles** dans le drive."
 
-#: ../../user_guide/drive.rst:168
+#: ../../user_guide/drive.rst:191
 msgid "|plus| **New** in the toolbar."
 msgstr "|plus| **Nouveau pad** dans la barre d'outils."
 
-#: ../../user_guide/drive.rst:170 ../../user_guide/drive.rst:174
+#: ../../user_guide/drive.rst:193 ../../user_guide/drive.rst:197
 msgid "or"
 msgstr "ou"
 
-#: ../../user_guide/drive.rst:172
+#: ../../user_guide/drive.rst:195
 msgid ""
 "In an existing document: |file-o| **File** > |bookmark| **Save as "
 "template**."
@@ -468,27 +523,27 @@ msgstr ""
 "Dans un document existant : |file-o| **Ficher** > |bookmark| "
 "**Sauvegarder en tant que modèle**."
 
-#: ../../user_guide/drive.rst:176
+#: ../../user_guide/drive.rst:199
 msgid "Create a :ref:`new document <new_document>`."
 msgstr "Créer un :ref:`nouveau document <new_document>`."
 
-#: ../../user_guide/drive.rst:177
+#: ../../user_guide/drive.rst:200
 msgid "On the creation screen select |cptools new-template| **New template**."
 msgstr ""
 "Sur l'écran de création sélectionner |cptools new-template| **Nouveau "
 "modèle**."
 
-#: ../../user_guide/drive.rst:179
+#: ../../user_guide/drive.rst:202
 msgid "To use a template:"
 msgstr "Utiliser un modèle :"
 
-#: ../../user_guide/drive.rst:181
+#: ../../user_guide/drive.rst:204
 msgid "Select the template when creating a :ref:`new document <new_document>`."
 msgstr ""
 "Sélectionner le modèle lors de la création d'un :ref:`nouveau document "
 "<new_document>`."
 
-#: ../../user_guide/drive.rst:182
+#: ../../user_guide/drive.rst:205
 msgid ""
 "In an existing document: |file-o| **File** > |upload| **Import a "
 "template**. Please note: this option **replaces** the contents of the "
@@ -498,35 +553,35 @@ msgstr ""
 "modèle**. Attention cette option **remplace** le contenu du document avec"
 " celui du modèle."
 
-#: ../../user_guide/drive.rst:185
+#: ../../user_guide/drive.rst:208
 msgid "Storage quota"
 msgstr ""
 
-#: ../../user_guide/drive.rst:187
+#: ../../user_guide/drive.rst:210
 msgid ""
 "When reaching the storage limit, you can still edit existing documents "
 "but you cannot create new ones."
 msgstr ""
 
-#: ../../user_guide/drive.rst:189
+#: ../../user_guide/drive.rst:212
 msgid "To reclaim storage space you can clear:"
 msgstr ""
 
-#: ../../user_guide/drive.rst:191
+#: ../../user_guide/drive.rst:214
 msgid "The :ref:`drive history <drive_history>`"
 msgstr ""
 
-#: ../../user_guide/drive.rst:192
+#: ../../user_guide/drive.rst:215
 msgid "Documents history, from their :ref:`properties <document_properties>`"
 msgstr ""
 
-#: ../../user_guide/drive.rst:194
+#: ../../user_guide/drive.rst:217
 msgid ""
 "If necessary, an administrator can easily raise the storage limit of a "
 "specific account."
 msgstr ""
 
-#: ../../user_guide/drive.rst:198
+#: ../../user_guide/drive.rst:221
 msgid "Some CryptPad instances offer paid plans with more storage space."
 msgstr ""
 
