@@ -69,12 +69,6 @@ Move to the newly cloned repository
 
    cd cryptpad
 
-Switch to the latest published tag
-
-.. code:: bash
-
-   git checkout 2026.10.2
-
 Dependencies
 """"""""""""
 
