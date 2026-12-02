@@ -57,11 +57,11 @@ Recommended
 
    The development team recommends creating a dedicated user to install and run CryptPad in production rather than using the root user.
 
-Clone the CryptPad repository
+Clone the `latest release <https://github.com/cryptpad/cryptpad/releases/latest>`__ of the CryptPad repository
 
 .. code:: bash
 
-   git clone -b 2026.10.0 --depth 1 https://github.com/cryptpad/cryptpad.git cryptpad
+   git clone -b 2026.10.2 --depth 1 https://github.com/cryptpad/cryptpad.git cryptpad
 
 Move to the newly cloned repository
 
@@ -73,7 +73,7 @@ Switch to the latest published tag
 
 .. code:: bash
 
-   git checkout 2026.10.0
+   git checkout 2026.10.2
 
 Dependencies
 """"""""""""
