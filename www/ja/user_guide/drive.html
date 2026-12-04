@@ -9,7 +9,7 @@
 
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   
-  <title>CryptDrive &mdash; CryptPad 2026.5.0 ドキュメント</title>
+  <title>CryptDrive &mdash; CryptPad 2026.10.2 ドキュメント</title>
   
 
   
@@ -60,7 +60,7 @@
             <a href="../index.html" class="icon icon-home">
               <img src="../_static/images/CryptPad_docs_logo.svg" class="logo" alt="Logo"/>
               <div class="icon-title">CryptPad</div>
-              <span class="release">Documentation 2026.5.0</span>
+              <span class="release">Documentation 2026.10.2</span>
             </a>
             
 <div role="search">
@@ -160,6 +160,7 @@
 <li class="toctree-l3"><a class="reference internal" href="#display">表示</a></li>
 <li class="toctree-l3"><a class="reference internal" href="#managing-documents">ドキュメントの管理</a><ul>
 <li class="toctree-l4"><a class="reference internal" href="#folders">フォルダー</a></li>
+<li class="toctree-l4"><a class="reference internal" href="#open-in">Open in</a></li>
 <li class="toctree-l4"><a class="reference internal" href="#renaming">名前の変更</a></li>
 <li class="toctree-l4"><a class="reference internal" href="#deleting">削除</a></li>
 </ul>
@@ -308,6 +309,7 @@
 </li>
 <li class="toctree-l3"><a class="reference internal" href="apps/diagram.html">ダイアグラム</a><ul>
 <li class="toctree-l4"><a class="reference internal" href="apps/diagram.html#documentation">ドキュメンテーション</a></li>
+<li class="toctree-l4"><a class="reference internal" href="apps/diagram.html#themes">Themes</a></li>
 <li class="toctree-l4"><a class="reference internal" href="apps/diagram.html#toolbars">ツールバー</a></li>
 <li class="toctree-l4"><a class="reference internal" href="apps/diagram.html#import-export">インポート/エクスポート</a><ul>
 <li class="toctree-l5"><a class="reference internal" href="apps/diagram.html#cryptpad-toolbar">CryptPad toolbar</a></li>
@@ -354,7 +356,7 @@
 <li class="toctree-l3"><a class="reference internal" href="../admin_guide/installation.html#install-cryptpad">Install Cryptpad</a><ul>
 <li class="toctree-l4"><a class="reference internal" href="../admin_guide/installation.html#recommended">Recommended</a><ul>
 <li class="toctree-l5"><a class="reference internal" href="../admin_guide/installation.html#dependencies">Dependencies</a></li>
-<li class="toctree-l5"><a class="reference internal" href="../admin_guide/installation.html#onlyoffice-optional">OnlyOffice (optional)</a></li>
+<li class="toctree-l5"><a class="reference internal" href="../admin_guide/installation.html#euro-office-optional">Euro-Office (optional)</a></li>
 <li class="toctree-l5"><a class="reference internal" href="../admin_guide/installation.html#configuration">Configuration</a></li>
 <li class="toctree-l5"><a class="reference internal" href="../admin_guide/installation.html#daemonization">Daemonization</a></li>
 <li class="toctree-l5"><a class="reference internal" href="../admin_guide/installation.html#systemd">Systemd</a></li>
@@ -362,7 +364,7 @@
 </ul>
 </li>
 <li class="toctree-l4"><a class="reference internal" href="../admin_guide/installation.html#docker">Docker</a></li>
-<li class="toctree-l4"><a class="reference internal" href="../admin_guide/installation.html#install-onlyoffice-manually">Install OnlyOffice manually</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../admin_guide/installation.html#install-euro-office-manually">Install Euro-Office manually</a></li>
 </ul>
 </li>
 <li class="toctree-l3"><a class="reference internal" href="../admin_guide/installation.html#admin-domain-config">Domains</a></li>
@@ -372,7 +374,7 @@
 <li class="toctree-l4"><a class="reference internal" href="../admin_guide/installation.html#add-other-administrators">Add other administrators</a></li>
 <li class="toctree-l4"><a class="reference internal" href="../admin_guide/installation.html#configure-support-help-desk">Configure support help-desk</a></li>
 <li class="toctree-l4"><a class="reference internal" href="../admin_guide/installation.html#build-static-pages-open-graph-metadata">Build static pages &amp; Open Graph metadata</a></li>
-<li class="toctree-l4"><a class="reference internal" href="../admin_guide/installation.html#change-the-servers-cryptography-library-optional">Change the server’s cryptography library (optional)</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../admin_guide/installation.html#change-the-servers-cryptography-library-deprecated">Change the server’s cryptography library (deprecated)</a></li>
 <li class="toctree-l4"><a class="reference internal" href="../admin_guide/installation.html#diagnostics">Diagnostics</a></li>
 <li class="toctree-l4"><a class="reference internal" href="../admin_guide/installation.html#support">Support</a></li>
 </ul>
@@ -646,7 +648,7 @@
 </ul>
 </li>
 <li class="toctree-l2"><a class="reference internal" href="../FAQ.html#can-cryptpad-sync-documents-to-my-local-filesystem">CryptPadはドキュメントをローカルのファイルシステムに同期できますか？</a></li>
-<li class="toctree-l2"><a class="reference internal" href="../FAQ.html#what-is-the-relationship-between-cryptpad-and-onlyoffice">CryptPadとOnlyOfficeの関係性は何ですか？</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../FAQ.html#what-is-the-relationship-between-cryptpad-and-euro-office">What is the relationship between CryptPad and Euro-Office?</a></li>
 <li class="toctree-l2"><a class="reference internal" href="../FAQ.html#how-secure-is-cryptpad">CryptPadはどの程度安全ですか？</a></li>
 <li class="toctree-l2"><a class="reference internal" href="../FAQ.html#faq-for-cryptpad-fr">cryptpad.frに関するよくある質問</a><ul>
 <li class="toctree-l3"><a class="reference internal" href="../FAQ.html#can-i-pay-for-my-subscription-without-a-card">カード以外で定額利用の支払いはできますか？</a></li>
@@ -764,16 +766,16 @@
 <span id="drive-display"></span><h2>表示<a class="headerlink" href="#display" title="この見出しへのパーマリンク">¶</a></h2>
 <p>ドライブのドキュメントは <i data-lucide='list'></i> リストまたは <i data-lucide='layout-grid'></i> グリッドで表示できます。表示を切り替える際は、ドライブのツールバーの右（アバターの下）にあるボタンを使ってください。</p>
 <p>グリッドモードでは、ドキュメントのサムネイルを表示するよう設定できます。これは<a class="reference internal" href="user_account.html#user-settings-cryptdrive"><span class="std std-ref">ユーザー設定</span></a>で有効にできます。</p>
-<figure class="align-default" id="id5">
+<figure class="align-default" id="id6">
 <img alt="../_images/drive-grid.png" class="screenshot" src="../_images/drive-grid.png" />
 <figcaption>
-<p><span class="caption-text">CryptDriveのグリッド表示。</span><a class="headerlink" href="#id5" title="この画像へのパーマリンク">¶</a></p>
+<p><span class="caption-text">CryptDriveのグリッド表示。</span><a class="headerlink" href="#id6" title="この画像へのパーマリンク">¶</a></p>
 </figcaption>
 </figure>
-<figure class="align-default" id="id6">
+<figure class="align-default" id="id7">
 <img alt="../_images/drive-list.png" class="screenshot" src="../_images/drive-list.png" />
 <figcaption>
-<p><span class="caption-text">CryptDriveの一覧表示。</span><a class="headerlink" href="#id6" title="この画像へのパーマリンク">¶</a></p>
+<p><span class="caption-text">CryptDriveの一覧表示。</span><a class="headerlink" href="#id7" title="この画像へのパーマリンク">¶</a></p>
 </figcaption>
 </figure>
 </section>
@@ -798,6 +800,26 @@
 <li><p>フォルダーを <code class="docutils literal notranslate"><span class="pre">右クリック</span></code> &gt; <i data-lucide='share2'></i> <strong>共有</strong>。フォルダーは<a class="reference internal" href="share_and_access.html#shared-folders"><span class="std std-ref">共有フォルダー</span></a>に変換されます。</p></li>
 </ul>
 </section>
+<section id="open-in">
+<span id="id2"></span><h3>Open in<a class="headerlink" href="#open-in" title="この見出しへのパーマリンク">¶</a></h3>
+<p>Files uploaded to CryptDrive are stored as static files for secure storage and sharing. Compatible files can be converted into editable CryptPad documents with <strong>Open in</strong>:</p>
+<ol class="arabic simple">
+<li><p>Upload the file to CryptDrive.</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">Right</span> <span class="pre">click</span></code> on the file &gt; <strong>Open in</strong> &gt; select the application.</p></li>
+</ol>
+<p>This converts the uploaded file into a collaborative document that can be edited real-time in the selected CryptPad application.</p>
+<p><strong>Open in</strong> is available for:</p>
+<ul class="simple">
+<li><p><a class="reference internal" href="apps/document.html#app-documents"><span class="std std-ref">Document</span></a>: Microsoft Word <code class="docutils literal notranslate"><span class="pre">.docx</span></code> and OpenDocument <code class="docutils literal notranslate"><span class="pre">.odt</span></code></p></li>
+<li><p><a class="reference internal" href="apps/presentation.html#app-presentation"><span class="std std-ref">Presentation</span></a>: Microsoft PowerPoint <code class="docutils literal notranslate"><span class="pre">.pptx</span></code> and OpenDocument <code class="docutils literal notranslate"><span class="pre">.odp</span></code></p></li>
+<li><p><a class="reference internal" href="apps/sheets.html#app-sheets"><span class="std std-ref">スプレッドシート</span></a>: Microsoft Excel <code class="docutils literal notranslate"><span class="pre">.xlsx</span></code> and OpenDocument <code class="docutils literal notranslate"><span class="pre">.ods</span></code></p></li>
+<li><p><a class="reference internal" href="apps/code.html#app-code"><span class="std std-ref">コード / マークダウン</span></a>: plain text files</p></li>
+</ul>
+<div class="admonition note">
+<p class="admonition-title">注釈</p>
+<p>Alternatively, create a blank document and use <i data-lucide='file'></i> <strong>File</strong> &gt; <i data-lucide='upload'></i> <strong>Import</strong> in the appropriate application. For further details and known limitations, please see <a class="reference internal" href="../FAQ.html#faq-import-export"><span class="std std-ref">How to import/export to/from another platform?</span></a>.</p>
+</div>
+</section>
 <section id="renaming">
 <h3>名前の変更<a class="headerlink" href="#renaming" title="この見出しへのパーマリンク">¶</a></h3>
 <p>CryptPadでドキュメントの名前を変更するには2つの方法があります。1つは全てのユーザーに対してドキュメントのタイトルを変更すること、もう1つはあなたのドライブでのみ変更することです。</p>
@@ -816,7 +838,7 @@
 <p><i data-lucide='flag'></i> のアイコンは、ドキュメントのタイトルがあなたのドライブと他のユーザーのドライブとの間で異なっていることを示しています。</p>
 </section>
 <section id="deleting">
-<span id="id2"></span><h3>削除<a class="headerlink" href="#deleting" title="この見出しへのパーマリンク">¶</a></h3>
+<span id="id3"></span><h3>削除<a class="headerlink" href="#deleting" title="この見出しへのパーマリンク">¶</a></h3>
 <p>CryptPadでドキュメントを削除するには2つの方法があります。</p>
 <ul class="simple">
 <li><p><i data-lucide='trash2'></i> ドキュメントを<strong>削除</strong>すると、ドキュメントはドライブには表示されなくなりますが、データベースには残っています。ドキュメントは、それを保存した他のユーザーのドライブには残ります。ドキュメントは<a class="reference internal" href="#drive-history"><span class="std std-ref">履歴</span></a>を使えば復元することができます。</p></li>
@@ -867,7 +889,7 @@
 </div>
 </section>
 <section id="tags">
-<span id="id3"></span><h2>タグ<a class="headerlink" href="#tags" title="この見出しへのパーマリンク">¶</a></h2>
+<span id="id4"></span><h2>タグ<a class="headerlink" href="#tags" title="この見出しへのパーマリンク">¶</a></h2>
 <p><span class="badge-user" data-icon="user"><i data-lucide="user"></i> ログイン済ユーザー</span></p>
 <p>タグを使えば、ドキュメントを複数のカテゴリーにまとめることができます。設定したタグは他のユーザーには表示されません。</p>
 <p>ドライブの <i data-lucide='hash'></i> <strong>タグ</strong>のタブでは、使用中の全てのタグと、タグ付けされたドキュメントが表示されます。</p>
@@ -885,7 +907,7 @@
 <p>その後、全てのドキュメントに付けられているタグだけが表示されます。タグを追加、削除すると、選択した全てのドキュメントに適用されます。</p>
 </section>
 <section id="templates">
-<span id="id4"></span><h2>テンプレート<a class="headerlink" href="#templates" title="この見出しへのパーマリンク">¶</a></h2>
+<span id="id5"></span><h2>テンプレート<a class="headerlink" href="#templates" title="この見出しへのパーマリンク">¶</a></h2>
 <p><span class="badge-user" data-icon="user"><i data-lucide="user"></i> ログイン済ユーザー</span></p>
 <p>テンプレートは、請求書やレターヘッド、報告書など、基本的な構造を共有している文書を作成する際のひな型として利用することができます。</p>
 <p>テンプレートを作成するには、</p>
@@ -969,7 +991,7 @@
     <script type="text/javascript">
         var DOCUMENTATION_OPTIONS = {
             URL_ROOT:'../',
-            VERSION:'2026.5.0',
+            VERSION:'2026.10.2',
             LANGUAGE:'ja',
             COLLAPSE_INDEX:false,
             FILE_SUFFIX:'.html',

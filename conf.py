@@ -27,7 +27,7 @@ copyright = '2026, CryptPad Team'
 author = 'CryptPad Team'
 
 # The full version, including alpha/beta/rc tags
-release = '2026.5.0'
+release = '2026.10.2'
 
 # -- General configuration ---------------------------------------------------
 

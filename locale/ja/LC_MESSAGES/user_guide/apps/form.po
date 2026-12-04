@@ -5,21 +5,20 @@
 #
 msgid ""
 msgstr ""
-"Project-Id-Version: CryptPad\n"
+"Project-Id-Version:  CryptPad\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2024-10-18 15:07+0100\n"
+"POT-Creation-Date: 2026-12-02 12:56+0100\n"
 "PO-Revision-Date: 2025-03-23 13:02+0000\n"
 "Last-Translator: Suguru Hirahara "
 "<shirahara@users.noreply.weblate.cryptpad.org>\n"
-"Language-Team: Japanese <https://weblate.cryptpad.org/projects/user-guide/"
-"application-form/ja/>\n"
 "Language: ja\n"
+"Language-Team: Japanese <https://weblate.cryptpad.org/projects/user-guide"
+"/application-form/ja/>\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=utf-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"Plural-Forms: nplurals=1; plural=0;\n"
-"X-Generator: Weblate 5.10.3\n"
-"Generated-By: Babel 2.11.0\n"
+"Generated-By: Babel 2.17.0\n"
 
 #: ../../user_guide/apps/form.rst:4
 msgid "Form"
@@ -171,9 +170,10 @@ msgid ""
 msgstr "|plus| **追加**\\ ボタンを使ったりセクションの領域に質問をドラッグしたりして、説明文や設問などの内容を追加してください。"
 
 #: ../../user_guide/apps/form.rst:61
+#, fuzzy
 msgid ""
 "Set some conditions using the selection menus. AND conditions must all be"
-" true together, only of the OR conditions needs to be true."
+" true together, only one of the OR conditions needs to be true."
 msgstr "選択用メニューを使って条件を設定してください。「かつ」の条件は全て満たされていなければならず、「または」の条件はどれかが満たされていれば十分です。"
 
 #: ../../user_guide/apps/form.rst:62
@@ -239,7 +239,8 @@ msgstr "|plus| **選択肢を追加**\\ のボタン"
 
 #: ../../user_guide/apps/form.rst:99 ../../user_guide/apps/form.rst:129
 #: ../../user_guide/apps/form.rst:152 ../../user_guide/apps/form.rst:169
-msgid "Grab the |ellipsis-v| |ellipsis-v| handle and drag to re-order options"
+#, fuzzy
+msgid "Grab the |icon grip-horizontal| handle and drag to re-order options"
 msgstr "|ellipsis-v| |ellipsis-v| をつかんでドラッグすると、選択肢を並び替えられます"
 
 #: ../../user_guide/apps/form.rst:100 ../../user_guide/apps/form.rst:130
@@ -260,8 +261,9 @@ msgid "|plus| **Add option** and |plus| **Add item** buttons"
 msgstr "|plus| **選択肢を追加**\\ と |plus| **項目を追加**\\ のボタン"
 
 #: ../../user_guide/apps/form.rst:110 ../../user_guide/apps/form.rst:141
+#, fuzzy
 msgid ""
-"Grab the |ellipsis-v| |ellipsis-v| handle and drag to re-order items and "
+"Grab the |icon grip-horizontal| handle and drag to re-order items and "
 "options"
 msgstr "|ellipsis-v| |ellipsis-v| をつかんでドラッグすると、項目や選択肢を並び替えられます"
 
@@ -435,98 +437,106 @@ msgid ""
 "respond anonymously."
 msgstr "許可：登録していないユーザーも回答できます。ログイン済のユーザーは匿名による回答を選択できます。"
 
-#: ../../user_guide/apps/form.rst:215
+#: ../../user_guide/apps/form.rst:217
 msgid "Editing after submission"
 msgstr "送信後の編集"
 
-#: ../../user_guide/apps/form.rst:219
+#: ../../user_guide/apps/form.rst:221
 msgid ""
 "One time only: participants can answer the form only one time and can't "
 "modify or delete their responses after submitting them."
 msgstr "一回のみ：参加者はフォームに一度のみ回答できます。送信後に回答を編集したり削除したりすることはできません。"
 
-#: ../../user_guide/apps/form.rst:220
+#: ../../user_guide/apps/form.rst:222
 msgid ""
 "One time and edit/delete: participants can answer the form only one time "
 "but are allowed modify or delete their responses after submitting them."
 msgstr "一回のみ（編集、削除を許可）：参加者はフォームに一度だけ回答できますが、送信後に回答を編集したり削除したりすることができます。"
 
-#: ../../user_guide/apps/form.rst:221
+#: ../../user_guide/apps/form.rst:223
 msgid ""
 "Multiple times: participants can answer the form multiple times but can't"
 " modify or delete their responses after submitting them."
 msgstr "複数回：参加者はフォームに何度も回答できます。送信後に回答を編集したり削除したりすることはできません。"
 
-#: ../../user_guide/apps/form.rst:222
+#: ../../user_guide/apps/form.rst:224
 msgid ""
 "Multiple times and edit/delete: participants can answer the form multiple"
 " times and are allowed to modify or delete their responses after "
 "submitting them."
 msgstr "複数回（編集、削除を許可）：参加者はフォームに何度も回答できます。送信後に回答を編集したり削除したりすることができます。"
 
-#: ../../user_guide/apps/form.rst:225
+#: ../../user_guide/apps/form.rst:227
 msgid ""
 "Please note that if Guest Access is allowed, unregistered users can still"
 " answer multiple times a \"One time only\" form if they open it on a web "
 "browser private window, or wipe the browser cookies, etc."
 msgstr "ゲストによるアクセスが許可されている場合、ブラウザーのプライベートウィンドウでフォームを開いたり、ブラウザーのクッキーを削除したりすると、未登録のユーザーは\"一回のみ\"のフォームに何度も回答することができます。"
 
-#: ../../user_guide/apps/form.rst:228
+#: ../../user_guide/apps/form.rst:230
 msgid "Publish Responses"
 msgstr "回答を公開"
 
-#: ../../user_guide/apps/form.rst:230
+#: ../../user_guide/apps/form.rst:232
 msgid ""
 "Allows participants who submit the form to view responses. Once enabled, "
 "this setting publishes all past and future responses."
 msgstr "フォームに回答を送信した参加者に、結果の閲覧を許可。一度許可すると、これまで登録された回答も、今後登録される回答もともに公開されます。"
 
-#: ../../user_guide/apps/form.rst:234
+#: ../../user_guide/apps/form.rst:236
 msgid "Once responses are made public they cannot be made private again."
 msgstr "いったん回答が公開されると、非公開に戻すことはできません。"
 
-#: ../../user_guide/apps/form.rst:237
+#: ../../user_guide/apps/form.rst:239
 msgid "Submit message"
 msgstr "メッセージを送信"
 
-#: ../../user_guide/apps/form.rst:239
+#: ../../user_guide/apps/form.rst:241
 msgid "Add a custom message to be displayed after participants submit the form."
 msgstr "参加者がフォームを送信した後で表示されるユーザー定義のメッセージを追加できます。"
 
-#: ../../user_guide/apps/form.rst:242
+#: ../../user_guide/apps/form.rst:244
 msgid "Color theme"
 msgstr "テーマ色"
 
-#: ../../user_guide/apps/form.rst:244
+#: ../../user_guide/apps/form.rst:246
 msgid "Choose the background and highlight color for the form."
 msgstr "フォームの背景色と強調用の色を選択できます。"
 
-#: ../../user_guide/apps/form.rst:247
+#: ../../user_guide/apps/form.rst:249
 msgid "Responses"
 msgstr "回答"
 
-#: ../../user_guide/apps/form.rst:249
+#: ../../user_guide/apps/form.rst:251
 msgid ""
 "Notifications for new responses are sent to the form *owner* through the "
 "integrated notifications."
-msgstr "新しい回答に関する通知は、統合された通知からフォームの\\ *所有者*\\ "
-"に送信されます。"
+msgstr "新しい回答に関する通知は、統合された通知からフォームの\\ *所有者*\\ に送信されます。"
 
-#: ../../user_guide/apps/form.rst:252
+#: ../../user_guide/apps/form.rst:255
+msgid ""
+"Please note that only the original :ref:`owner <owners>` of the form can "
+"delete responses. Users added as co-owners can view responses but cannot "
+"delete them. Participants may still modify or delete their own responses "
+"if allowed by the :ref:`Editing after submission "
+"<form_editing_after_submission>` setting."
+msgstr ""
+
+#: ../../user_guide/apps/form.rst:258
 msgid "Advanced use-cases"
 msgstr "高度な使用事例"
 
-#: ../../user_guide/apps/form.rst:255
+#: ../../user_guide/apps/form.rst:261
 msgid "Anonymous responses with access list"
 msgstr "アクセスリストを使った匿名の回答"
 
-#: ../../user_guide/apps/form.rst:257
+#: ../../user_guide/apps/form.rst:263
 msgid ""
 "To conduct an anonymous survey with a known group of users, the anonymous"
 " answers feature can be combined with an :ref:`access_list`."
 msgstr "匿名の回答の機能と\\ :ref:`access_list`\\ を使うと、既知のユーザーのグループを対象に匿名のアンケートを行うことができます。"
 
-#: ../../user_guide/apps/form.rst:259
+#: ../../user_guide/apps/form.rst:265
 msgid ""
 "To access the form, participants need to be logged in to an account that "
 "is on the access list (either directly or through a :ref:`team <teams>` "
@@ -535,38 +545,38 @@ msgstr ""
 "フォームへのアクセスには、参加者はアクセスリストにあるアカウントにログインしているがあります（直接または属する\\ :ref:`チーム "
 "<teams>`\\ のどちらかにて）。"
 
-#: ../../user_guide/apps/form.rst:261
+#: ../../user_guide/apps/form.rst:267
 msgid ""
 "If anonymous answers are allowed on the form, participants are able to "
 "answer anonymously while the access list ensures they are coming from a "
 "specific group of users."
 msgstr "匿名の回答が許可されている場合、回答が特定のユーザーのグループによるものであることをアクセスリストで保証しつつ、参加者は匿名で回答できます。"
 
-#: ../../user_guide/apps/form.rst:264
+#: ../../user_guide/apps/form.rst:270
 msgid "Import/Export"
 msgstr "インポート/エクスポート"
 
-#: ../../user_guide/apps/form.rst:266
+#: ../../user_guide/apps/form.rst:272
 msgid "Form documents themselves can be exported and imported in ``JSON`` format."
 msgstr "フォームのドキュメントは ``JSON`` フォーマットでエクスポート、インポートできます。"
 
-#: ../../user_guide/apps/form.rst:268
+#: ../../user_guide/apps/form.rst:274
 msgid ""
 "To export responses, from the |bar-chart| **Responses** page, you have "
 "two possibilities:"
 msgstr "回答をエクスポートする場合は、 |bar-chart| **回答**\\ のページから2つの方法を選択できます。"
 
-#: ../../user_guide/apps/form.rst:270
+#: ../../user_guide/apps/form.rst:276
 msgid "as a CSV or JSON file use the |download| **EXPORT** button"
 msgstr "CSVまたはJSONファイルとしてエクスポートする場合は |download| **エクスポート**\\ ボタンをクリック"
 
-#: ../../user_guide/apps/form.rst:272
+#: ../../user_guide/apps/form.rst:278
 msgid ""
 "as a Spreadsheet that can be added to your drive with the **EXPORT TO "
 "SHEET** button"
 msgstr "ドライブに追加できるスプレッドシートとしてエクスポートする場合は\\ **シートにエクスポート**\\ ボタンをクリック"
 
-#: ../../user_guide/apps/form.rst:276
+#: ../../user_guide/apps/form.rst:282
 msgid ""
 "The Spreadsheet document will automatically be populated with the data "
 "from your form at the time you create it. However, due to how end-to-end "
@@ -591,3 +601,4 @@ msgstr "スプレットシートのドキュメントには、スプレッドシ
 #~ msgstr ""
 #~ "|bar-chart| **回答**\\ ページの |download| "
 #~ "**CSVにエクスポート**\\ のボタンから、回答をCSVファイルでエクスポートできます。"
+

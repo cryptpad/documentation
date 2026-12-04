@@ -5,22 +5,21 @@
 #
 msgid ""
 msgstr ""
-"Project-Id-Version: CryptPad\n"
+"Project-Id-Version:  CryptPad\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2025-10-24 14:07+0100\n"
+"POT-Creation-Date: 2026-12-02 12:18+0100\n"
 "PO-Revision-Date: 2025-11-29 20:40+0000\n"
 "Last-Translator: \"serbul (ifreedomlab.net)\" "
 "<serbul@users.noreply.weblate.cryptpad.org>\n"
-"Language-Team: Russian <https://weblate.cryptpad.org/projects/user-guide/"
-"application-diagram/ru/>\n"
 "Language: ru\n"
+"Language-Team: Russian <https://weblate.cryptpad.org/projects/user-guide"
+"/application-diagram/ru/>\n"
+"Plural-Forms: nplurals=3; plural=n%10==1 && n%100!=11 ? 0 : n%10>=2 && "
+"n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2;\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=utf-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"Plural-Forms: nplurals=3; plural=n%10==1 && n%100!=11 ? 0 : n%10>=2 && "
-"n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2;\n"
-"X-Generator: Weblate 5.14\n"
-"Generated-By: Babel 2.16.0\n"
+"Generated-By: Babel 2.17.0\n"
 
 #: ../../user_guide/apps/diagram.rst:4
 msgid "Diagram"
@@ -39,23 +38,58 @@ msgid "Documentation"
 msgstr "Документация"
 
 #: ../../user_guide/apps/diagram.rst:14
+#, fuzzy
 msgid ""
 "Please refer to the `Draw.io documentation "
-"<https://www.drawio.com/doc/>`__ for a diagram user-guide."
+"<https://www.drawio.com/docs/>`__ for a diagram user-guide."
 msgstr ""
 "Пожалуйста, обратитесь к `документации Draw.io "
 "<https://www.drawio.com/doc/>`__ для получения руководства пользователя."
 
-#: ../../user_guide/apps/diagram.rst:17
+#: ../../user_guide/apps/diagram.rst:19
+msgid "Themes"
+msgstr ""
+
+#: ../../user_guide/apps/diagram.rst:21
+msgid ""
+"Diagram defaults to the **Sketch** theme. Use |cptools palette| **Theme**"
+" in the CryptPad toolbar to switch between the three available themes:"
+msgstr ""
+
+#: ../../user_guide/apps/diagram.rst:23
+msgid ""
+"**Sketch** (default): a simplified infinite canvas suited to mind-"
+"mapping, sketching, and freehand drawing."
+msgstr ""
+
+#: ../../user_guide/apps/diagram.rst:24
+msgid "**Simple**: a compact interface combining elements of Sketch and Classic."
+msgstr ""
+
+#: ../../user_guide/apps/diagram.rst:25
+msgid ""
+"**Classic**: the full Draw.io interface with menus, toolbar, and shape "
+"libraries."
+msgstr ""
+
+#: ../../user_guide/apps/diagram.rst:27
+msgid ""
+"For more information about these themes, please refer to the `Draw.io "
+"documentation on editor themes "
+"<https://www.drawio.com/docs/manual/editor/appearance/>`__."
+msgstr ""
+
+#: ../../user_guide/apps/diagram.rst:30
 msgid "Toolbars"
 msgstr "Панели инструментов"
 
-#: ../../user_guide/apps/diagram.rst:19
+#: ../../user_guide/apps/diagram.rst:32
+#, fuzzy
 msgid ""
 "CryptPad integrates Draw.io diagrams into the same encrypted "
-"collaboration system as the other applications. Additionally Draw.io "
-"provides a wide range of functions in a tabbed toolbar. This results in a"
-" double toolbar that can cause confusion:"
+"collaboration system as the other applications. Draw.io provides its own "
+"toolbar alongside CryptPad’s. This results in a double toolbar that can "
+"cause confusion:"
 msgstr ""
 "CryptPad интегрирует диаграммы Draw.io в ту же зашифрованную систему "
 "совместной работы, что и другие приложения. Кроме того, Draw.io "
@@ -63,67 +97,71 @@ msgstr ""
 "В результате появляется двойная панель инструментов, что может вызвать "
 "путаницу:"
 
-#: ../../user_guide/apps/diagram.rst:21
+#: ../../user_guide/apps/diagram.rst:34
+#, fuzzy
 msgid ""
 "The topmost **CryptPad toolbar** is used for |file-o| **File** operations"
 " (including import/export, history, properties, etc) as well as |share-"
-"alt| **Share** and |unlock-alt| **Access**."
+"alt| **Share**, |unlock-alt| **Access**, and |cptools palette| **Theme**."
 msgstr ""
 "Самая верхняя **панель инструментов CryptPad** используется для операций "
 "с файлом - |file-o| **Файл** (включая импорт/экспорт, историю, свойства и"
 " т. д.), а также |share-alt| **Поделиться** и |unlock-alt| **Доступ**."
 
-#: ../../user_guide/apps/diagram.rst:22
+#: ../../user_guide/apps/diagram.rst:35
+#, fuzzy
 msgid ""
 "The **Draw.io toolbar** is used for all functionality within the diagram "
-"document itself."
+"document itself. Its layout depends on the selected :ref:`theme "
+"<app_diagram_theme>`."
 msgstr ""
 "**Панель инструментов Draw.io** используется для всех функций самого "
 "документа диаграммы."
 
-#: ../../user_guide/apps/diagram.rst:25
+#: ../../user_guide/apps/diagram.rst:38
 msgid "Import/Export"
 msgstr "Импорт/Экспорт"
 
-#: ../../user_guide/apps/diagram.rst:28
+#: ../../user_guide/apps/diagram.rst:41
 msgid "CryptPad toolbar"
 msgstr "Панель инструментов CryptPad"
 
-#: ../../user_guide/apps/diagram.rst:30
+#: ../../user_guide/apps/diagram.rst:43
 msgid "Import and export diagram files."
 msgstr "Импорт и экспорт файлов диаграмм."
 
-#: ../../user_guide/apps/diagram.rst:32
+#: ../../user_guide/apps/diagram.rst:45
 msgid "|file-o| **File** > |upload| **Import**."
 msgstr "|file-o| **Файл** > |upload| **Импорт**."
 
-#: ../../user_guide/apps/diagram.rst:33 ../../user_guide/apps/diagram.rst:36
-#: ../../user_guide/apps/diagram.rst:45
+#: ../../user_guide/apps/diagram.rst:46 ../../user_guide/apps/diagram.rst:49
+#: ../../user_guide/apps/diagram.rst:58
 msgid "Supported formats: ``.drawio``"
 msgstr "Поддерживаемые форматы: ``.drawio``"
 
-#: ../../user_guide/apps/diagram.rst:35
+#: ../../user_guide/apps/diagram.rst:48
 msgid "|file-o| **File** > |download| **Export**."
 msgstr "|file-o| **Файл** > |download| **Экспорт**."
 
-#: ../../user_guide/apps/diagram.rst:40
+#: ../../user_guide/apps/diagram.rst:53
 msgid "Draw.io toolbar"
 msgstr "Панель инструментов Draw.io"
 
-#: ../../user_guide/apps/diagram.rst:42
+#: ../../user_guide/apps/diagram.rst:55
 msgid "Add content inside your diagram document or preview it in an image format."
 msgstr ""
 "Добавьте содержимое в документ схемы или просмотрите его в формате "
 "изображения."
 
-#: ../../user_guide/apps/diagram.rst:44
+#: ../../user_guide/apps/diagram.rst:57
 msgid "**File** > **Import from**."
 msgstr "**Файл** > **Импорт из**."
 
-#: ../../user_guide/apps/diagram.rst:47
+#: ../../user_guide/apps/diagram.rst:60
 msgid "**File** > **Export as**."
 msgstr "**Файл** > **Экспорт в**."
 
-#: ../../user_guide/apps/diagram.rst:48
+#: ../../user_guide/apps/diagram.rst:61
 msgid "Supported formats: ``.png``, ``.jpg``, ``.svg`` & ``.pdf``"
 msgstr "Поддерживаемые форматы: ``.png``, ``.jpg``, ``.svg`` и ``.pdf``"
+

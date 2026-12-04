@@ -9,7 +9,7 @@
 
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   
-  <title>Formularz &mdash; CryptPad 2026.5.0 - dokumentacja</title>
+  <title>Formularz &mdash; CryptPad 2026.10.2 - dokumentacja</title>
   
 
   
@@ -60,7 +60,7 @@
             <a href="../../index.html" class="icon icon-home">
               <img src="../../_static/images/CryptPad_docs_logo.svg" class="logo" alt="Logo"/>
               <div class="icon-title">CryptPad</div>
-              <span class="release">Documentation 2026.5.0</span>
+              <span class="release">Documentation 2026.10.2</span>
             </a>
             
 <div role="search">
@@ -160,6 +160,7 @@
 <li class="toctree-l3"><a class="reference internal" href="../drive.html#display">Display</a></li>
 <li class="toctree-l3"><a class="reference internal" href="../drive.html#managing-documents">Zarządzanie dokumentami</a><ul>
 <li class="toctree-l4"><a class="reference internal" href="../drive.html#folders">Foldery</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../drive.html#open-in">Open in</a></li>
 <li class="toctree-l4"><a class="reference internal" href="../drive.html#renaming">Zmiana nazwy</a></li>
 <li class="toctree-l4"><a class="reference internal" href="../drive.html#deleting">Usuwanie</a></li>
 </ul>
@@ -219,12 +220,12 @@
 <li class="toctree-l2 current"><a class="reference internal" href="../applications.html">Aplikacje</a><ul class="current">
 <li class="toctree-l3"><a class="reference internal" href="general.html">General</a><ul>
 <li class="toctree-l4"><a class="reference internal" href="general.html#new-document">Nowy dokument</a></li>
-<li class="toctree-l4"><a class="reference internal" href="general.html#saving">Saving</a></li>
-<li class="toctree-l4"><a class="reference internal" href="general.html#make-a-copy">Make a copy</a></li>
+<li class="toctree-l4"><a class="reference internal" href="general.html#saving">Zapisywanie</a></li>
+<li class="toctree-l4"><a class="reference internal" href="general.html#make-a-copy">Zrób kopię</a></li>
 <li class="toctree-l4"><a class="reference internal" href="general.html#document-history">Historia dokumentu</a></li>
 <li class="toctree-l4"><a class="reference internal" href="general.html#snapshots">Snapshots</a></li>
 <li class="toctree-l4"><a class="reference internal" href="general.html#properties">Properties</a></li>
-<li class="toctree-l4"><a class="reference internal" href="general.html#users-and-chat">Users and chat</a></li>
+<li class="toctree-l4"><a class="reference internal" href="general.html#users-and-chat">Użytkownicy i czat</a></li>
 </ul>
 </li>
 <li class="toctree-l3"><a class="reference internal" href="richtext.html">Tekst Sformatowany</a><ul>
@@ -285,13 +286,13 @@
 </ul>
 </li>
 <li class="toctree-l3 current"><a class="current reference internal" href="#">Formularz</a><ul>
-<li class="toctree-l4"><a class="reference internal" href="#roles">Roles</a></li>
-<li class="toctree-l4"><a class="reference internal" href="#editing-a-form">Editing a form</a><ul>
+<li class="toctree-l4"><a class="reference internal" href="#roles">Role</a></li>
+<li class="toctree-l4"><a class="reference internal" href="#editing-a-form">Edytowanie formularza</a><ul>
 <li class="toctree-l5"><a class="reference internal" href="#utilities">Utilities</a></li>
-<li class="toctree-l5"><a class="reference internal" href="#question-types">Question types</a></li>
-<li class="toctree-l5"><a class="reference internal" href="#form-settings">Form Settings</a></li>
-<li class="toctree-l5"><a class="reference internal" href="#responses">Responses</a></li>
-<li class="toctree-l5"><a class="reference internal" href="#advanced-use-cases">Advanced use-cases</a></li>
+<li class="toctree-l5"><a class="reference internal" href="#question-types">Rodzaje pytań</a></li>
+<li class="toctree-l5"><a class="reference internal" href="#form-settings">Ustawienia Formularza</a></li>
+<li class="toctree-l5"><a class="reference internal" href="#responses">Odpowiedzi</a></li>
+<li class="toctree-l5"><a class="reference internal" href="#advanced-use-cases">Zaawansowane przypadki użycia</a></li>
 </ul>
 </li>
 <li class="toctree-l4"><a class="reference internal" href="#import-export">Import/Eksport</a></li>
@@ -308,6 +309,7 @@
 </li>
 <li class="toctree-l3"><a class="reference internal" href="diagram.html">Diagram</a><ul>
 <li class="toctree-l4"><a class="reference internal" href="diagram.html#documentation">Dokumentacja</a></li>
+<li class="toctree-l4"><a class="reference internal" href="diagram.html#themes">Themes</a></li>
 <li class="toctree-l4"><a class="reference internal" href="diagram.html#toolbars">Paski narzędzi</a></li>
 <li class="toctree-l4"><a class="reference internal" href="diagram.html#import-export">Import/Eksport</a><ul>
 <li class="toctree-l5"><a class="reference internal" href="diagram.html#cryptpad-toolbar">CryptPad toolbar</a></li>
@@ -354,7 +356,7 @@
 <li class="toctree-l3"><a class="reference internal" href="../../admin_guide/installation.html#install-cryptpad">Install Cryptpad</a><ul>
 <li class="toctree-l4"><a class="reference internal" href="../../admin_guide/installation.html#recommended">Recommended</a><ul>
 <li class="toctree-l5"><a class="reference internal" href="../../admin_guide/installation.html#dependencies">Dependencies</a></li>
-<li class="toctree-l5"><a class="reference internal" href="../../admin_guide/installation.html#onlyoffice-optional">OnlyOffice (optional)</a></li>
+<li class="toctree-l5"><a class="reference internal" href="../../admin_guide/installation.html#euro-office-optional">Euro-Office (optional)</a></li>
 <li class="toctree-l5"><a class="reference internal" href="../../admin_guide/installation.html#configuration">Configuration</a></li>
 <li class="toctree-l5"><a class="reference internal" href="../../admin_guide/installation.html#daemonization">Daemonization</a></li>
 <li class="toctree-l5"><a class="reference internal" href="../../admin_guide/installation.html#systemd">Systemd</a></li>
@@ -362,7 +364,7 @@
 </ul>
 </li>
 <li class="toctree-l4"><a class="reference internal" href="../../admin_guide/installation.html#docker">Docker</a></li>
-<li class="toctree-l4"><a class="reference internal" href="../../admin_guide/installation.html#install-onlyoffice-manually">Install OnlyOffice manually</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../admin_guide/installation.html#install-euro-office-manually">Install Euro-Office manually</a></li>
 </ul>
 </li>
 <li class="toctree-l3"><a class="reference internal" href="../../admin_guide/installation.html#admin-domain-config">Domains</a></li>
@@ -372,7 +374,7 @@
 <li class="toctree-l4"><a class="reference internal" href="../../admin_guide/installation.html#add-other-administrators">Add other administrators</a></li>
 <li class="toctree-l4"><a class="reference internal" href="../../admin_guide/installation.html#configure-support-help-desk">Configure support help-desk</a></li>
 <li class="toctree-l4"><a class="reference internal" href="../../admin_guide/installation.html#build-static-pages-open-graph-metadata">Build static pages &amp; Open Graph metadata</a></li>
-<li class="toctree-l4"><a class="reference internal" href="../../admin_guide/installation.html#change-the-servers-cryptography-library-optional">Change the server’s cryptography library (optional)</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../admin_guide/installation.html#change-the-servers-cryptography-library-deprecated">Change the server’s cryptography library (deprecated)</a></li>
 <li class="toctree-l4"><a class="reference internal" href="../../admin_guide/installation.html#diagnostics">Diagnostics</a></li>
 <li class="toctree-l4"><a class="reference internal" href="../../admin_guide/installation.html#support">Support</a></li>
 </ul>
@@ -646,7 +648,7 @@
 </ul>
 </li>
 <li class="toctree-l2"><a class="reference internal" href="../../FAQ.html#can-cryptpad-sync-documents-to-my-local-filesystem">Can CryptPad sync documents to my local filesystem?</a></li>
-<li class="toctree-l2"><a class="reference internal" href="../../FAQ.html#what-is-the-relationship-between-cryptpad-and-onlyoffice">What is the relationship between CryptPad and OnlyOffice?</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../FAQ.html#what-is-the-relationship-between-cryptpad-and-euro-office">What is the relationship between CryptPad and Euro-Office?</a></li>
 <li class="toctree-l2"><a class="reference internal" href="../../FAQ.html#how-secure-is-cryptpad">How Secure is CryptPad?</a></li>
 <li class="toctree-l2"><a class="reference internal" href="../../FAQ.html#faq-for-cryptpad-fr">FAQ for cryptpad.fr</a><ul>
 <li class="toctree-l3"><a class="reference internal" href="../../FAQ.html#can-i-pay-for-my-subscription-without-a-card">Can I pay for my subscription without a card?</a></li>
@@ -757,9 +759,9 @@
             
   <section id="form">
 <span id="app-form"></span><h1>Formularz<a class="headerlink" href="#form" title="Permalink to this heading">¶</a></h1>
-<img alt="preview of the Form application" class="screenshot" src="../../_images/app-form-preview.png" />
+<img alt="podgląd aplikacji Formularz" class="screenshot" src="../../_images/app-form-preview.png" />
 <section id="roles">
-<h2>Roles<a class="headerlink" href="#roles" title="Permalink to this heading">¶</a></h2>
+<h2>Role<a class="headerlink" href="#roles" title="Permalink to this heading">¶</a></h2>
 <p>Forms benefit from the same collaboration and privacy features as the other CryptPad applications. They also have slightly different requirements when it comes to usage, for example someone responding to a form should be able to edit their own answers but not other users' answers or the form itself. For this reason the <a class="reference internal" href="../share_and_access.html#share-access-rights"><span class="std std-ref">Poziomy dostępu</span></a> when sharing a form are different from the other applications. Forms have 3 different roles:</p>
 <ul class="simple">
 <li><p><strong>Author</strong>: can edit questions and <a class="reference internal" href="#form-settings"><span class="std std-ref">form settings</span></a>.</p></li>
@@ -774,13 +776,13 @@
 </div>
 </section>
 <section id="editing-a-form">
-<h2>Editing a form<a class="headerlink" href="#editing-a-form" title="Permalink to this heading">¶</a></h2>
+<h2>Edytowanie formularza<a class="headerlink" href="#editing-a-form" title="Permalink to this heading">¶</a></h2>
 <p>To add a question, use the <i data-lucide='plus'></i> <strong>Add</strong> menu after the last question, or the <i data-lucide='plus'></i> between each question.</p>
 <p>To delete a question use the <i data-lucide='trash'></i> <strong>Delete</strong> button on the question to remove.</p>
 <section id="utilities">
 <h3>Utilities<a class="headerlink" href="#utilities" title="Permalink to this heading">¶</a></h3>
 <section id="cptools-form-paragraph-description">
-<h4><i data-lucide='text'></i> Description<a class="headerlink" href="#cptools-form-paragraph-description" title="Permalink to this heading">¶</a></h4>
+<h4><i data-lucide='text'></i> Opis<a class="headerlink" href="#cptools-form-paragraph-description" title="Permalink to this heading">¶</a></h4>
 <p>Add text to the form using Markdown syntax.</p>
 <p><span class="badge-user" data-icon="user"><i data-lucide="user"></i> Zalogowani użytkownicy</span></p>
 <p>To add an image from the CryptDrive or upload a new one, use the <i data-lucide='image-plus'></i> icon in the toolbar.</p>
@@ -794,21 +796,21 @@
 <p><i data-lucide='list'></i> <strong>Choice</strong> and <i data-lucide='list-checks'></i> <strong>Checkbox</strong> questions can be used to display or hide a section of questions.</p>
 <ol class="arabic simple">
 <li><p>In the form editor, use the <i data-lucide='plus'></i> <strong>Add</strong> buttons between questions, or the list at the bottom of the form, to add a <i data-lucide='cp-form-conditional'></i> <strong>Conditional Section</strong>.</p></li>
-<li><p>Ensure that there is at least one <a class="reference internal" href="#form-q-choice"><span class="std std-ref"> Choice</span></a> or <a class="reference internal" href="#form-q-checkbox"><span class="std std-ref"> Checkbox</span></a> before the section (a hint will be displayed if not). Only questions placed <em>before</em> the section will be available to use in the conditions.</p></li>
+<li><p>Ensure that there is at least one <a class="reference internal" href="#form-q-choice"><span class="std std-ref"> Wybór</span></a> or <a class="reference internal" href="#form-q-checkbox"><span class="std std-ref"> Checkbox</span></a> before the section (a hint will be displayed if not). Only questions placed <em>before</em> the section will be available to use in the conditions.</p></li>
 <li><p>Add some content (description text, questions) to the section using the <i data-lucide='plus'></i> <strong>Add</strong> button or by dragging questions into the section area.</p></li>
-<li><p>Set some conditions using the selection menus. AND conditions must all be true together, only of the OR conditions needs to be true.</p></li>
+<li><p>Set some conditions using the selection menus. AND conditions must all be true together, only one of the OR conditions needs to be true.</p></li>
 <li><p>In the participant view, the section will only be displayed if the conditions are true.</p></li>
 </ol>
 </section>
 </section>
 <section id="question-types">
-<h3>Question types<a class="headerlink" href="#question-types" title="Permalink to this heading">¶</a></h3>
+<h3>Rodzaje pytań<a class="headerlink" href="#question-types" title="Permalink to this heading">¶</a></h3>
 <section id="cptools-form-text-text">
-<h4><i data-lucide='minus'></i> Text<a class="headerlink" href="#cptools-form-text-text" title="Permalink to this heading">¶</a></h4>
+<h4><i data-lucide='minus'></i> Tekst<a class="headerlink" href="#cptools-form-text-text" title="Permalink to this heading">¶</a></h4>
 <p><strong>Response</strong>: one line of text</p>
-<p><strong>Options</strong>:</p>
+<p><strong>Opcje</strong>:</p>
 <ul class="simple">
-<li><p>Text type: text, number, link or email</p></li>
+<li><p>Rodzaj tekstu: tekst, liczba, link lub email</p></li>
 </ul>
 <div class="admonition note">
 <p class="admonition-title">Informacja</p>
@@ -816,17 +818,17 @@
 </div>
 </section>
 <section id="cptools-form-paragraph-paragraph">
-<h4><i data-lucide='text'></i> Paragraph<a class="headerlink" href="#cptools-form-paragraph-paragraph" title="Permalink to this heading">¶</a></h4>
+<h4><i data-lucide='text'></i> Paragraf<a class="headerlink" href="#cptools-form-paragraph-paragraph" title="Permalink to this heading">¶</a></h4>
 <p><strong>Response</strong>: multiple lines of text</p>
-<p><strong>Options</strong>:</p>
+<p><strong>Opcje</strong>:</p>
 <ul class="simple">
 <li><p>Maximum characters: limit (defaults to 1000)</p></li>
 </ul>
 </section>
 <section id="cptools-form-list-radio-choice">
-<span id="form-q-choice"></span><h4><i data-lucide='list'></i> Choice<a class="headerlink" href="#cptools-form-list-radio-choice" title="Permalink to this heading">¶</a></h4>
+<span id="form-q-choice"></span><h4><i data-lucide='list'></i> Wybór<a class="headerlink" href="#cptools-form-list-radio-choice" title="Permalink to this heading">¶</a></h4>
 <p><strong>Response</strong>: one choice from the list</p>
-<p><strong>Options</strong>:</p>
+<p><strong>Opcje</strong>:</p>
 <ul class="simple">
 <li><p><i data-lucide='plus'></i> <strong>Add option</strong> button</p></li>
 <li><p>Grab the <i data-lucide='grip-horizontal'></i> handle and drag to re-order options</p></li>
@@ -836,7 +838,7 @@
 <section id="cptools-form-grid-radio-choice-grid">
 <h4><i data-lucide='cp-form-grid-radio'></i> Choice Grid<a class="headerlink" href="#cptools-form-grid-radio-choice-grid" title="Permalink to this heading">¶</a></h4>
 <p><strong>Response</strong>: one option choice per item</p>
-<p><strong>Options</strong>:</p>
+<p><strong>Opcje</strong>:</p>
 <ul class="simple">
 <li><p><i data-lucide='plus'></i> <strong>Add option</strong> and <i data-lucide='plus'></i> <strong>Add item</strong> buttons</p></li>
 <li><p>Grab the <i data-lucide='grip-horizontal'></i> handle and drag to re-order items and options</p></li>
@@ -844,13 +846,13 @@
 </ul>
 </section>
 <section id="calendar-date">
-<h4><i data-lucide='calendar-days'></i> Date<a class="headerlink" href="#calendar-date" title="Permalink to this heading">¶</a></h4>
+<h4><i data-lucide='calendar-days'></i> Data<a class="headerlink" href="#calendar-date" title="Permalink to this heading">¶</a></h4>
 <p><strong>Response</strong>: pick a date and time</p>
 </section>
 <section id="cptools-form-list-check-checkbox">
 <span id="form-q-checkbox"></span><h4><i data-lucide='list-checks'></i> Checkbox<a class="headerlink" href="#cptools-form-list-check-checkbox" title="Permalink to this heading">¶</a></h4>
 <p><strong>Response</strong>: multiple choices from the list</p>
-<p><strong>Options</strong>:</p>
+<p><strong>Opcje</strong>:</p>
 <ul class="simple">
 <li><p>Maximum selectable options</p></li>
 <li><p><i data-lucide='plus'></i> <strong>Add option</strong> button</p></li>
@@ -861,7 +863,7 @@
 <section id="cptools-form-grid-check-checkbox-grid">
 <h4><i data-lucide='cp-form-grid-check'></i> Checkbox Grid<a class="headerlink" href="#cptools-form-grid-check-checkbox-grid" title="Permalink to this heading">¶</a></h4>
 <p><strong>Response</strong>: multiple choices for each item</p>
-<p><strong>Options</strong>:</p>
+<p><strong>Opcje</strong>:</p>
 <ul class="simple">
 <li><p>Maximum selectable options (per item)</p></li>
 <li><p><i data-lucide='plus'></i> <strong>Add option</strong> and <i data-lucide='plus'></i> <strong>Add item</strong> buttons</p></li>
@@ -872,21 +874,21 @@
 <section id="cptools-form-list-ordered-ordered-list">
 <h4><i data-lucide='list-ordered'></i> Ordered List<a class="headerlink" href="#cptools-form-list-ordered-ordered-list" title="Permalink to this heading">¶</a></h4>
 <p><strong>Response</strong>: order of preference for the listed options</p>
-<p><strong>Options</strong>:</p>
+<p><strong>Opcje</strong>:</p>
 <ul class="simple">
 <li><p><i data-lucide='plus'></i> <strong>Add option</strong> button</p></li>
 <li><p>Grab the <i data-lucide='grip-horizontal'></i> handle and drag to re-order options</p></li>
 <li><p>Delete an option with <i data-lucide='x'></i></p></li>
 </ul>
-<p><strong>Condorcet</strong>:</p>
+<p><strong>Głosowanie preferencyjne</strong>:</p>
 <p>Since v5.3 responses can show the results with the <a class="reference external" href="https://en.wikipedia.org/wiki/Condorcet_method">Condorcet method</a>. You can select Schulze or Ranked Pairs to display the winner. The details will also show the number of matches won by each candidates.</p>
 </section>
 <section id="cptools-form-poll-poll">
-<h4><i data-lucide='cp-form-poll'></i> Poll<a class="headerlink" href="#cptools-form-poll-poll" title="Permalink to this heading">¶</a></h4>
+<h4><i data-lucide='cp-form-poll'></i> Ankieta<a class="headerlink" href="#cptools-form-poll-poll" title="Permalink to this heading">¶</a></h4>
 <p><strong>Response</strong>: <i data-lucide='check'></i> Yes, <i data-lucide='x'></i> No, or <i data-lucide='cp-form-poll-maybe'></i> Acceptable for each of the proposed options</p>
-<p><strong>Option types</strong>:</p>
+<p><strong>Rodzaje opcji</strong>:</p>
 <ul>
-<li><p>Text</p>
+<li><p>Tekst</p>
 <blockquote>
 <div><ul class="simple">
 <li><p><i data-lucide='plus'></i> <strong>Add option</strong> button</p></li>
@@ -895,14 +897,14 @@
 </ul>
 </div></blockquote>
 </li>
-<li><p>Day</p>
+<li><p>Dzień</p>
 <blockquote>
 <div><ul class="simple">
 <li><p>Select the date choices by clicking on them in the calendar</p></li>
 </ul>
 </div></blockquote>
 </li>
-<li><p>Time</p>
+<li><p>Godzina</p>
 <blockquote>
 <div><ul class="simple">
 <li><p>Click on an option to select the date and time in the calendar</p></li>
@@ -914,7 +916,7 @@
 </section>
 </section>
 <section id="form-settings">
-<span id="id1"></span><h3>Form Settings<a class="headerlink" href="#form-settings" title="Permalink to this heading">¶</a></h3>
+<span id="id1"></span><h3>Ustawienia Formularza<a class="headerlink" href="#form-settings" title="Permalink to this heading">¶</a></h3>
 <p>Use the 3 buttons at the top for easy access to:</p>
 <ul class="simple">
 <li><p><i data-lucide='chart-no-axes-combined'></i> <strong>Responses</strong> (count): toggles the response page</p></li>
@@ -926,64 +928,68 @@
 <p>To share an <strong>author</strong> link to the form (with edit rights), use the <a class="reference internal" href="../share_and_access.html#share"><span class="std std-ref">Udostępnianie</span></a> menu in the toolbar.</p>
 </div>
 <section id="closing-date">
-<h4>Closing date<a class="headerlink" href="#closing-date" title="Permalink to this heading">¶</a></h4>
-<p>Date after which the form will be closed to new responses</p>
+<h4>Data zakończenia<a class="headerlink" href="#closing-date" title="Permalink to this heading">¶</a></h4>
+<p>Data, do której formularz przyjmuje nowe odpowiedzi</p>
 <blockquote>
 <div><ul class="simple">
-<li><p>Use the <strong>Set closing date</strong> button to select a date from the calendar</p></li>
-<li><p>If a closing date is set, use <strong>Remove closing date</strong> to remove it.</p></li>
+<li><p>Użyj przycisku <strong>Ustaw datę zakończenia</strong> aby wybrać datę z kalendarza</p></li>
+<li><p>Jeśli data zakończenia została ustawiona, użyj <strong>Usuń datę zakończenia</strong> aby ją usunąć.</p></li>
 </ul>
 </div></blockquote>
 </section>
 <section id="anonymize-responses">
-<h4>Anonymize responses<a class="headerlink" href="#anonymize-responses" title="Permalink to this heading">¶</a></h4>
-<p>All responses are anonymized regardless of whether they are logged in to a CryptPad account. If un-checked, participants who are logged-in can still opt to answer anonymously if guest access is allowed (see below).</p>
+<h4>Anonimowe odpowiedzi<a class="headerlink" href="#anonymize-responses" title="Permalink to this heading">¶</a></h4>
+<p>Wszystkie odpowiedzi będą anonimowe, niezależnie od tego, czy ktoś jest zalogowany do konta CryptPad. Jeśli odznaczone, zalogowani uczestnicy wciąż mogą odpowiedzieć anonimowo, o ile włączony jest dostęp dla gości (poniżej).</p>
 </section>
 <section id="guest-access">
-<h4>Guest Access<a class="headerlink" href="#guest-access" title="Permalink to this heading">¶</a></h4>
+<h4>Dostęp dla gości<a class="headerlink" href="#guest-access" title="Permalink to this heading">¶</a></h4>
 <blockquote>
 <div><ul class="simple">
-<li><p>Blocked: only users who are logged in to their CryptPad account can respond to the form.</p></li>
-<li><p>Allowed: unregistered users can respond, logged in users can choose to respond anonymously.</p></li>
+<li><p>Zablokowany: tylko użytkownicy zalogowani do swojego konta CryptPad mogą udzielać odpowiedzi na ten formularz.</p></li>
+<li><p>Zezwolony: użytkownicy niezarejestrowani mogą udzielać odpowiedzi, użytkownicy zalogowani mogą udzielić odpowiedzi anonimowo.</p></li>
 </ul>
 </div></blockquote>
 </section>
 <section id="editing-after-submission">
-<h4>Editing after submission<a class="headerlink" href="#editing-after-submission" title="Permalink to this heading">¶</a></h4>
+<span id="form-editing-after-submission"></span><h4>Późniejsza edycja odpowiedzi<a class="headerlink" href="#editing-after-submission" title="Permalink to this heading">¶</a></h4>
 <ul class="simple">
-<li><p>One time only: participants can answer the form only one time and can't modify or delete their responses after submitting them.</p></li>
-<li><p>One time and edit/delete: participants can answer the form only one time but are allowed modify or delete their responses after submitting them.</p></li>
-<li><p>Multiple times: participants can answer the form multiple times but can't modify or delete their responses after submitting them.</p></li>
-<li><p>Multiple times and edit/delete: participants can answer the form multiple times and are allowed to modify or delete their responses after submitting them.</p></li>
+<li><p>Wyłącznie raz: uczestnicy mogą wypełnić formularz tylko raz i nie będą mogli zmieniać ani usuwać swoich odpowiedzi po ich przesłaniu.</p></li>
+<li><p>Tylko raz (z edycją/usunięciem): uczestnicy mogą wypełnić formularz tylko raz, ale wolno im będzie zmienić, lub usunąć odpowiedzi po ich przesłaniu.</p></li>
+<li><p>Wielokrotnie: uczestnicy mogą wypełnić formularz wielokrotnie, ale nie wolno im będzie zmienić lub usunąć odpowiedzi po ich przesłaniu.</p></li>
+<li><p>Wielokrotnie (z edycją/usunięciem): uczestnicy mogą wypełnić formularz wielokrotnie i wolno im będzie zmienić lub usunąć odpowiedzi po ich przesłaniu.</p></li>
 </ul>
 <div class="admonition note">
 <p class="admonition-title">Informacja</p>
-<p>Please note that if Guest Access is allowed, unregistered users can still answer multiple times a &quot;One time only&quot; form if they open it on a web browser private window, or wipe the browser cookies, etc.</p>
+<p>Zwróć uwagę, że jeśli formularz dostępny jest dla Gości, niezarejestrowani użytkownicy będą mogli wielokrotnie przesłać odpowiedź na formularz typu 'Wyłącznie raz', jeśli otworzą go w w prywatnym oknie przeglądarki, usuną ciasteczka, itd.</p>
 </div>
 </section>
 <section id="publish-responses">
-<h4>Publish Responses<a class="headerlink" href="#publish-responses" title="Permalink to this heading">¶</a></h4>
-<p>Allows participants who submit the form to view responses. Once enabled, this setting publishes all past and future responses.</p>
+<h4>Publikuj Odpowiedzi<a class="headerlink" href="#publish-responses" title="Permalink to this heading">¶</a></h4>
+<p>Pozwala zobaczyć odpowiedzi uczestnikom, którzy wypełnili formularz. Raz włączone, to ustawienie publikuje wszystkie przeszłe i przyszłe odpowiedzi.</p>
 <div class="admonition warning">
 <p class="admonition-title">Ostrzeżenie</p>
 <p>Once responses are made public they cannot be made private again.</p>
 </div>
 </section>
 <section id="submit-message">
-<h4>Submit message<a class="headerlink" href="#submit-message" title="Permalink to this heading">¶</a></h4>
-<p>Add a custom message to be displayed after participants submit the form.</p>
+<h4>Komunikat końcowy<a class="headerlink" href="#submit-message" title="Permalink to this heading">¶</a></h4>
+<p>Dodaj niestandardowy komunikat, który zostanie wyświetlony po wypełnieniu formularza przez uczestnika.</p>
 </section>
 <section id="color-theme">
-<h4>Color theme<a class="headerlink" href="#color-theme" title="Permalink to this heading">¶</a></h4>
+<h4>Motyw kolorystyczny<a class="headerlink" href="#color-theme" title="Permalink to this heading">¶</a></h4>
 <p>Choose the background and highlight color for the form.</p>
 </section>
 </section>
 <section id="responses">
-<h3>Responses<a class="headerlink" href="#responses" title="Permalink to this heading">¶</a></h3>
+<h3>Odpowiedzi<a class="headerlink" href="#responses" title="Permalink to this heading">¶</a></h3>
 <p>Notifications for new responses are sent to the form <em>owner</em> through the integrated notifications.</p>
+<div class="admonition note">
+<p class="admonition-title">Informacja</p>
+<p>Please note that only the original <a class="reference internal" href="../share_and_access.html#owners"><span class="std std-ref">owner</span></a> of the form can delete responses. Users added as co-owners can view responses but cannot delete them. Participants may still modify or delete their own responses if allowed by the <a class="reference internal" href="#form-editing-after-submission"><span class="std std-ref">Editing after submission</span></a> setting.</p>
+</div>
 </section>
 <section id="advanced-use-cases">
-<h3>Advanced use-cases<a class="headerlink" href="#advanced-use-cases" title="Permalink to this heading">¶</a></h3>
+<h3>Zaawansowane przypadki użycia<a class="headerlink" href="#advanced-use-cases" title="Permalink to this heading">¶</a></h3>
 <section id="anonymous-responses-with-access-list">
 <h4>Anonymous responses with access list<a class="headerlink" href="#anonymous-responses-with-access-list" title="Permalink to this heading">¶</a></h4>
 <p>To conduct an anonymous survey with a known group of users, the anonymous answers feature can be combined with an <a class="reference internal" href="../share_and_access.html#access-list"><span class="std std-ref">Access List</span></a>.</p>
@@ -1052,7 +1058,7 @@
     <script type="text/javascript">
         var DOCUMENTATION_OPTIONS = {
             URL_ROOT:'../../',
-            VERSION:'2026.5.0',
+            VERSION:'2026.10.2',
             LANGUAGE:'pl',
             COLLAPSE_INDEX:false,
             FILE_SUFFIX:'.html',
