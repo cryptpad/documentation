@@ -168,7 +168,7 @@
 <li class="toctree-l3"><a class="reference internal" href="#history">История</a></li>
 <li class="toctree-l3"><a class="reference internal" href="#tags">Теги</a></li>
 <li class="toctree-l3"><a class="reference internal" href="#templates">Шаблоны</a></li>
-<li class="toctree-l3"><a class="reference internal" href="#storage-quota">Storage quota</a></li>
+<li class="toctree-l3"><a class="reference internal" href="#storage-quota">Квота хранилища</a></li>
 </ul>
 </li>
 <li class="toctree-l2"><a class="reference internal" href="collaboration.html">Совместная работа / Взаимодействие</a><ul>
@@ -634,12 +634,12 @@
 </ul>
 </li>
 <li class="toctree-l2"><a class="reference internal" href="../FAQ.html#i-forgot-my-password">Я забыл свой пароль</a></li>
-<li class="toctree-l2"><a class="reference internal" href="../FAQ.html#how-to-import-export-to-from-another-platform">How to import/export to/from another platform?</a><ul>
+<li class="toctree-l2"><a class="reference internal" href="../FAQ.html#how-to-import-export-to-from-another-platform">Как импортировать/экспортировать мои документы на/с другую(ой) платформу(ы)?</a><ul>
 <li class="toctree-l3"><a class="reference internal" href="../FAQ.html#import-export-is-not-visible-in-the-file-menu">Импорт/экспорт не отображается в меню «Файл»</a></li>
-<li class="toctree-l3"><a class="reference internal" href="../FAQ.html#document-application-import-export">Document application import/export</a></li>
-<li class="toctree-l3"><a class="reference internal" href="../FAQ.html#presentation-application-import-export">Presentation application import/export</a></li>
-<li class="toctree-l3"><a class="reference internal" href="../FAQ.html#spreadsheet-application-import-export">Spreadsheet application import/export</a></li>
-<li class="toctree-l3"><a class="reference internal" href="../FAQ.html#rich-text-application-import-export">Rich text application import/export</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../FAQ.html#document-application-import-export">Импорт/экспорт текстовых документов (типа MS Word)</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../FAQ.html#presentation-application-import-export">Импорт/экспорт презентаций</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../FAQ.html#spreadsheet-application-import-export">Импорт/экспорт электронных таблиц</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../FAQ.html#rich-text-application-import-export">Импорт/экспорт текстовых документов c форматированием (RTF)</a></li>
 </ul>
 </li>
 <li class="toctree-l2"><a class="reference internal" href="../FAQ.html#i-cannot-do-x-with-a-document-i-created">Я не могу сделать X с документом, который я создал</a></li>
@@ -817,7 +817,7 @@
 </ul>
 <div class="admonition note">
 <p class="admonition-title">Примечание</p>
-<p>Alternatively, create a blank document and use <i data-lucide='file'></i> <strong>File</strong> &gt; <i data-lucide='upload'></i> <strong>Import</strong> in the appropriate application. For further details and known limitations, please see <a class="reference internal" href="../FAQ.html#faq-import-export"><span class="std std-ref">How to import/export to/from another platform?</span></a>.</p>
+<p>Alternatively, create a blank document and use <i data-lucide='file'></i> <strong>File</strong> &gt; <i data-lucide='upload'></i> <strong>Import</strong> in the appropriate application. For further details and known limitations, please see <a class="reference internal" href="../FAQ.html#faq-import-export"><span class="std std-ref">Как импортировать/экспортировать мои документы на/с другую(ой) платформу(ы)?</span></a>.</p>
 </div>
 </section>
 <section id="renaming">
@@ -896,7 +896,7 @@
 <img alt="../_images/modal-tags.png" class="screenshot" src="../_images/modal-tags.png" />
 <p>Чтобы добавить или удалить теги из документа:</p>
 <ul class="simple">
-<li><p>С диска: <cite>Щелкните правой кнопкой мыши</cite> по документу &gt; <i data-lucide='hash'></i> <strong>Теги</strong>.</p></li>
+<li><p>С диска: <code class="docutils literal notranslate"><span class="pre">Щелкните</span> <span class="pre">правой</span> <span class="pre">кнопкой</span> <span class="pre">мыши</span></code> по документу &gt; <i data-lucide='hash'></i> <strong>Теги</strong>.</p></li>
 <li><p>Из документа: <i data-lucide='file'></i> <strong>Файл</strong> &gt; <i data-lucide='hash'></i> <strong>Теги</strong>.</p></li>
 </ul>
 <p>Управление тегами для нескольких документов:</p>
@@ -931,17 +931,17 @@
 </ul>
 </section>
 <section id="storage-quota">
-<h2>Storage quota<a class="headerlink" href="#storage-quota" title="Permalink to this heading">¶</a></h2>
-<p>When reaching the storage limit, you can still edit existing documents but you cannot create new ones.</p>
-<p>To reclaim storage space you can clear:</p>
+<h2>Квота хранилища<a class="headerlink" href="#storage-quota" title="Permalink to this heading">¶</a></h2>
+<p>При достижении лимита хранилища Вы по-прежнему можете редактировать существующие документы, но не можете создавать новые.</p>
+<p>Чтобы освободить место для хранения, Вы можете очистить:</p>
 <ul class="simple">
-<li><p>The <a class="reference internal" href="#drive-history"><span class="std std-ref">drive history</span></a></p></li>
-<li><p>Documents history, from their <a class="reference internal" href="apps/general.html#document-properties"><span class="std std-ref">properties</span></a></p></li>
+<li><p><a class="reference internal" href="#drive-history"><span class="std std-ref">историю диска</span></a></p></li>
+<li><p>Историю документов, через их <a class="reference internal" href="apps/general.html#document-properties"><span class="std std-ref">свойства</span></a></p></li>
 </ul>
-<p>If necessary, an administrator can easily raise the storage limit of a specific account.</p>
+<p>При необходимости администратор может легко увеличить лимит хранилища для конкретной учетной записи.</p>
 <div class="admonition note">
 <p class="admonition-title">Примечание</p>
-<p>Some CryptPad instances offer paid plans with more storage space.</p>
+<p>Некоторые экземпляры CryptPad предлагают платные планы с большим объемом памяти.</p>
 </div>
 </section>
 </section>
