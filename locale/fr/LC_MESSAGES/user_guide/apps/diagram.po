@@ -7,18 +7,18 @@ msgid ""
 msgstr ""
 "Project-Id-Version: CryptPad\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2025-10-24 14:07+0100\n"
-"PO-Revision-Date: 2025-10-24 13:48+0000\n"
-"Last-Translator: Mathilde <mathilde@users.noreply.weblate.cryptpad.org>\n"
+"POT-Creation-Date: 2026-12-02 12:18+0100\n"
+"PO-Revision-Date: 2026-12-04 12:42+0000\n"
+"Last-Translator: Fabrice Mouhartem <fabrice@cryptpad.org>\n"
+"Language: fr\n"
 "Language-Team: French <https://weblate.cryptpad.org/projects/user-guide/"
 "application-diagram/fr/>\n"
-"Language: fr\n"
+"Plural-Forms: nplurals=2; plural=n > 1;\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=utf-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"Plural-Forms: nplurals=2; plural=n > 1;\n"
-"X-Generator: Weblate 5.14\n"
-"Generated-By: Babel 2.16.0\n"
+"Generated-By: Babel 2.17.0\n"
+"X-Generator: Weblate 2026.10.1\n"
 
 #: ../../user_guide/apps/diagram.rst:4
 msgid "Diagram"
@@ -37,24 +37,71 @@ msgid "Documentation"
 msgstr "Documentation"
 
 #: ../../user_guide/apps/diagram.rst:14
+#, fuzzy
 msgid ""
 "Please refer to the `Draw.io documentation "
-"<https://www.drawio.com/doc/>`__ for a diagram user-guide."
+"<https://www.drawio.com/docs/>`__ for a diagram user-guide."
 msgstr ""
 "Veuillez vous référer à la `documentation Draw.io "
 "<https://www.drawio.com/doc/>`__ pour un guide d'utilisation de "
 "Diagramme."
 
-#: ../../user_guide/apps/diagram.rst:17
+#: ../../user_guide/apps/diagram.rst:19
+msgid "Themes"
+msgstr "Thèmes"
+
+#: ../../user_guide/apps/diagram.rst:21
+msgid ""
+"Diagram defaults to the **Sketch** theme. Use |cptools palette| **Theme**"
+" in the CryptPad toolbar to switch between the three available themes:"
+msgstr ""
+"L’application Diagramme utilise par défaut le thème **Croquis**. Utilisez "
+"|cptools palette| **Thème** dans la barre d’outiles CryptPad pour "
+"selectionner un des trois thèmes disponibles :"
+
+#: ../../user_guide/apps/diagram.rst:23
+msgid ""
+"**Sketch** (default): a simplified infinite canvas suited to mind-"
+"mapping, sketching, and freehand drawing."
+msgstr ""
+"**Croquis** (par défaut) : une toile infinie adaptée aux cartes mentales, "
+"croquis et illustrations à main levée."
+
+#: ../../user_guide/apps/diagram.rst:24
+msgid "**Simple**: a compact interface combining elements of Sketch and Classic."
+msgstr ""
+"**Simple** : une interface compacte qui combine les éléments des thèmes "
+"Croquis et Classique."
+
+#: ../../user_guide/apps/diagram.rst:25
+msgid ""
+"**Classic**: the full Draw.io interface with menus, toolbar, and shape "
+"libraries."
+msgstr ""
+"**Classique** : l’interface complète de Draw.io avec ses menus, barre "
+"d’outils et bibliothèque de formes."
+
+#: ../../user_guide/apps/diagram.rst:27
+msgid ""
+"For more information about these themes, please refer to the `Draw.io "
+"documentation on editor themes "
+"<https://www.drawio.com/docs/manual/editor/appearance/>`__."
+msgstr ""
+"Pour plus d’informations à propos de ces thèmes, vous pouvez consulter `la "
+"documentation de Draw.io sur les thèmes <https://www.drawio.com/docs/manual/"
+"editor/appearance/>`__."
+
+#: ../../user_guide/apps/diagram.rst:30
 msgid "Toolbars"
 msgstr "Barre d'outils"
 
-#: ../../user_guide/apps/diagram.rst:19
+#: ../../user_guide/apps/diagram.rst:32
+#, fuzzy
 msgid ""
 "CryptPad integrates Draw.io diagrams into the same encrypted "
-"collaboration system as the other applications. Additionally Draw.io "
-"provides a wide range of functions in a tabbed toolbar. This results in a"
-" double toolbar that can cause confusion:"
+"collaboration system as the other applications. Draw.io provides its own "
+"toolbar alongside CryptPad’s. This results in a double toolbar that can "
+"cause confusion:"
 msgstr ""
 "CryptPad intègre les diagrammes Draw.io dans le même système de "
 "collaboration chiffré que les autres applications. Additionnellement "
@@ -62,68 +109,71 @@ msgstr ""
 "barre d'outils. Ceci résulte en une double barre d'outils qui peut prêter"
 " à confusion :"
 
-#: ../../user_guide/apps/diagram.rst:21
+#: ../../user_guide/apps/diagram.rst:34
+#, fuzzy
 msgid ""
 "The topmost **CryptPad toolbar** is used for |file-o| **File** operations"
 " (including import/export, history, properties, etc) as well as |share-"
-"alt| **Share** and |unlock-alt| **Access**."
+"alt| **Share**, |unlock-alt| **Access**, and |cptools palette| **Theme**."
 msgstr ""
 "La première, **barre d'outils CryptPad** est utilisée pour les opérations"
 " |file-o| **Fichier** (incluant l'import/export, l'historique, les "
 "propriétés, etc) ainsi que |share-alt| **Partager** et |unlock-alt| "
 "**Accès**."
 
-#: ../../user_guide/apps/diagram.rst:22
+#: ../../user_guide/apps/diagram.rst:35
+#, fuzzy
 msgid ""
 "The **Draw.io toolbar** is used for all functionality within the diagram "
-"document itself."
+"document itself. Its layout depends on the selected :ref:`theme "
+"<app_diagram_theme>`."
 msgstr ""
 "La **barre d'outils Draw.io** est utilisée pour l'ensemble des "
 "fonctionnalités liées au document diagramme lui-même."
 
-#: ../../user_guide/apps/diagram.rst:25
+#: ../../user_guide/apps/diagram.rst:38
 msgid "Import/Export"
 msgstr "Importer/Exporter"
 
-#: ../../user_guide/apps/diagram.rst:28
+#: ../../user_guide/apps/diagram.rst:41
 msgid "CryptPad toolbar"
 msgstr "Barre d'outils CryptPad"
 
-#: ../../user_guide/apps/diagram.rst:30
+#: ../../user_guide/apps/diagram.rst:43
 msgid "Import and export diagram files."
 msgstr "Importer et exporter les fichiers diagrammes."
 
-#: ../../user_guide/apps/diagram.rst:32
+#: ../../user_guide/apps/diagram.rst:45
 msgid "|file-o| **File** > |upload| **Import**."
 msgstr "|file-o| **Fichier** > |upload| **Importer**."
 
-#: ../../user_guide/apps/diagram.rst:33 ../../user_guide/apps/diagram.rst:36
-#: ../../user_guide/apps/diagram.rst:45
+#: ../../user_guide/apps/diagram.rst:46 ../../user_guide/apps/diagram.rst:49
+#: ../../user_guide/apps/diagram.rst:58
 msgid "Supported formats: ``.drawio``"
 msgstr "Format supporté : ``.drawio``"
 
-#: ../../user_guide/apps/diagram.rst:35
+#: ../../user_guide/apps/diagram.rst:48
 msgid "|file-o| **File** > |download| **Export**."
 msgstr "|file-o| **Fichier** > |download| **Exporter**."
 
-#: ../../user_guide/apps/diagram.rst:40
+#: ../../user_guide/apps/diagram.rst:53
 msgid "Draw.io toolbar"
 msgstr "Barre d'outils Draw.io"
 
-#: ../../user_guide/apps/diagram.rst:42
+#: ../../user_guide/apps/diagram.rst:55
 msgid "Add content inside your diagram document or preview it in an image format."
 msgstr ""
-"Ajouter du contenu dans votre document diagramme ou le prévisualiser dans un "
-"format image."
+"Ajouter du contenu dans votre document diagramme ou le prévisualiser dans"
+" un format image."
 
-#: ../../user_guide/apps/diagram.rst:44
+#: ../../user_guide/apps/diagram.rst:57
 msgid "**File** > **Import from**."
 msgstr "**Fichier** > **Importer de**."
 
-#: ../../user_guide/apps/diagram.rst:47
+#: ../../user_guide/apps/diagram.rst:60
 msgid "**File** > **Export as**."
 msgstr "**Fichier** > **Exporter en**."
 
-#: ../../user_guide/apps/diagram.rst:48
+#: ../../user_guide/apps/diagram.rst:61
 msgid "Supported formats: ``.png``, ``.jpg``, ``.svg`` & ``.pdf``"
 msgstr "Formats supportés : ``.png``, ``.jpg``, ``.svg`` et ``.pdf``"

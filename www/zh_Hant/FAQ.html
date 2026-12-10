@@ -9,7 +9,7 @@
 
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   
-  <title>常見問題 &mdash; CryptPad 2026.5.0 文档</title>
+  <title>常見問題 &mdash; CryptPad 2026.10.2 文档</title>
   
 
   
@@ -60,7 +60,7 @@
             <a href="index.html" class="icon icon-home">
               <img src="_static/images/CryptPad_docs_logo.svg" class="logo" alt="Logo"/>
               <div class="icon-title">CryptPad</div>
-              <span class="release">Documentation 2026.5.0</span>
+              <span class="release">Documentation 2026.10.2</span>
             </a>
             
 <div role="search">
@@ -160,6 +160,7 @@
 <li class="toctree-l3"><a class="reference internal" href="user_guide/drive.html#display">顯示方式</a></li>
 <li class="toctree-l3"><a class="reference internal" href="user_guide/drive.html#managing-documents">管理文件</a><ul>
 <li class="toctree-l4"><a class="reference internal" href="user_guide/drive.html#folders">資料夾</a></li>
+<li class="toctree-l4"><a class="reference internal" href="user_guide/drive.html#open-in">Open in</a></li>
 <li class="toctree-l4"><a class="reference internal" href="user_guide/drive.html#renaming">重新命名</a></li>
 <li class="toctree-l4"><a class="reference internal" href="user_guide/drive.html#deleting">刪除</a></li>
 </ul>
@@ -308,6 +309,7 @@
 </li>
 <li class="toctree-l3"><a class="reference internal" href="user_guide/apps/diagram.html">圖表</a><ul>
 <li class="toctree-l4"><a class="reference internal" href="user_guide/apps/diagram.html#documentation">說明文件</a></li>
+<li class="toctree-l4"><a class="reference internal" href="user_guide/apps/diagram.html#themes">Themes</a></li>
 <li class="toctree-l4"><a class="reference internal" href="user_guide/apps/diagram.html#toolbars">工具列</a></li>
 <li class="toctree-l4"><a class="reference internal" href="user_guide/apps/diagram.html#import-export">匯入/匯出</a><ul>
 <li class="toctree-l5"><a class="reference internal" href="user_guide/apps/diagram.html#cryptpad-toolbar">CryptPad 工具列</a></li>
@@ -354,7 +356,7 @@
 <li class="toctree-l3"><a class="reference internal" href="admin_guide/installation.html#install-cryptpad">Install Cryptpad</a><ul>
 <li class="toctree-l4"><a class="reference internal" href="admin_guide/installation.html#recommended">Recommended</a><ul>
 <li class="toctree-l5"><a class="reference internal" href="admin_guide/installation.html#dependencies">Dependencies</a></li>
-<li class="toctree-l5"><a class="reference internal" href="admin_guide/installation.html#onlyoffice-optional">OnlyOffice (optional)</a></li>
+<li class="toctree-l5"><a class="reference internal" href="admin_guide/installation.html#euro-office-optional">Euro-Office (optional)</a></li>
 <li class="toctree-l5"><a class="reference internal" href="admin_guide/installation.html#configuration">Configuration</a></li>
 <li class="toctree-l5"><a class="reference internal" href="admin_guide/installation.html#daemonization">Daemonization</a></li>
 <li class="toctree-l5"><a class="reference internal" href="admin_guide/installation.html#systemd">Systemd</a></li>
@@ -362,7 +364,7 @@
 </ul>
 </li>
 <li class="toctree-l4"><a class="reference internal" href="admin_guide/installation.html#docker">Docker</a></li>
-<li class="toctree-l4"><a class="reference internal" href="admin_guide/installation.html#install-onlyoffice-manually">Install OnlyOffice manually</a></li>
+<li class="toctree-l4"><a class="reference internal" href="admin_guide/installation.html#install-euro-office-manually">Install Euro-Office manually</a></li>
 </ul>
 </li>
 <li class="toctree-l3"><a class="reference internal" href="admin_guide/installation.html#admin-domain-config">Domains</a></li>
@@ -372,7 +374,7 @@
 <li class="toctree-l4"><a class="reference internal" href="admin_guide/installation.html#add-other-administrators">Add other administrators</a></li>
 <li class="toctree-l4"><a class="reference internal" href="admin_guide/installation.html#configure-support-help-desk">Configure support help-desk</a></li>
 <li class="toctree-l4"><a class="reference internal" href="admin_guide/installation.html#build-static-pages-open-graph-metadata">Build static pages &amp; Open Graph metadata</a></li>
-<li class="toctree-l4"><a class="reference internal" href="admin_guide/installation.html#change-the-servers-cryptography-library-optional">Change the server’s cryptography library (optional)</a></li>
+<li class="toctree-l4"><a class="reference internal" href="admin_guide/installation.html#change-the-servers-cryptography-library-deprecated">Change the server’s cryptography library (deprecated)</a></li>
 <li class="toctree-l4"><a class="reference internal" href="admin_guide/installation.html#diagnostics">Diagnostics</a></li>
 <li class="toctree-l4"><a class="reference internal" href="admin_guide/installation.html#support">Support</a></li>
 </ul>
@@ -646,7 +648,7 @@
 </ul>
 </li>
 <li class="toctree-l2"><a class="reference internal" href="#can-cryptpad-sync-documents-to-my-local-filesystem">CryptPad 可以與本機檔案系統同步嗎？</a></li>
-<li class="toctree-l2"><a class="reference internal" href="#what-is-the-relationship-between-cryptpad-and-onlyoffice">CryptPad 與 OnlyOffice 的關係為何？</a></li>
+<li class="toctree-l2"><a class="reference internal" href="#what-is-the-relationship-between-cryptpad-and-euro-office">What is the relationship between CryptPad and Euro-Office?</a></li>
 <li class="toctree-l2"><a class="reference internal" href="#how-secure-is-cryptpad">CryptPad 有多安全？</a></li>
 <li class="toctree-l2"><a class="reference internal" href="#faq-for-cryptpad-fr">cryptpad.fr 常見問題</a><ul>
 <li class="toctree-l3"><a class="reference internal" href="#can-i-pay-for-my-subscription-without-a-card">訂閱可以不用信用卡付款嗎？</a></li>
@@ -802,7 +804,7 @@
 </ol>
 </section>
 <section id="how-to-import-export-to-from-another-platform">
-<h2>如何與其他平台匯入／匯出？<a class="headerlink" href="#how-to-import-export-to-from-another-platform" title="此标题的永久链接">¶</a></h2>
+<span id="faq-import-export"></span><h2>如何與其他平台匯入／匯出？<a class="headerlink" href="#how-to-import-export-to-from-another-platform" title="此标题的永久链接">¶</a></h2>
 <p>讓 CryptPad 相容多種文件格式是開發團隊持續努力的目標。在此方面持續改進的同時，以下方法應能協助您與其他常用軟體進行匯入與匯出。</p>
 <div class="admonition note">
 <p class="admonition-title">备注</p>
@@ -810,7 +812,7 @@
 </div>
 <p>可將 <strong>檔案</strong> 上傳至 CryptPad 以安全儲存與分享，但上傳後不會自動變成可編輯的 CryptPad <strong>文件</strong>。若要編輯，您需要：</p>
 <ul class="simple">
-<li><p>在已上傳的檔案上 <strong>按右鍵</strong> &gt; <strong>在編輯器中開啟</strong>，或…</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">Right</span> <span class="pre">click</span></code> on the uploaded file &gt; <strong>Open in</strong>, or...</p></li>
 <li><p>建立空白文件，並在對應的 CryptPad 編輯器中使用 <i data-lucide='file'></i> <strong>檔案</strong> &gt; <i data-lucide='upload'></i> <strong>匯入</strong> 功能（如下所述）</p></li>
 </ul>
 <div class="admonition warning">
@@ -824,7 +826,7 @@
 <p>若遇到任何問題，請先查看 <a class="reference internal" href="#faq-common-issues"><span class="std std-ref">常見問題與排除</span></a>。若依說明仍無法正常使用，請透過本站的 <a class="reference internal" href="user_guide/support.html#support"><span class="std std-ref">技術支援</span></a> 客服聯絡管理員，並可使用 <a class="reference internal" href="user_guide/share_and_access.html#share-link"><span class="std std-ref">分享連結</span></a> 功能提供範例文件連結。</p>
 <section id="import-export-is-not-visible-in-the-file-menu">
 <h3>檔案選單中看不到匯入／匯出<a class="headerlink" href="#import-export-is-not-visible-in-the-file-menu" title="此标题的永久链接">¶</a></h3>
-<p>試算表與進階文件處理由 CryptPad 整合 OnlyOffice 提供，因此同一畫面上會有兩組工具列、各自有檔案選單。尋找匯入／匯出時請記得兩個選單都看一下。</p>
+<p>For spreadsheets and advanced document processing, Cryptpad integrates Euro-Office. As a result, there are two toolbars each with their own File menu on the same screen. Please make sure to check in both menus, when looking for import/export.</p>
 </section>
 <section id="document-application-import-export">
 <h3>文件應用程式的匯入／匯出<a class="headerlink" href="#document-application-import-export" title="此标题的永久链接">¶</a></h3>
@@ -918,9 +920,9 @@
 <h2>CryptPad 可以與本機檔案系統同步嗎？<a class="headerlink" href="#can-cryptpad-sync-documents-to-my-local-filesystem" title="此标题的永久链接">¶</a></h2>
 <p>目前 CryptPad 的加密方式尚無法與本機檔案系統同步。此功能常被要求，開發團隊希望未來能提供。</p>
 </section>
-<section id="what-is-the-relationship-between-cryptpad-and-onlyoffice">
-<span id="faq-oointegration"></span><h2>CryptPad 與 OnlyOffice 的關係為何？<a class="headerlink" href="#what-is-the-relationship-between-cryptpad-and-onlyoffice" title="此标题的永久链接">¶</a></h2>
-<p>CryptPad 的 <a class="reference internal" href="user_guide/apps/document.html#app-documents"><span class="std std-ref">文件</span></a>、<a class="reference internal" href="user_guide/apps/presentation.html#app-presentation"><span class="std std-ref">簡報</span></a> 與 <a class="reference internal" href="user_guide/apps/sheets.html#app-sheets"><span class="std std-ref">試算表</span></a> 為 <a class="reference external" href="https://www.onlyoffice.com/en/office-suite.aspx">OnlyOffice Docs</a> 的整合，但僅涉及用戶端程式，CryptPad 並未使用 OnlyOffice Document Server。CryptPad 用於文件、簡報、試算表等應用的加密協作機制，與上游 OnlyOffice 部分使用的加密系統完全不同。CryptPad 部分檔案格式轉換工具以 OnlyOffice 程式為基礎，但已大幅改寫為在瀏覽器內執行而非伺服器端，因此轉換時無須揭露使用者文件內容。</p>
+<section id="what-is-the-relationship-between-cryptpad-and-euro-office">
+<span id="faq-oointegration"></span><h2>What is the relationship between CryptPad and Euro-Office?<a class="headerlink" href="#what-is-the-relationship-between-cryptpad-and-euro-office" title="此标题的永久链接">¶</a></h2>
+<p>The CryptPad <a class="reference internal" href="user_guide/apps/document.html#app-documents"><span class="std std-ref">文件</span></a>, <a class="reference internal" href="user_guide/apps/presentation.html#app-presentation"><span class="std std-ref">簡報</span></a> &amp; <a class="reference internal" href="user_guide/apps/sheets.html#app-sheets"><span class="std std-ref">試算表</span></a> applications are an <a class="reference external" href="https://github.com/Euro-Office/">Euro-Office Docs</a> integration. However, this only concerns the client-side code, CryptPad does not make use of the Euro-Office Document Server. CryptPad's encrypted collaboration, used for document, presentation &amp; spreadsheets and other applications, is completely different from the encryption system used in parts of upstream Euro-Office. Some of CryptPad's file format conversion tools are based on Euro-Office code, but substantial work has been done to make it run in the browser rather than on the server, therefore avoiding the need to reveal the contents of users' documents when converting.</p>
 </section>
 <section id="how-secure-is-cryptpad">
 <h2>CryptPad 有多安全？<a class="headerlink" href="#how-secure-is-cryptpad" title="此标题的永久链接">¶</a></h2>
@@ -1001,7 +1003,7 @@
     <script type="text/javascript">
         var DOCUMENTATION_OPTIONS = {
             URL_ROOT:'./',
-            VERSION:'2026.5.0',
+            VERSION:'2026.10.2',
             LANGUAGE:'zh-Hant',
             COLLAPSE_INDEX:false,
             FILE_SUFFIX:'.html',

@@ -100,5 +100,5 @@ Import/Export
 | |file-o| **File** > |upload| **Import**
 | Supported formats: ``.json`` files exported by this application.
 
-| |file-o| **Files** > |download| **Export**
+| |file-o| **File** > |download| **Export**
 | Supported formats: ``.json``.

@@ -9,7 +9,7 @@
 
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   
-  <title>Installation &mdash; CryptPad 2026.5.0 documentation</title>
+  <title>Installation &mdash; CryptPad 2026.10.2 documentation</title>
   
 
   
@@ -60,7 +60,7 @@
             <a href="../index.html" class="icon icon-home">
               <img src="../_static/images/CryptPad_docs_logo.svg" class="logo" alt="Logo"/>
               <div class="icon-title">CryptPad</div>
-              <span class="release">Documentation 2026.5.0</span>
+              <span class="release">Documentation 2026.10.2</span>
             </a>
             
 <div role="search">
@@ -160,6 +160,7 @@
 <li class="toctree-l3"><a class="reference internal" href="../user_guide/drive.html#display">Display</a></li>
 <li class="toctree-l3"><a class="reference internal" href="../user_guide/drive.html#managing-documents">Managing documents</a><ul>
 <li class="toctree-l4"><a class="reference internal" href="../user_guide/drive.html#folders">Folders</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../user_guide/drive.html#open-in">Open in</a></li>
 <li class="toctree-l4"><a class="reference internal" href="../user_guide/drive.html#renaming">Renaming</a></li>
 <li class="toctree-l4"><a class="reference internal" href="../user_guide/drive.html#deleting">Deleting</a></li>
 </ul>
@@ -308,6 +309,7 @@
 </li>
 <li class="toctree-l3"><a class="reference internal" href="../user_guide/apps/diagram.html">Diagram</a><ul>
 <li class="toctree-l4"><a class="reference internal" href="../user_guide/apps/diagram.html#documentation">Документация</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../user_guide/apps/diagram.html#themes">Themes</a></li>
 <li class="toctree-l4"><a class="reference internal" href="../user_guide/apps/diagram.html#toolbars">Toolbars</a></li>
 <li class="toctree-l4"><a class="reference internal" href="../user_guide/apps/diagram.html#import-export">Импортиране/Експортиране</a><ul>
 <li class="toctree-l5"><a class="reference internal" href="../user_guide/apps/diagram.html#cryptpad-toolbar">CryptPad toolbar</a></li>
@@ -354,7 +356,7 @@
 <li class="toctree-l3"><a class="reference internal" href="#install-cryptpad">Install Cryptpad</a><ul>
 <li class="toctree-l4"><a class="reference internal" href="#recommended">Recommended</a><ul>
 <li class="toctree-l5"><a class="reference internal" href="#dependencies">Dependencies</a></li>
-<li class="toctree-l5"><a class="reference internal" href="#onlyoffice-optional">OnlyOffice (optional)</a></li>
+<li class="toctree-l5"><a class="reference internal" href="#euro-office-optional">Euro-Office (optional)</a></li>
 <li class="toctree-l5"><a class="reference internal" href="#configuration">Configuration</a></li>
 <li class="toctree-l5"><a class="reference internal" href="#daemonization">Daemonization</a></li>
 <li class="toctree-l5"><a class="reference internal" href="#systemd">Systemd</a></li>
@@ -362,7 +364,7 @@
 </ul>
 </li>
 <li class="toctree-l4"><a class="reference internal" href="#docker">Docker</a></li>
-<li class="toctree-l4"><a class="reference internal" href="#install-onlyoffice-manually">Install OnlyOffice manually</a></li>
+<li class="toctree-l4"><a class="reference internal" href="#install-euro-office-manually">Install Euro-Office manually</a></li>
 </ul>
 </li>
 <li class="toctree-l3"><a class="reference internal" href="#admin-domain-config">Domains</a></li>
@@ -372,7 +374,7 @@
 <li class="toctree-l4"><a class="reference internal" href="#add-other-administrators">Add other administrators</a></li>
 <li class="toctree-l4"><a class="reference internal" href="#configure-support-help-desk">Configure support help-desk</a></li>
 <li class="toctree-l4"><a class="reference internal" href="#build-static-pages-open-graph-metadata">Build static pages &amp; Open Graph metadata</a></li>
-<li class="toctree-l4"><a class="reference internal" href="#change-the-servers-cryptography-library-optional">Change the server’s cryptography library (optional)</a></li>
+<li class="toctree-l4"><a class="reference internal" href="#change-the-servers-cryptography-library-deprecated">Change the server’s cryptography library (deprecated)</a></li>
 <li class="toctree-l4"><a class="reference internal" href="#diagnostics">Diagnostics</a></li>
 <li class="toctree-l4"><a class="reference internal" href="#support">Support</a></li>
 </ul>
@@ -646,7 +648,7 @@
 </ul>
 </li>
 <li class="toctree-l2"><a class="reference internal" href="../FAQ.html#can-cryptpad-sync-documents-to-my-local-filesystem">Може ли CryptPad да синхронизира документи с моята локална файлова система?</a></li>
-<li class="toctree-l2"><a class="reference internal" href="../FAQ.html#what-is-the-relationship-between-cryptpad-and-onlyoffice">Каква е връзката между CryptPad и OnlyOffice?</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../FAQ.html#what-is-the-relationship-between-cryptpad-and-euro-office">What is the relationship between CryptPad and Euro-Office?</a></li>
 <li class="toctree-l2"><a class="reference internal" href="../FAQ.html#how-secure-is-cryptpad">Колко сигурен е CryptPad?</a></li>
 <li class="toctree-l2"><a class="reference internal" href="../FAQ.html#faq-for-cryptpad-fr">Често Задавани Въпроси за cryptpad.fr</a><ul>
 <li class="toctree-l3"><a class="reference internal" href="../FAQ.html#can-i-pay-for-my-subscription-without-a-card">Мога ли да платя абонамента си без карта?</a></li>
@@ -766,7 +768,7 @@
 <h3>Hardware<a class="headerlink" href="#hardware" title="Permalink to this heading">¶</a></h3>
 <p>The development team uses and recommends the following hardware requirements as a minimum on the host machine:</p>
 <ul class="simple">
-<li><p>Debian 12</p></li>
+<li><p>Debian 13</p></li>
 <li><p>2GB RAM</p></li>
 <li><p>2 CPUs</p></li>
 <li><p>20GB storage (depending on planned usage)</p></li>
@@ -811,16 +813,16 @@
 <p class="admonition-title">Note</p>
 <p>The development team recommends creating a dedicated user to install and run CryptPad in production rather than using the root user.</p>
 </div>
-<p>Clone the CryptPad repository</p>
-<div class="highlight-bash notranslate"><div class="highlight"><pre><span></span>git<span class="w"> </span>clone<span class="w"> </span>-b<span class="w"> </span><span class="m">2025</span>.12.0<span class="w"> </span>--depth<span class="w"> </span><span class="m">1</span><span class="w"> </span>https://github.com/cryptpad/cryptpad.git<span class="w"> </span>cryptpad
+<p>Clone the <a class="reference external" href="https://github.com/cryptpad/cryptpad/releases/latest">latest release</a> of the CryptPad repository</p>
+<div class="highlight-bash notranslate"><div class="highlight"><pre><span></span>git<span class="w"> </span>clone<span class="w"> </span>-b<span class="w"> </span><span class="m">2026</span>.10.2<span class="w"> </span>--depth<span class="w"> </span><span class="m">1</span><span class="w"> </span>https://github.com/cryptpad/cryptpad.git<span class="w"> </span>cryptpad
 </pre></div>
+</div>
+<div class="admonition note">
+<p class="admonition-title">Note</p>
+<p>Please note that the version number can differ from 2026.10.2 if the documentation is not up to date.</p>
 </div>
 <p>Move to the newly cloned repository</p>
 <div class="highlight-bash notranslate"><div class="highlight"><pre><span></span><span class="nb">cd</span><span class="w"> </span>cryptpad
-</pre></div>
-</div>
-<p>Switch to the latest published tag</p>
-<div class="highlight-bash notranslate"><div class="highlight"><pre><span></span>git<span class="w"> </span>checkout<span class="w"> </span><span class="m">2025</span>.12.0
 </pre></div>
 </div>
 <section id="dependencies">
@@ -830,21 +832,358 @@ npm<span class="w"> </span>run<span class="w"> </span>install:components
 </pre></div>
 </div>
 </section>
-<section id="onlyoffice-optional">
-<span id="admin-install-onlyoffice"></span><h4>OnlyOffice (optional)<a class="headerlink" href="#onlyoffice-optional" title="Permalink to this heading">¶</a></h4>
-<p>OnlyOffice applications (Spreadsheet, Document, and Presentation) are not bundled with CryptPad anymore. You can install/update OnlyOffice by running the installation script provided:</p>
-<div class="highlight-bash notranslate"><div class="highlight"><pre><span></span>./install-onlyoffice.sh
+<section id="euro-office-optional">
+<span id="admin-install-eurooffice"></span><h4>Euro-Office (optional)<a class="headerlink" href="#euro-office-optional" title="Permalink to this heading">¶</a></h4>
+<p>Euro-Office applications (Spreadsheet, Document, and Presentation) are not bundled with CryptPad anymore. You can install/update Euro-Office by running the installation script provided:</p>
+<div class="highlight-bash notranslate"><div class="highlight"><pre><span></span>./install-office.sh
 </pre></div>
 </div>
-<p>If you can not or do not want to use this script, it is also possible to <a class="reference internal" href="#admin-install-onlyoffice-manually"><span class="std std-ref">install OnlyOffice manually</span></a>.</p>
+<p>If you can not or do not want to use this script, it is also possible to <a class="reference internal" href="#admin-install-eurooffice-manually"><span class="std std-ref">install Euro-Office manually</span></a>.</p>
 </section>
 <section id="configuration">
 <h4>Configuration<a class="headerlink" href="#configuration" title="Permalink to this heading">¶</a></h4>
-<p>Copy the example configuration</p>
+<p>Copy the example configurations</p>
 <div class="highlight-bash notranslate"><div class="highlight"><pre><span></span>cp<span class="w"> </span>config/config.example.js<span class="w"> </span>config/config.js
+cp<span class="w"> </span>config/infra.example.js<span class="w"> </span>config/infra.js
 </pre></div>
 </div>
-<p>Please read the configuration file, and modify variables as needed. The <a class="reference internal" href="#admin-domain-config"><span class="std std-ref">domains</span></a> are particularly important.</p>
+<div class="admonition note">
+<p class="admonition-title">Note</p>
+<p>The configuration options are described below. Please however note that the <a class="reference internal" href="#admin-domain-config"><span class="std std-ref">domains</span></a> are particularly important.</p>
+</div>
+<ul>
+<li><p><code class="docutils literal notranslate"><span class="pre">config/config.js</span></code></p>
+<blockquote>
+<div><ul>
+<li><p><strong>Sessions</strong></p>
+<blockquote>
+<div><ul>
+<li><p><code class="docutils literal notranslate"><span class="pre">otpSessionExpiration</span></code>: in hours, default: 7 days.</p>
+<blockquote>
+<div><ul class="simple">
+<li><p>Accounts can be protected with an <strong>OTP</strong> (One Time Password) system to add a second authentication layer. Such accounts use a session with a given lifetime after which they are logged out and need to be re-authenticated. You can configure the lifetime of these sessions here.</p></li>
+</ul>
+</div></blockquote>
+</li>
+<li><p><code class="docutils literal notranslate"><span class="pre">enforceMFA</span></code>: to enforce multifactor authentication for all users. It can also be set up in the admin panel. Default to false.</p></li>
+</ul>
+</div></blockquote>
+</li>
+<li><p><strong>Privacy</strong></p>
+<blockquote>
+<div><ul>
+<li><p><code class="docutils literal notranslate"><span class="pre">logIP</span></code>: default: false</p>
+<blockquote>
+<div><ul class="simple">
+<li><p>Depending on where your instance is hosted, you may be required to log IP addresses of the users who make a change to a document. This setting allows you to do so. You can configure the logging system below in this config file. Setting this value to true will include a log for each websocket connection including this connection’s unique ID, the user public key and the IP.</p></li>
+</ul>
+<div class="admonition note">
+<p class="admonition-title">Note</p>
+<p>This option requires a log level of “<code class="docutils literal notranslate"><span class="pre">info</span></code>” or below.</p>
+</div>
+</div></blockquote>
+</li>
+</ul>
+</div></blockquote>
+</li>
+<li><p><strong>Administration</strong></p>
+<blockquote>
+<div><ul>
+<li><p><code class="docutils literal notranslate"><span class="pre">adminKeys</span></code>: default <code class="docutils literal notranslate"><span class="pre">[]</span></code></p>
+<blockquote>
+<div><ul class="simple">
+<li><p>CryptPad contains an administration panel. Its access is restricted to specific users using the following list and the management interface on the instance. To give access to the admin panel to a user account, just add their public signing key, which can be found on the settings page for registered users. Access can be revoked directly from the interface, unless you added the key in this parameter. Entries should be strings separated by a comma. Example:</p></li>
+</ul>
+<div class="highlight-js notranslate"><div class="highlight"><pre><span></span><span class="nx">adminKeys</span><span class="o">:</span><span class="w"> </span><span class="p">[</span>
+<span class="w">   </span><span class="s2">&quot;[cryptpad-user1@my.awesome.website/YZgXQxKR0Rcb6r6CmxHPdAGLVludrAF2lEnkbx1vVOo=]&quot;</span><span class="p">,</span>
+<span class="w">   </span><span class="s2">&quot;[cryptpad-user2@my.awesome.website/jA-9c5iNuG7SyxzGCjwJXVnk5NPfAOO8fQuQ0dC83RE=]&quot;</span><span class="p">,</span>
+<span class="p">];</span>
+</pre></div>
+</div>
+</div></blockquote>
+</li>
+</ul>
+</div></blockquote>
+</li>
+<li><p><strong>Storage</strong></p>
+<blockquote>
+<div><ul>
+<li><p><code class="docutils literal notranslate"><span class="pre">inactiveTime</span></code>: default: 90 days</p>
+<blockquote>
+<div><ul class="simple">
+<li><p>Pads that are not ‘<em>pinned</em>’ by any registered user can be set to expire after a configurable number of days of inactivity. The value can be changed or set to false to remove expiration. Expired pads can then be removed using a cron job calling the <code class="docutils literal notranslate"><span class="pre">evict-inactive.js</span></code> script with node</p></li>
+</ul>
+</div></blockquote>
+</li>
+<li><p><code class="docutils literal notranslate"><span class="pre">archiveRetentionTime</span></code>: default 15 days</p>
+<blockquote>
+<div><ul class="simple">
+<li><p>CryptPad archives some data instead of deleting it outright. This archived data still takes up space and so you’ll probably still want to remove these files after a brief period. <code class="docutils literal notranslate"><span class="pre">cryptpad/scripts/evict-archived.js</span></code> is intended to be run daily from a crontab or similar scheduling service. The intent with this feature is to provide a safety net in case of accidental deletion. Set this value to the number of days you’d like to retain archived data before it’s removed permanently.</p></li>
+</ul>
+</div></blockquote>
+</li>
+<li><p><code class="docutils literal notranslate"><span class="pre">accountRetentionTime</span></code>: default: infinite</p>
+<blockquote>
+<div><ul class="simple">
+<li><p>It’s possible to configure your instance to remove data stored on behalf of inactive accounts. Set ‘accountRetentionTime’ to the number of days an account can remain idle before its documents and other account data is removed. Leave this value commented out to preserve all data stored by user accounts regardless of inactivity.</p></li>
+</ul>
+</div></blockquote>
+</li>
+<li><p><code class="docutils literal notranslate"><span class="pre">disableIntegratedEviction</span></code>: default: false</p>
+<blockquote>
+<div><ul class="simple">
+<li><p>The server automatically runs the script responsible for removing inactive data according to your configured definition of inactivity. Set this value to <code class="docutils literal notranslate"><span class="pre">true</span></code> if you prefer not to remove inactive data, or if you prefer to do so manually using <code class="docutils literal notranslate"><span class="pre">scripts/evict-inactive.js</span></code>.</p></li>
+</ul>
+</div></blockquote>
+</li>
+<li><p><code class="docutils literal notranslate"><span class="pre">maxUploadSize</span></code>: default: 20 MB</p>
+<blockquote>
+<div><ul class="simple">
+<li><p>Max Upload Size (bytes) this sets the maximum size of any one file uploaded to the server. Anything larger than this size will be rejected defaults to 20MB if no value is provided</p></li>
+</ul>
+</div></blockquote>
+</li>
+<li><p><code class="docutils literal notranslate"><span class="pre">premiumUploadSize</span></code>: default: same as maxUploadSize</p>
+<blockquote>
+<div><ul class="simple">
+<li><p>Users with premium accounts (those with a plan included in their customLimit) can benefit from an increased upload size limit.</p></li>
+</ul>
+</div></blockquote>
+</li>
+</ul>
+</div></blockquote>
+</li>
+<li><p><strong>Database volumes</strong></p>
+<blockquote>
+<div><ul>
+<li><p><code class="docutils literal notranslate"><span class="pre">filePath</span></code></p>
+<blockquote>
+<div><ul class="simple">
+<li><p>CryptPad stores each document in an individual file on your hard drive. Specify a directory where files should be stored. It will be created automatically if it does not already exist.</p></li>
+</ul>
+</div></blockquote>
+</li>
+<li><p><code class="docutils literal notranslate"><span class="pre">archivePath</span></code></p>
+<blockquote>
+<div><ul class="simple">
+<li><p>CryptPad offers the ability to archive data for a configurable period before deleting it, allowing a means of recovering data in the event that it was deleted accidentally. To set the location of this archive directory to a custom value, change the path below:</p></li>
+</ul>
+</div></blockquote>
+</li>
+<li><p><code class="docutils literal notranslate"><span class="pre">pinPath</span></code></p>
+<blockquote>
+<div><ul class="simple">
+<li><p>CryptPad allows logged-in users to request that the server store particular documents indefinitely. This is called ‘pinning’. Pin requests are stored in a pin-store. The location of this store is defined here.</p></li>
+</ul>
+</div></blockquote>
+</li>
+<li><p><code class="docutils literal notranslate"><span class="pre">taskPath</span></code></p>
+<blockquote>
+<div><ul class="simple">
+<li><p>Custom location for the list of scheduled tasks</p></li>
+</ul>
+</div></blockquote>
+</li>
+<li><p><code class="docutils literal notranslate"><span class="pre">blockPath</span></code></p>
+<blockquote>
+<div><ul class="simple">
+<li><p>Custom location for users’ authenticated blocks</p></li>
+</ul>
+</div></blockquote>
+</li>
+<li><p><code class="docutils literal notranslate"><span class="pre">blobPath</span></code></p>
+<blockquote>
+<div><ul class="simple">
+<li><p>Custom location for uploaded encrypted files.</p></li>
+</ul>
+</div></blockquote>
+</li>
+<li><p><code class="docutils literal notranslate"><span class="pre">blobStagingPath</span></code></p>
+<blockquote>
+<div><ul class="simple">
+<li><p>CryptPad stores incomplete blobs in a “<em>staging</em>” area until they are fully uploaded.</p></li>
+</ul>
+</div></blockquote>
+</li>
+<li><p><code class="docutils literal notranslate"><span class="pre">decreePath</span></code></p>
+<blockquote>
+<div><ul class="simple">
+<li><p>Custom location for decrees (an append-only database for server-wide instruction, it is be used to change the color of the instance or to add new administrators or moderators for instance)</p></li>
+</ul>
+</div></blockquote>
+</li>
+<li><p><code class="docutils literal notranslate"><span class="pre">logPath</span></code></p>
+<blockquote>
+<div><ul class="simple">
+<li><p>Custom location for logs written in the disk. They are stored in a directory per year and per month.</p></li>
+</ul>
+</div></blockquote>
+</li>
+</ul>
+</div></blockquote>
+</li>
+<li><p><strong>Debugging/Logs</strong></p>
+<blockquote>
+<div><ul>
+<li><p><code class="docutils literal notranslate"><span class="pre">logToStdout</span></code>: default: false</p>
+<blockquote>
+<div><ul class="simple">
+<li><p>To write in the console as well what is logged by CryptPad (following the server configuration). It may be useful for developping/debugging.</p></li>
+</ul>
+</div></blockquote>
+</li>
+<li><p><code class="docutils literal notranslate"><span class="pre">logLevel</span></code>: default: ‘info’</p>
+<blockquote>
+<div><ul>
+<li><p>CryptPad can be configured to log more or less the various settings are listed below by order of importance</p>
+<blockquote>
+<div><ul class="simple">
+<li><p><code class="docutils literal notranslate"><span class="pre">silly</span></code></p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">verbose</span></code></p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">debug</span></code></p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">feedback</span></code></p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">info</span></code></p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">warn</span></code></p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">error</span></code></p></li>
+</ul>
+</div></blockquote>
+</li>
+</ul>
+<p>Choose the least important level of logging you wish to see. For example, a ‘<code class="docutils literal notranslate"><span class="pre">silly</span></code>’ <code class="docutils literal notranslate"><span class="pre">logLevel</span></code> will display everything, while ‘<code class="docutils literal notranslate"><span class="pre">info</span></code>’ will display ‘<code class="docutils literal notranslate"><span class="pre">info</span></code>’, ‘<code class="docutils literal notranslate"><span class="pre">warn</span></code>’, and ‘<code class="docutils literal notranslate"><span class="pre">error</span></code>’ logs This will affect both logging to the console and the disk.</p>
+</div></blockquote>
+</li>
+<li><p><code class="docutils literal notranslate"><span class="pre">logFeedback</span></code>: default: false</p>
+<blockquote>
+<div><ul>
+<li><p>Clients can use the <code class="docutils literal notranslate"><span class="pre">/settings/</span></code> app to opt out of usage feedback which informs the server of things like how much each app is being used, and whether certain clientside features are supported by the client’s browser. The intent is to provide feedback to the admin such that the service can be improved. Enable this with <code class="docutils literal notranslate"><span class="pre">true</span></code> and ignore feedback with <code class="docutils literal notranslate"><span class="pre">false</span></code> or by commenting the attribute.</p>
+<p>You will need to set your <code class="docutils literal notranslate"><span class="pre">logLevel</span></code> to include ‘<code class="docutils literal notranslate"><span class="pre">feedback</span></code>’. Set this to <code class="docutils literal notranslate"><span class="pre">false</span></code> if you’d like to exclude feedback from your logs.</p>
+</li>
+</ul>
+</div></blockquote>
+</li>
+</ul>
+</div></blockquote>
+</li>
+</ul>
+<p><span class="badge-new" data-icon="sparkles"><i data-lucide="sparkles"></i> New in version 2026.10.0</span></p>
+<ul>
+<li><p><strong>Server</strong></p>
+<blockquote>
+<div><ul>
+<li><p><code class="docutils literal notranslate"><span class="pre">maxWorkers</span></code>: default 2 for each node type</p>
+<blockquote>
+<div><blockquote>
+<div><ul class="simple">
+<li><p>CryptPad’s nodes will launch by default a number of workers equals to what is set in this file.
+Some host environments may have a very large number of cores available or you may want to limit how much computing power CryptPad can take. If so, set <code class="docutils literal notranslate"><span class="pre">maxWorkers.{type}</span></code> to a positive integer.</p></li>
+</ul>
+</div></blockquote>
+<div class="admonition note">
+<p class="admonition-title">Note</p>
+<p>If you are experiencing bottleneck in websocket connections while your server is not using all the available ressources for computations, you may want to increase the <code class="docutils literal notranslate"><span class="pre">maxWorkers</span></code> value for <code class="docutils literal notranslate"><span class="pre">http</span></code>.</p>
+</div>
+<p>For a node type to use every CPU cores, set it to the string “<code class="docutils literal notranslate"><span class="pre">default</span></code>”.</p>
+</div></blockquote>
+</li>
+</ul>
+</div></blockquote>
+<ul>
+<li><p><code class="docutils literal notranslate"><span class="pre">maxJobs</span></code>: default 10 for each node type</p>
+<blockquote>
+<div><ul class="simple">
+<li><p>The following option sets the max queue size for those workers, the syntax is the same as above. The default value for unset node type is 10.</p></li>
+</ul>
+</div></blockquote>
+</li>
+</ul>
+</li>
+<li><p><strong>Extra</strong></p>
+<blockquote>
+<div><ul>
+<li><p><code class="docutils literal notranslate"><span class="pre">installMethod</span></code>: default: ‘unspecified’</p>
+<blockquote>
+<div><ul class="simple">
+<li><p>If server telemetry is enabled, it is sent to the CryptPad team to voluntarily indicate the installation method (e.g., Docker).</p></li>
+</ul>
+</div></blockquote>
+</li>
+</ul>
+</div></blockquote>
+</li>
+</ul>
+</div></blockquote>
+</li>
+</ul>
+<p><span class="badge-new" data-icon="sparkles"><i data-lucide="sparkles"></i> New in version 2026.10.0</span></p>
+<ul>
+<li><p><code class="docutils literal notranslate"><span class="pre">config/infra.js</span></code></p>
+<blockquote>
+<div><ul>
+<li><p><code class="docutils literal notranslate"><span class="pre">public</span></code></p>
+<blockquote>
+<div><ul>
+<li><p>Contains the settings to access the server.</p>
+<blockquote>
+<div><ul>
+<li><p><code class="docutils literal notranslate"><span class="pre">origin</span></code></p>
+<blockquote>
+<div><ul class="simple">
+<li><p>The public URL of the instance (the client cannot be accessed from a different URL, it’s used for Content-Security-Policy)</p></li>
+</ul>
+</div></blockquote>
+</li>
+<li><p><code class="docutils literal notranslate"><span class="pre">sandboxOrigin</span></code></p>
+<blockquote>
+<div><ul class="simple">
+<li><p>The URL of the sandbox domain</p></li>
+</ul>
+</div></blockquote>
+</li>
+<li><p><code class="docutils literal notranslate"><span class="pre">httpHost</span></code>, <code class="docutils literal notranslate"><span class="pre">httpPort</span></code>, <code class="docutils literal notranslate"><span class="pre">httpSafePort</span></code></p>
+<blockquote>
+<div><ul class="simple">
+<li><p>The address and port of the Node.js http server. Those are the information than needs to be put in your reverse-proxy configuration if you are using one.</p></li>
+</ul>
+</div></blockquote>
+</li>
+</ul>
+</div></blockquote>
+</li>
+<li><p>And optional values:</p>
+<blockquote>
+<div><ul>
+<li><p><code class="docutils literal notranslate"><span class="pre">externalWebsocketURL</span></code>, <code class="docutils literal notranslate"><span class="pre">fileHost</span></code></p>
+<blockquote>
+<div><ul class="simple">
+<li><p>API server URLs if hosted on a different domain</p></li>
+</ul>
+</div></blockquote>
+</li>
+<li><p><code class="docutils literal notranslate"><span class="pre">httpServerId</span></code></p>
+<blockquote>
+<div><ul class="simple">
+<li><p>Only useful in multiserver case to specify which nodes run on a specific server (not implemented yet).</p></li>
+</ul>
+</div></blockquote>
+</li>
+</ul>
+</div></blockquote>
+</li>
+</ul>
+</div></blockquote>
+</li>
+</ul>
+<p>The following parameters define the internal server topology.</p>
+<p>CryptPad server has several types of nodes running with different purpose: <code class="docutils literal notranslate"><span class="pre">front</span></code>, <code class="docutils literal notranslate"><span class="pre">core</span></code>, <code class="docutils literal notranslate"><span class="pre">storage</span></code>, and <code class="docutils literal notranslate"><span class="pre">http</span></code>. <code class="docutils literal notranslate"><span class="pre">http</span></code> node is responsible for serving the client and redirects <code class="docutils literal notranslate"><span class="pre">http</span></code> authenticated user commands to its destination, it’s always running alone with the parameters specified above.</p>
+<p>However, other types of nodes can be run in different numbers depending on the load of the server for scalability. The default configuration spawns 2 nodes per type and should be sufficient for most purpose. To change it, you can add or remove configurations in the corresponding arrays. The specified information corresponds to a (authenticated) websocket channel that the node uses for intra-server communication.</p>
+<p>Note that <code class="docutils literal notranslate"><span class="pre">front</span></code> also serves a <code class="docutils literal notranslate"><span class="pre">http</span></code> server that need to be put in your reverse-proxy if you are using it to serve static content (see <a class="reference external" href="../docs/example-advanced.nginx.conf">example-advanced.nginx.conf</a>).</p>
+<div class="admonition warning">
+<p class="admonition-title">Warning</p>
+<p>Overlaps in <code class="docutils literal notranslate"><span class="pre">host</span></code>/<code class="docutils literal notranslate"><span class="pre">port</span></code> between nodes or nodes and <code class="docutils literal notranslate"><span class="pre">httpHost</span></code>/<code class="docutils literal notranslate"><span class="pre">httpPort</span></code>/<code class="docutils literal notranslate"><span class="pre">httpPorts</span></code> lead to a server start failure.</p>
+</div>
+</div></blockquote>
+</li>
+</ul>
 <p>As part of the installation process, be sure to read <a class="reference internal" href="customization.html#admin-customization"><span class="std std-ref">Instance customization</span></a> and to modify <code class="docutils literal notranslate"><span class="pre">customize/application_config.js</span></code> as some settings cannot be changed once user accounts have been created.</p>
 <p>The server can now be started with</p>
 <div class="highlight-bash notranslate"><div class="highlight"><pre><span></span>node<span class="w"> </span>server
@@ -906,35 +1245,29 @@ npm<span class="w"> </span>run<span class="w"> </span>install:components
 <p>While we still prefer <a class="reference internal" href="#admin-recommended-install"><span class="std std-ref">the recommended installation method</span></a>, Docker is now officially supported.</p>
 <p>We provide the following files in the CryptPad repository:</p>
 <ul class="simple">
-<li><p><code class="docutils literal notranslate"><span class="pre">.dockerignore</span></code> is useful to remove parts of the repository from the image (avoid making it use too much storage)</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">.dockerignore</span></code> is useful to remove parts of the repository from the image if you build it yourself (avoid making it use too much storage)</p></li>
 <li><p><code class="docutils literal notranslate"><span class="pre">Dockerfile</span></code> is used to build the Docker image itself</p></li>
-<li><p><code class="docutils literal notranslate"><span class="pre">docker-entrypoint.sh</span></code> allows to configure a few things (domain names and build static assets)</p></li>
-<li><p><code class="docutils literal notranslate"><span class="pre">docker-compose.yml</span></code> used to create a container using the image and keep it running</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">docker-entrypoint.sh</span></code> prepares the container with custom configurations (domain names and build static assets)</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">docker-compose.yml</span></code> is used to configure and create a container using the image and keep it running</p></li>
 </ul>
-<div class="admonition note">
-<p class="admonition-title">Note</p>
-<p>If you don't want to build your own images as explained below, you can also use the ones we publish on <a class="reference external" href="https://hub.docker.com/r/cryptpad/cryptpad/tags">Docker Hub</a>, directly from the <code class="docutils literal notranslate"><span class="pre">docker-compose.yml</span></code> file:</p>
+<p>CryptPad publishes docker images for its releases. You can find them on <a class="reference external" href="https://hub.docker.com/r/cryptpad/cryptpad/tags">Docker Hub</a>. These images can be used directly from the <code class="docutils literal notranslate"><span class="pre">docker-compose.yml</span></code> file <code class="docutils literal notranslate"><span class="pre">image</span></code> parameter:</p>
 <ul class="simple">
 <li><p><code class="docutils literal notranslate"><span class="pre">cryptpad/version-X.x.z</span></code> matches the official releases made on <a class="reference external" href="https://github.com/cryptpad/cryptpad/releases">GitHub</a></p></li>
 <li><p><code class="docutils literal notranslate"><span class="pre">cryptpad/latest</span></code> is the latest one published with the versioning scheme</p></li>
 </ul>
-</div>
+<p>To install an image, you can follow the following steps:</p>
 <ol class="arabic">
-<li><p>Build your own Docker image</p>
-<div class="highlight-docker notranslate"><div class="highlight"><pre><span></span>docker<span class="w"> </span>build<span class="w"> </span>-t<span class="w"> </span>cryptpad/cryptpad:local-latest<span class="w"> </span>.
-</pre></div>
-</div>
-</li>
+<li><p>Get our <code class="docutils literal notranslate"><span class="pre">docker-compose.yml</span></code> base from the <a class="reference external" href="https://raw.githubusercontent.com/cryptpad/cryptpad/refs/heads/main/docker-compose.yml">CryptPad repository</a></p></li>
 <li><p>Modify <code class="docutils literal notranslate"><span class="pre">docker-compose.yml</span></code> with your own values</p>
 <ul class="simple">
-<li><p><code class="docutils literal notranslate"><span class="pre">CPAD_MAIN_DOMAIN</span></code></p></li>
-<li><p><code class="docutils literal notranslate"><span class="pre">CPAD_SANDBOX_DOMAIN</span></code></p></li>
-<li><p><code class="docutils literal notranslate"><span class="pre">CPAD_INSTALL_ONLYOFFICE</span></code></p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">CPAD_MAIN_DOMAIN</span></code>: The main domain with the protocol and without trailing slash (for instance <code class="docutils literal notranslate"><span class="pre">https://cryptpad.example.com</span></code>). See <a class="reference internal" href="#admin-domain-config"><span class="std std-ref">domains</span></a> for more details</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">CPAD_SANDBOX_DOMAIN</span></code>: The sandbox domain, with the same syntax as above (for instance <code class="docutils literal notranslate"><span class="pre">https://sandbox.example.com</span></code>)</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">CPAD_INSTALL_OFFICE</span></code>: Uncomment this line to install our office applications (document, spreadsheet and presentation). It may take a few minutes the first time and requires you to accept the licence of office applications.</p></li>
 </ul>
 </li>
-<li><p>Set appropriate permissions</p>
-<div class="highlight-bash notranslate"><div class="highlight"><pre><span></span>mkdir<span class="w"> </span>-p<span class="w"> </span>data/<span class="o">{</span>blob,block,data,files<span class="o">}</span><span class="w"> </span>customize<span class="w"> </span>onlyoffice-dist<span class="w"> </span>onlyoffice-conf
-sudo<span class="w"> </span>chown<span class="w"> </span>-R<span class="w"> </span><span class="m">4001</span>:4001<span class="w"> </span>data<span class="w"> </span>customize<span class="w"> </span>onlyoffice-dist<span class="w"> </span>onlyoffice-conf
+<li><p>By default, CryptPad docker container runs as user and group <code class="docutils literal notranslate"><span class="pre">4001</span></code>. It requires you to create the folders and set appropriate permissions</p>
+<div class="highlight-bash notranslate"><div class="highlight"><pre><span></span>mkdir<span class="w"> </span>-p<span class="w"> </span>data/<span class="o">{</span>blob,block,data,files<span class="o">}</span><span class="w"> </span>customize<span class="w"> </span>onlyoffice-<span class="o">{</span>dist,conf<span class="o">}</span><span class="w"> </span>config
+sudo<span class="w"> </span>chown<span class="w"> </span>-R<span class="w"> </span><span class="m">4001</span>:4001<span class="w"> </span>data<span class="w"> </span>customize<span class="w"> </span>onlyoffice-<span class="o">{</span>dist,conf<span class="o">}</span><span class="w"> </span>config
 </pre></div>
 </div>
 </li>
@@ -949,24 +1282,21 @@ sudo<span class="w"> </span>chown<span class="w"> </span>-R<span class="w"> </sp
 </div>
 </li>
 </ol>
-<p>Note that you'll still need to follow the CryptPad configuration steps, especially <a class="reference internal" href="#admin-adminusers"><span class="std std-ref">Add other administrators</span></a>. To do that you can mount your <code class="docutils literal notranslate"><span class="pre">config.js</span></code> file as a Docker volume.</p>
-<blockquote>
-<div><div class="highlight-docker notranslate"><div class="highlight"><pre><span></span>volumes:
--<span class="w"> </span>./data/blob:/cryptpad/blob
--<span class="w"> </span>./data/block:/cryptpad/block
--<span class="w"> </span>./customize:/cryptpad/customize
--<span class="w"> </span>./data/data:/cryptpad/data
--<span class="w"> </span>./data/files:/cryptpad/datastore
--<span class="w"> </span>./onlyoffice-dist:/cryptpad/www/common/onlyoffice/dist
--<span class="w"> </span>./onlyoffice-conf:/cryptpad/onlyoffice-conf
--<span class="w"> </span>./config/config.js:/cryptpad/config/config.js
+<p>Running the container also creates configuration files <code class="docutils literal notranslate"><span class="pre">config.js</span></code> and <code class="docutils literal notranslate"><span class="pre">infra.js</span></code> in the <code class="docutils literal notranslate"><span class="pre">config/</span></code> directory if they don’t exist yet.
+Note that you'll still need to follow the <a class="reference internal" href="#admin-cryptpad-config"><span class="std std-ref">CryptPad configuration steps</span></a> except for the <a class="reference internal" href="#admin-domain-config"><span class="std std-ref">domain</span></a> part that is handled by docker compose.
+For further customization, you can follow the <a class="reference internal" href="customization.html#admin-customization"><span class="std std-ref">Instance customization guide</span></a>.</p>
+<div class="admonition note">
+<p class="admonition-title">Note</p>
+<p>You can also build your own docker image with the following command:</p>
+<div class="highlight-docker notranslate"><div class="highlight"><pre><span></span>docker<span class="w"> </span>build<span class="w"> </span>-t<span class="w"> </span>cryptpad/cryptpad:local-latest<span class="w"> </span>.
 </pre></div>
 </div>
-</div></blockquote>
+<p>Then, change the value of the <code class="docutils literal notranslate"><span class="pre">image</span></code> parameter in <code class="docutils literal notranslate"><span class="pre">docker-compose.yml</span></code> to <code class="docutils literal notranslate"><span class="pre">cryptpad/cryptpad:local-latest</span></code>.</p>
+</div>
 </section>
-<section id="install-onlyoffice-manually">
-<span id="admin-install-onlyoffice-manually"></span><h3>Install OnlyOffice manually<a class="headerlink" href="#install-onlyoffice-manually" title="Permalink to this heading">¶</a></h3>
-<p>It is easier to use the <a class="reference internal" href="#admin-install-onlyoffice"><span class="std std-ref">script</span></a> to install OnlyOffice. However, it is also possible to install OnlyOffice manually.</p>
+<section id="install-euro-office-manually">
+<span id="admin-install-eurooffice-manually"></span><h3>Install Euro-Office manually<a class="headerlink" href="#install-euro-office-manually" title="Permalink to this heading">¶</a></h3>
+<p>It is easier to use the <a class="reference internal" href="#admin-install-eurooffice"><span class="std std-ref">script</span></a> to install Euro-Office. However, it is also possible to install Euro-Office manually.</p>
 <p>For the first installation you need to clone <cite>onlyoffice-builds</cite> into your <cite>cryptpad</cite> folder:</p>
 <div class="highlight-bash notranslate"><div class="highlight"><pre><span></span>git<span class="w"> </span>clone<span class="w"> </span>--bare<span class="w"> </span>https://github.com/cryptpad/onlyoffice-builds.git
 </pre></div>
@@ -1020,7 +1350,7 @@ git<span class="w"> </span>checkout<span class="w"> </span>9d8b914a
 <h2>Install and configure Nginx<a class="headerlink" href="#install-and-configure-nginx" title="Permalink to this heading">¶</a></h2>
 <p>CryptPad’s application server handles active connections via websocket and serves static assets (HTML, Javascript, CSS, etc.). This basic configuration is designed to be very easy to configure for small to midsize instances (up to 3000 concurrent users). In a more demanding environment, the development team recommends <a class="reference external" href="https://nginx.org/en/linux_packages.html#Debian">Nginx</a> with our <a class="reference external" href="https://github.com/cryptpad/cryptpad/blob/main/docs/example-advanced.nginx.conf">advanced example configuration</a> for the following reasons:</p>
 <ol class="arabic simple">
-<li><p>Scale to many more users by serving static content with a more scalable web-server instead of the single-threaded NodeJS web-server that is built-in</p></li>
+<li><p>Scale to many more users by serving static content with a dedicated web-server instead of the NodeJS web-server that is built-in</p></li>
 <li><p>Allow the application server to focus exclusively on handling websocket connections</p></li>
 </ol>
 <div class="admonition warning">
@@ -1149,8 +1479,17 @@ contains at least:</p>
 <p>Updating to a newer version of the software in the future without re-running this command may result in outdated code.</p>
 </div>
 </section>
-<section id="change-the-servers-cryptography-library-optional">
-<span id="admin-change-crypto"></span><h3>Change the server’s cryptography library (optional)<a class="headerlink" href="#change-the-servers-cryptography-library-optional" title="Permalink to this heading">¶</a></h3>
+<section id="change-the-servers-cryptography-library-deprecated">
+<span id="admin-change-crypto"></span><h3>Change the server’s cryptography library (deprecated)<a class="headerlink" href="#change-the-servers-cryptography-library-deprecated" title="Permalink to this heading">¶</a></h3>
+<div class="admonition warning">
+<p class="admonition-title">Warning</p>
+<p>Since <cite>2026.10.0</cite>, this feature has been integrated in CryptPad, henceforth the plugin is <strong>deprecated</strong>. If you have installed it in a previous version, please remove the plugin. If you followed the following instructions in the past, you can run the following command:</p>
+<blockquote>
+<div><div class="highlight-bash notranslate"><div class="highlight"><pre><span></span><span class="o">[[</span><span class="w"> </span>-e<span class="w"> </span>lib/plugin/sodium/<span class="w"> </span><span class="o">]]</span><span class="w"> </span><span class="o">&amp;&amp;</span><span class="w"> </span>rm<span class="w"> </span>-fr<span class="w"> </span>lib/plugins/sodium/
+</pre></div>
+</div>
+</div></blockquote>
+</div>
 <p>In CryptPad, the server and client use the same cryptography library called <a class="reference external" href="https://github.com/dchest/tweetnacl-js">TweetNaCl</a>.
 This choice was made to keep the codebase simple, and to avoid introducing extra dependencies. However, this design shows its limitation on large-scale instances where the server-side cryptographic operations can be costly, thus slowing down the server.</p>
 <p>To alleviate this issue, CryptPad plugins can be used to replace the server's cryptographic library with a more computationally efficient one. For example, the flagship instance <a class="reference external" href="https://cryptpad.fr/">CryptPad.fr</a> uses the <a class="reference external" href="https://github.com/holepunchto/sodium-native">Sodium library</a> through our <a class="reference external" href="https://github.com/cryptpad/cryptpad-sodium-plugin">CryptPad Sodium plugin</a>. To install it, first download the plugin in the right location. Starting from the root of your CryptPad instance, do the following:</p>
@@ -1223,7 +1562,7 @@ npm<span class="w"> </span>ci
     <script type="text/javascript">
         var DOCUMENTATION_OPTIONS = {
             URL_ROOT:'../',
-            VERSION:'2026.5.0',
+            VERSION:'2026.10.2',
             LANGUAGE:'bg',
             COLLAPSE_INDEX:false,
             FILE_SUFFIX:'.html',

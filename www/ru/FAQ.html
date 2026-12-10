@@ -9,7 +9,7 @@
 
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   
-  <title>Часто задаваемые вопросы &mdash; документация CryptPad 2026.5.0</title>
+  <title>Часто задаваемые вопросы &mdash; документация CryptPad 2026.10.2</title>
   
 
   
@@ -60,7 +60,7 @@
             <a href="index.html" class="icon icon-home">
               <img src="_static/images/CryptPad_docs_logo.svg" class="logo" alt="Logo"/>
               <div class="icon-title">CryptPad</div>
-              <span class="release">Documentation 2026.5.0</span>
+              <span class="release">Documentation 2026.10.2</span>
             </a>
             
 <div role="search">
@@ -160,6 +160,7 @@
 <li class="toctree-l3"><a class="reference internal" href="user_guide/drive.html#display">Отображение</a></li>
 <li class="toctree-l3"><a class="reference internal" href="user_guide/drive.html#managing-documents">Управление документами</a><ul>
 <li class="toctree-l4"><a class="reference internal" href="user_guide/drive.html#folders">Папки</a></li>
+<li class="toctree-l4"><a class="reference internal" href="user_guide/drive.html#open-in">Open in</a></li>
 <li class="toctree-l4"><a class="reference internal" href="user_guide/drive.html#renaming">Переименование</a></li>
 <li class="toctree-l4"><a class="reference internal" href="user_guide/drive.html#deleting">Удаление</a></li>
 </ul>
@@ -167,7 +168,7 @@
 <li class="toctree-l3"><a class="reference internal" href="user_guide/drive.html#history">История</a></li>
 <li class="toctree-l3"><a class="reference internal" href="user_guide/drive.html#tags">Теги</a></li>
 <li class="toctree-l3"><a class="reference internal" href="user_guide/drive.html#templates">Шаблоны</a></li>
-<li class="toctree-l3"><a class="reference internal" href="user_guide/drive.html#storage-quota">Storage quota</a></li>
+<li class="toctree-l3"><a class="reference internal" href="user_guide/drive.html#storage-quota">Квота хранилища</a></li>
 </ul>
 </li>
 <li class="toctree-l2"><a class="reference internal" href="user_guide/collaboration.html">Совместная работа / Взаимодействие</a><ul>
@@ -308,6 +309,7 @@
 </li>
 <li class="toctree-l3"><a class="reference internal" href="user_guide/apps/diagram.html">Диаграмма</a><ul>
 <li class="toctree-l4"><a class="reference internal" href="user_guide/apps/diagram.html#documentation">Документация</a></li>
+<li class="toctree-l4"><a class="reference internal" href="user_guide/apps/diagram.html#themes">Themes</a></li>
 <li class="toctree-l4"><a class="reference internal" href="user_guide/apps/diagram.html#toolbars">Панели инструментов</a></li>
 <li class="toctree-l4"><a class="reference internal" href="user_guide/apps/diagram.html#import-export">Импорт/Экспорт</a><ul>
 <li class="toctree-l5"><a class="reference internal" href="user_guide/apps/diagram.html#cryptpad-toolbar">Панель инструментов CryptPad</a></li>
@@ -354,7 +356,7 @@
 <li class="toctree-l3"><a class="reference internal" href="admin_guide/installation.html#install-cryptpad">Install Cryptpad</a><ul>
 <li class="toctree-l4"><a class="reference internal" href="admin_guide/installation.html#recommended">Recommended</a><ul>
 <li class="toctree-l5"><a class="reference internal" href="admin_guide/installation.html#dependencies">Dependencies</a></li>
-<li class="toctree-l5"><a class="reference internal" href="admin_guide/installation.html#onlyoffice-optional">OnlyOffice (optional)</a></li>
+<li class="toctree-l5"><a class="reference internal" href="admin_guide/installation.html#euro-office-optional">Euro-Office (optional)</a></li>
 <li class="toctree-l5"><a class="reference internal" href="admin_guide/installation.html#configuration">Configuration</a></li>
 <li class="toctree-l5"><a class="reference internal" href="admin_guide/installation.html#daemonization">Daemonization</a></li>
 <li class="toctree-l5"><a class="reference internal" href="admin_guide/installation.html#systemd">Systemd</a></li>
@@ -362,7 +364,7 @@
 </ul>
 </li>
 <li class="toctree-l4"><a class="reference internal" href="admin_guide/installation.html#docker">Docker</a></li>
-<li class="toctree-l4"><a class="reference internal" href="admin_guide/installation.html#install-onlyoffice-manually">Install OnlyOffice manually</a></li>
+<li class="toctree-l4"><a class="reference internal" href="admin_guide/installation.html#install-euro-office-manually">Install Euro-Office manually</a></li>
 </ul>
 </li>
 <li class="toctree-l3"><a class="reference internal" href="admin_guide/installation.html#admin-domain-config">Domains</a></li>
@@ -372,7 +374,7 @@
 <li class="toctree-l4"><a class="reference internal" href="admin_guide/installation.html#add-other-administrators">Add other administrators</a></li>
 <li class="toctree-l4"><a class="reference internal" href="admin_guide/installation.html#configure-support-help-desk">Configure support help-desk</a></li>
 <li class="toctree-l4"><a class="reference internal" href="admin_guide/installation.html#build-static-pages-open-graph-metadata">Build static pages &amp; Open Graph metadata</a></li>
-<li class="toctree-l4"><a class="reference internal" href="admin_guide/installation.html#change-the-servers-cryptography-library-optional">Change the server’s cryptography library (optional)</a></li>
+<li class="toctree-l4"><a class="reference internal" href="admin_guide/installation.html#change-the-servers-cryptography-library-deprecated">Change the server’s cryptography library (deprecated)</a></li>
 <li class="toctree-l4"><a class="reference internal" href="admin_guide/installation.html#diagnostics">Diagnostics</a></li>
 <li class="toctree-l4"><a class="reference internal" href="admin_guide/installation.html#support">Support</a></li>
 </ul>
@@ -632,12 +634,12 @@
 </ul>
 </li>
 <li class="toctree-l2"><a class="reference internal" href="#i-forgot-my-password">Я забыл свой пароль</a></li>
-<li class="toctree-l2"><a class="reference internal" href="#how-to-import-export-to-from-another-platform">How to import/export to/from another platform?</a><ul>
+<li class="toctree-l2"><a class="reference internal" href="#how-to-import-export-to-from-another-platform">Как импортировать/экспортировать мои документы на/с другую(ой) платформу(ы)?</a><ul>
 <li class="toctree-l3"><a class="reference internal" href="#import-export-is-not-visible-in-the-file-menu">Импорт/экспорт не отображается в меню «Файл»</a></li>
-<li class="toctree-l3"><a class="reference internal" href="#document-application-import-export">Document application import/export</a></li>
-<li class="toctree-l3"><a class="reference internal" href="#presentation-application-import-export">Presentation application import/export</a></li>
-<li class="toctree-l3"><a class="reference internal" href="#spreadsheet-application-import-export">Spreadsheet application import/export</a></li>
-<li class="toctree-l3"><a class="reference internal" href="#rich-text-application-import-export">Rich text application import/export</a></li>
+<li class="toctree-l3"><a class="reference internal" href="#document-application-import-export">Импорт/экспорт текстовых документов (типа MS Word)</a></li>
+<li class="toctree-l3"><a class="reference internal" href="#presentation-application-import-export">Импорт/экспорт презентаций</a></li>
+<li class="toctree-l3"><a class="reference internal" href="#spreadsheet-application-import-export">Импорт/экспорт электронных таблиц</a></li>
+<li class="toctree-l3"><a class="reference internal" href="#rich-text-application-import-export">Импорт/экспорт текстовых документов c форматированием (RTF)</a></li>
 </ul>
 </li>
 <li class="toctree-l2"><a class="reference internal" href="#i-cannot-do-x-with-a-document-i-created">Я не могу сделать X с документом, который я создал</a></li>
@@ -646,7 +648,7 @@
 </ul>
 </li>
 <li class="toctree-l2"><a class="reference internal" href="#can-cryptpad-sync-documents-to-my-local-filesystem">Может ли CryptPad синхронизировать документы с моей локальной файловой системой?</a></li>
-<li class="toctree-l2"><a class="reference internal" href="#what-is-the-relationship-between-cryptpad-and-onlyoffice">Какова связь между CryptPad и OnlyOffice?</a></li>
+<li class="toctree-l2"><a class="reference internal" href="#what-is-the-relationship-between-cryptpad-and-euro-office">What is the relationship between CryptPad and Euro-Office?</a></li>
 <li class="toctree-l2"><a class="reference internal" href="#how-secure-is-cryptpad">Насколько безопасен CryptPad?</a></li>
 <li class="toctree-l2"><a class="reference internal" href="#faq-for-cryptpad-fr">Часто задаваемые вопросы по cryptpad.fr</a><ul>
 <li class="toctree-l3"><a class="reference internal" href="#can-i-pay-for-my-subscription-without-a-card">Могу ли я оплатить подписку без карты?</a></li>
@@ -759,9 +761,9 @@
 <ol class="arabic simple">
 <li><p>Проверьте список расширений ниже, отключите те, которые Вы установили, если они есть</p></li>
 <li><p>Попробуйте использовать браузер в режиме приватного окна и/или с отключенными расширениями</p></li>
-<li><p>Turn off any Virtual Private Network (VPN) and/or custom DNS filtering solution (NextDNS, AdGuard DNS...) you may use</p></li>
-<li><p>Try using a different browser. We recommend the latest versions of <a class="reference external" href="https://www.mozilla.org/en-US/firefox/new/">Firefox</a> or <a class="reference external" href="https://www.chromium.org/Home/">Chromium</a></p></li>
-<li><p>If the issues persist, please contact your instance <a class="reference internal" href="user_guide/support.html#support"><span class="std std-ref">Техподдержка</span></a></p></li>
+<li><p>Отключите любую виртуальную частную сеть (VPN) и/или пользовательское решение для фильтрации DNS (NextDNS, AdGuard DNS, ...), которые Вы используете</p></li>
+<li><p>Попробуйте использовать другой браузер. Мы рекомендуем последние версии <a class="reference external" href="https://www.firefox.com/ru/">Firefox</a> или <a class="reference external" href="https://www.chromium.org/Home/">Chromium</a></p></li>
+<li><p>Если проблемы сохраняются, обратитесь в локальную техподдержку <a class="reference internal" href="user_guide/support.html#support"><span class="std std-ref">Техподдержка</span></a></p></li>
 </ol>
 <section id="list-of-extensions-known-to-cause-issues-with-cryptpad">
 <h3>Список расширений, которые, как известно, вызывают проблемы с CryptPad<a class="headerlink" href="#list-of-extensions-known-to-cause-issues-with-cryptpad" title="Permalink to this heading">¶</a></h3>
@@ -786,7 +788,7 @@
 </ul>
 <div class="admonition note">
 <p class="admonition-title">Примечание</p>
-<p>If you identify issues with another extension please <a class="reference external" href="https://github.com/cryptpad/cryptpad/issues/new/choose">report it</a> to the development team</p>
+<p>Если Вы обнаружите проблемы с другим расширением, пожалуйста, <a class="reference external" href="https://github.com/cryptpad/cryptpad/issues/new/choose">сообщите об этом команде разработчиков</a></p>
 </div>
 </section>
 </section>
@@ -798,20 +800,20 @@
 <li><p>Находясь в учетной записи от которой утерян пароль, перейдите к: <strong>Меню пользователя</strong> (аватарка в правом верхнем углу) &gt; <i data-lucide='settings'></i> <strong>Настройки</strong> &gt; <i data-lucide='hard-drive'></i> <strong>CryptDrive</strong></p></li>
 <li><p>Нажмите кнопку <strong>Резервное копирование</strong>, чтобы скачать файл, содержащий ключи ко всем документам. (примечание: это отличается от <strong>Скачать мой Cryptdrive</strong>, которое сохраняет содержимое всех отдельных документов)</p></li>
 <li><p>В другом браузере зарегистрируйте новую учетную запись с известным паролем</p></li>
-<li><p>While logged in to the new account: <strong>User Menu</strong> (avatar at the top right) &gt; <i data-lucide='settings'></i> <strong>Settings</strong> &gt; <i data-lucide='hard-drive'></i> <strong>CryptDrive</strong> and click the <strong>Restore</strong> button</p></li>
+<li><p>Войдя в новую учётную запись: <strong>Меню пользователя</strong> (аватарка в правом верхнем углу) &gt; <i data-lucide='settings'></i> <strong>Настройки</strong> &gt; <i data-lucide='hard-drive'></i> <strong>КриптоДиск</strong> и нажмите кнопку <strong>Восстановить</strong></p></li>
 </ol>
 </section>
 <section id="how-to-import-export-to-from-another-platform">
-<h2>How to import/export to/from another platform?<a class="headerlink" href="#how-to-import-export-to-from-another-platform" title="Permalink to this heading">¶</a></h2>
-<p>Making CryptPad compatible with a wide range of document formats is an ongoing challenge for the development team. While work in this area is in progress, the methods below should help in importing and exporting to/from other widely used software.</p>
+<span id="faq-import-export"></span><h2>Как импортировать/экспортировать мои документы на/с другую(ой) платформу(ы)?<a class="headerlink" href="#how-to-import-export-to-from-another-platform" title="Permalink to this heading">¶</a></h2>
+<p>Обеспечение совместимости CryptPad с широким спектром форматов документов является сложной, постоянно изменяющейся задачей для команды разработчиков. Пока ведётся работа в этой области, приведённые ниже методы должны помочь в импорте и экспорте в / из другого широко используемого программного обеспечения.</p>
 <div class="admonition note">
 <p class="admonition-title">Примечание</p>
 <p>Простое копирование-вставка содержимого из существующего программного обеспечения в CryptPad - это простой первый шаг при импорте/экспорте. Пожалуйста, обратите внимание, что приведенные ниже методы импорта/экспорта могут значительно улучшить результаты.</p>
 </div>
-<p>It is possible to upload <strong>files</strong> to CryptPad for secure storage and sharing, however this does not make every file an editable CryptPad <strong>document</strong> right away. For this, you either have to:</p>
+<p>Можно загружать <strong>файлы</strong> в CryptPad для безопасного хранения и совместного использования, однако это не делает каждый файл редактируемым <strong>документом</strong> CryptPad. Для этого Вам придётся либо:</p>
 <ul class="simple">
-<li><p><code class="docutils literal notranslate"><span class="pre">Щелчок</span> <span class="pre">правой</span> <span class="pre">кнопкой</span> <span class="pre">мыши</span></code> по загруженному файлу &gt; <strong>Открыть в редакторе</strong>, или...</p></li>
-<li><p>Create a blank document and use the <i data-lucide='file'></i> <strong>File</strong> &gt; <i data-lucide='upload'></i> <strong>Import</strong> functionality in the appropriate CryptPad editor as explained below</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">Right</span> <span class="pre">click</span></code> on the uploaded file &gt; <strong>Open in</strong>, or...</p></li>
+<li><p>Создайте пустой документ и используйте функцию <i data-lucide='file'></i> <strong>Файл</strong> &gt; <i data-lucide='upload'></i> <strong>Импорт</strong> в соответствующем редакторе CryptPad, как описано ниже</p></li>
 </ul>
 <div class="admonition warning">
 <p class="admonition-title">Предупреждение</p>
@@ -824,67 +826,67 @@
 <p>Если у Вас возникнут какие-либо проблемы, пожалуйста, сначала проверьте <a class="reference internal" href="#faq-common-issues"><span class="std std-ref">Общие проблемы</span></a>. Если те инструкции не помогли, обратитесь к администраторам Вашего экземпляра через службу поддержки <a class="reference internal" href="user_guide/support.html#support"><span class="std std-ref">Техподдержка</span></a>. Предоставив им пример документа с помощью <a class="reference internal" href="user_guide/share_and_access.html#share-link"><span class="std std-ref">Поделиться ссылкой</span></a>.</p>
 <section id="import-export-is-not-visible-in-the-file-menu">
 <h3>Импорт/экспорт не отображается в меню «Файл»<a class="headerlink" href="#import-export-is-not-visible-in-the-file-menu" title="Permalink to this heading">¶</a></h3>
-<p>Для работы с электронными таблицами и расширенной обработки документов, Cryptpad интегрирует OnlyOffice. В результате на одном экране появляются две панели инструментов, каждая со своим собственным меню «Файл». Пожалуйста, обязательно проверьте оба меню при поиске авриантов импорта/экспорта.</p>
+<p>For spreadsheets and advanced document processing, Cryptpad integrates Euro-Office. As a result, there are two toolbars each with their own File menu on the same screen. Please make sure to check in both menus, when looking for import/export.</p>
 </section>
 <section id="document-application-import-export">
-<h3>Document application import/export<a class="headerlink" href="#document-application-import-export" title="Permalink to this heading">¶</a></h3>
-<p>The <a class="reference internal" href="user_guide/apps/document.html#app-documents"><span class="std std-ref">Документ</span></a> supported format are Microsoft Word <code class="docutils literal notranslate"><span class="pre">.docx</span></code> and OpenDocument <code class="docutils literal notranslate"><span class="pre">.odt</span></code>. These can both be exported from popular software such as Google Docs and LibreOffice Writer:</p>
+<h3>Импорт/экспорт текстовых документов (типа MS Word)<a class="headerlink" href="#document-application-import-export" title="Permalink to this heading">¶</a></h3>
+<p>Для импорта <a class="reference internal" href="user_guide/apps/document.html#app-documents"><span class="std std-ref">Документ</span></a> поддерживаются следующие форматы: Microsoft Word <code class="docutils literal notranslate"><span class="pre">.docx</span></code> и OpenDocument <code class="docutils literal notranslate"><span class="pre">.odt</span></code>. Они оба могут быть экспортированы из популярных программ, таких как Google Docs и LibreOffice Writer:</p>
 <ol class="arabic simple">
-<li><p>Export your document as <code class="docutils literal notranslate"><span class="pre">.docx</span></code> or <code class="docutils literal notranslate"><span class="pre">.odt</span></code> in your existing software</p></li>
-<li><p>Save the file to your computer</p></li>
-<li><p>Open a new <a class="reference internal" href="user_guide/apps/document.html#app-documents"><span class="std std-ref">Документ</span></a> file (or an existing one to replace the contents)</p></li>
-<li><p><i data-lucide='file'></i> <strong>File</strong> &gt; <i data-lucide='upload'></i> <strong>Import</strong> and select your file</p></li>
+<li><p>Экспортируйте Ваш документ как <code class="docutils literal notranslate"><span class="pre">.docx</span></code> или <code class="docutils literal notranslate"><span class="pre">.odt</span></code> из используемой Вами программы</p></li>
+<li><p>Сохраните файл на свой компьютер</p></li>
+<li><p>Откройте новый файл <a class="reference internal" href="user_guide/apps/document.html#app-documents"><span class="std std-ref">Документ</span></a> (или существующий, чтобы заменить содержимое того)</p></li>
+<li><p><i data-lucide='file'></i> <strong>Файл</strong> &gt; <i data-lucide='upload'></i> <strong>Импортировать</strong> и выберите нужный файл</p></li>
 </ol>
 <p>Для экспорта используйте <i data-lucide='file'></i> <strong>Файл</strong> &gt; <i data-lucide='download'></i> <strong>Экспорт</strong> и выберите формат:</p>
 <ul class="simple">
-<li><p>To use in Microsoft Word or Google Docs, select <code class="docutils literal notranslate"><span class="pre">.docx</span></code></p></li>
+<li><p>Чтобы использовать его в Microsoft Word или Google Docs, выберите <code class="docutils literal notranslate"><span class="pre">.docx</span></code></p></li>
 <li><p>Чтобы использовать его в LibreOffice Writer, выберите <code class="docutils literal notranslate"><span class="pre">.odt</span></code></p></li>
-<li><p>For cases where no further editing of the data is required after export (letters, reports, etc), select <code class="docutils literal notranslate"><span class="pre">.pdf</span></code></p></li>
-<li><p>For backup purposes or to share with a user on another CryptPad instance, select <code class="docutils literal notranslate"><span class="pre">.bin</span></code></p></li>
+<li><p>Для случаев, когда после экспорта не требуется дальнейшее редактирование данных (письма, отчеты и т. д.), выберите <code class="docutils literal notranslate"><span class="pre">.pdf</span></code></p></li>
+<li><p>Для целей резервного копирования или предоставления доступа пользователю на другом экземпляре CryptPad, выберите <code class="docutils literal notranslate"><span class="pre">.bin</span></code></p></li>
 </ul>
 </section>
 <section id="presentation-application-import-export">
-<h3>Presentation application import/export<a class="headerlink" href="#presentation-application-import-export" title="Permalink to this heading">¶</a></h3>
-<p>The <a class="reference internal" href="user_guide/apps/presentation.html#app-presentation"><span class="std std-ref">Презентация</span></a> supported format are Microsoft PowerPoint <code class="docutils literal notranslate"><span class="pre">.pptx</span></code> and OpenDocument <code class="docutils literal notranslate"><span class="pre">.odp</span></code>. These can both be exported from popular software such as Google Slides and LibreOffice Impress:</p>
+<h3>Импорт/экспорт презентаций<a class="headerlink" href="#presentation-application-import-export" title="Permalink to this heading">¶</a></h3>
+<p>Для импорта <a class="reference internal" href="user_guide/apps/presentation.html#app-presentation"><span class="std std-ref">Презентация</span></a> поддерживаются следующие форматы: Microsoft PowerPoint <code class="docutils literal notranslate"><span class="pre">.pptx</span></code> и OpenDocument <code class="docutils literal notranslate"><span class="pre">.odp</span></code>. Они оба могут быть экспортированы из популярных программ, таких как Google Slides и LibreOffice Impress:</p>
 <ol class="arabic simple">
-<li><p>Export your document as <code class="docutils literal notranslate"><span class="pre">.pptx</span></code> or <code class="docutils literal notranslate"><span class="pre">.odp</span></code> in your existing software</p></li>
-<li><p>Save the file to your computer</p></li>
-<li><p>Open a new <a class="reference internal" href="user_guide/apps/presentation.html#app-presentation"><span class="std std-ref">Презентация</span></a> document (or an existing one to replace the contents)</p></li>
-<li><p><i data-lucide='file'></i> <strong>File</strong> &gt; <i data-lucide='upload'></i> <strong>Import</strong> and select your file</p></li>
+<li><p>Экспортируйте Ваш документ как <code class="docutils literal notranslate"><span class="pre">.pptx</span></code> или <code class="docutils literal notranslate"><span class="pre">.odp</span></code> в существующем программном обеспечении</p></li>
+<li><p>Сохраните файл на свой компьютер</p></li>
+<li><p>Откройте новый документ <a class="reference internal" href="user_guide/apps/presentation.html#app-presentation"><span class="std std-ref">Презентация</span></a> (или существующий, чтобы заменить содержимое в нём)</p></li>
+<li><p><i data-lucide='file'></i> <strong>Файл</strong> &gt; <i data-lucide='upload'></i> <strong>Импортировать</strong> и выберите нужный файл</p></li>
 </ol>
 <p>Для экспорта используйте <i data-lucide='file'></i> <strong>Файл</strong> &gt; <i data-lucide='download'></i> <strong>Экспорт</strong> и выберите формат:</p>
 <ul class="simple">
-<li><p>To use in Microsoft PowerPoint or Google Slides, select <code class="docutils literal notranslate"><span class="pre">.pptx</span></code></p></li>
-<li><p>To use in LibreOffice Impress, select <code class="docutils literal notranslate"><span class="pre">.odp</span></code></p></li>
-<li><p>For cases where no further editing of the data is required after export (presentations, reports, etc), select <code class="docutils literal notranslate"><span class="pre">.pdf</span></code></p></li>
-<li><p>For backup purposes or to share with a user on another CryptPad instance, select <code class="docutils literal notranslate"><span class="pre">.bin</span></code></p></li>
+<li><p>Чтобы использовать в Microsoft PowerPoint или Google Презентациях, выберите <code class="docutils literal notranslate"><span class="pre">.pptx</span></code></p></li>
+<li><p>Для использования в LibreOffice Impress выберите <code class="docutils literal notranslate"><span class="pre">.odp</span></code></p></li>
+<li><p>Для случаев, когда после экспорта не требуется дальнейшее редактирование данных (презентации, отчёты и т. д.), выберите <code class="docutils literal notranslate"><span class="pre">.pdf</span></code></p></li>
+<li><p>Для целей резервного копирования или предоставления доступа пользователю на другом экземпляре CryptPad, выберите <code class="docutils literal notranslate"><span class="pre">.bin</span></code></p></li>
 </ul>
 </section>
 <section id="spreadsheet-application-import-export">
-<h3>Spreadsheet application import/export<a class="headerlink" href="#spreadsheet-application-import-export" title="Permalink to this heading">¶</a></h3>
-<p>The <a class="reference internal" href="user_guide/apps/sheets.html#app-sheets"><span class="std std-ref">Таблица</span></a> supported format are Microsoft Excel <code class="docutils literal notranslate"><span class="pre">.xlsx</span></code> and OpenDocument <code class="docutils literal notranslate"><span class="pre">.ods</span></code>. These can both be exported from popular software such as Google Sheets and LibreOffice Calc:</p>
+<h3>Импорт/экспорт электронных таблиц<a class="headerlink" href="#spreadsheet-application-import-export" title="Permalink to this heading">¶</a></h3>
+<p>Для импорта <a class="reference internal" href="user_guide/apps/sheets.html#app-sheets"><span class="std std-ref">Таблица</span></a> поддерживаются форматы Microsoft Excel <code class="docutils literal notranslate"><span class="pre">.xlsx</span></code> и OpenDocument <code class="docutils literal notranslate"><span class="pre">.ods</span></code>. Оба они могут быть экспортированы из популярных программ, таких как Google Sheets и LibreOffice Calc:</p>
 <ol class="arabic simple">
-<li><p>Export your document as <code class="docutils literal notranslate"><span class="pre">.xlsx</span></code> or <code class="docutils literal notranslate"><span class="pre">.ods</span></code> in your existing software</p></li>
-<li><p>Save the file to your computer</p></li>
-<li><p>Open a new <a class="reference internal" href="user_guide/apps/sheets.html#app-sheets"><span class="std std-ref">Таблица</span></a> document (or an existing one to replace the contents)</p></li>
-<li><p><i data-lucide='file'></i> <strong>File</strong> &gt; <i data-lucide='upload'></i> <strong>Import</strong> and select your file</p></li>
+<li><p>Экспортируйте ваш документ как <code class="docutils literal notranslate"><span class="pre">.xlsx</span></code> или <code class="docutils literal notranslate"><span class="pre">.ods</span></code> в существующем программном обеспечении</p></li>
+<li><p>Сохраните файл на свой компьютер</p></li>
+<li><p>Откройте новый документ <a class="reference internal" href="user_guide/apps/sheets.html#app-sheets"><span class="std std-ref">Таблица</span></a> (или существующий, чтобы заменить содержимое)</p></li>
+<li><p><i data-lucide='file'></i> <strong>Файл</strong> &gt; <i data-lucide='upload'></i> <strong>Импортировать</strong> и выберите нужный файл</p></li>
 </ol>
 <p>Для экспорта используйте <i data-lucide='file'></i> <strong>Файл</strong> &gt; <i data-lucide='download'></i> <strong>Экспорт</strong> и выберите формат:</p>
 <ul class="simple">
-<li><p>To use in Microsoft Excel or Google sheets, select <code class="docutils literal notranslate"><span class="pre">.xlsx</span></code></p></li>
-<li><p>To use in LibreOffice Calc, select <code class="docutils literal notranslate"><span class="pre">.ods</span></code></p></li>
-<li><p>For cases where no further editing of the data is required after export (presentations, reports, etc), select <code class="docutils literal notranslate"><span class="pre">.pdf</span></code></p></li>
-<li><p>For backup purposes or to share with a user on another CryptPad instance, select <code class="docutils literal notranslate"><span class="pre">.bin</span></code></p></li>
+<li><p>Для использования в таблицах Microsoft Excel или Google выберите <code class="docutils literal notranslate"><span class="pre">.xlsx</span></code></p></li>
+<li><p>Для использования в LibreOffice Calc выберите <code class="docutils literal notranslate"><span class="pre">.ods</span></code></p></li>
+<li><p>Для случаев, когда после экспорта не требуется дальнейшее редактирование данных (презентации, отчёты и т. д.), выберите <code class="docutils literal notranslate"><span class="pre">.pdf</span></code></p></li>
+<li><p>Для целей резервного копирования или предоставления доступа пользователю на другом экземпляре CryptPad, выберите <code class="docutils literal notranslate"><span class="pre">.bin</span></code></p></li>
 </ul>
 </section>
 <section id="rich-text-application-import-export">
-<h3>Rich text application import/export<a class="headerlink" href="#rich-text-application-import-export" title="Permalink to this heading">¶</a></h3>
+<h3>Импорт/экспорт текстовых документов c форматированием (RTF)<a class="headerlink" href="#rich-text-application-import-export" title="Permalink to this heading">¶</a></h3>
 <p><a class="reference internal" href="user_guide/apps/richtext.html#app-rich-text"><span class="std std-ref">Документ</span></a> поддерживает формат HTML для импорта/экспорта:</p>
 <ol class="arabic simple">
-<li><p>Export your document as HTML in your existing software</p></li>
-<li><p>Save the file to your computer</p></li>
-<li><p>Open a new <a class="reference internal" href="user_guide/apps/richtext.html#app-rich-text"><span class="std std-ref">Документ</span></a> document on CryptPad (or an existing one to replace the contents)</p></li>
-<li><p><i data-lucide='file'></i> <strong>File</strong> &gt; <i data-lucide='upload'></i> <strong>Import</strong> and select your file</p></li>
+<li><p>Экспортируйте свой документ в формате HTML в имеющемся у Вас программном обеспечении</p></li>
+<li><p>Сохраните файл на свой компьютер</p></li>
+<li><p>Откройте новый документ <a class="reference internal" href="user_guide/apps/richtext.html#app-rich-text"><span class="std std-ref">Документ</span></a> на CryptPad (или существующий, чтобы заменить содержимое в нём)</p></li>
+<li><p><i data-lucide='file'></i> <strong>Файл</strong> &gt; <i data-lucide='upload'></i> <strong>Импортировать</strong> и выберите нужный файл</p></li>
 </ol>
 <p>Для экспорта используйте <i data-lucide='file'></i> <strong>Файл</strong> &gt; <i data-lucide='download'></i> <strong>Экспорт</strong> и выберите <code class="docutils literal notranslate"><span class="pre">.doc</span></code> в качестве формата.</p>
 </section>
@@ -893,10 +895,10 @@
 <h2>Я не могу сделать X с документом, который я создал<a class="headerlink" href="#i-cannot-do-x-with-a-document-i-created" title="Permalink to this heading">¶</a></h2>
 <p>Некоторые функции на CryptPad ограничены <a class="reference internal" href="user_guide/share_and_access.html#owners"><span class="std std-ref">владельцами документов</span></a>. Это включает в себя:</p>
 <ul class="simple">
-<li><p>Enabling an <a class="reference internal" href="user_guide/share_and_access.html#access-list"><span class="std std-ref">access list</span></a></p></li>
-<li><p>Enabling a password</p></li>
-<li><p>Adding or removing other owners</p></li>
-<li><p>Destroying the document</p></li>
+<li><p>Включение <a class="reference internal" href="user_guide/share_and_access.html#access-list"><span class="std std-ref">списка доступа</span></a></p></li>
+<li><p>Включение пароля</p></li>
+<li><p>Добавление или удаление других владельцев</p></li>
+<li><p>Уничтожение документа</p></li>
 </ul>
 <p>Право собственности на документ устанавливается при <a class="reference internal" href="user_guide/apps/general.html#new-document"><span class="std std-ref">создании</span></a> и не может быть изменено впоследствии, если документ создается без владельца.</p>
 <p>Команда разработчиков рассматривает возможность устранения этого различия в будущем. В то же время безопасным вариантом по умолчанию является «владение» всеми созданными вами документами, чтобы сохранить полный контроль над ними, включая возможность их уничтожения.</p>
@@ -908,8 +910,8 @@
 <h3>Вы планируете сделать приложение?<a class="headerlink" href="#are-you-planning-to-make-an-app" title="Permalink to this heading">¶</a></h3>
 <p>Мы не планируем создание специального мобильного приложения по следующим причинам:</p>
 <ul class="simple">
-<li><p>It would dramatically increase the amount of code that has to be developed and maintained, effectively creating other &quot;versions&quot; of CryptPad for iOS and Android</p></li>
-<li><p>CryptPad is open source and can be hosted by anyone who wants to offer the service. Therefore, users of a mobile application would have to specify which <a class="reference internal" href="user_guide/instances.html#cryptpad-instances"><span class="std std-ref">CryptPad instance</span></a> they want to connect to, which would be confusing. To complicate things further, each instance may be running a different version of the software, depending on whether or not the latest updates were applied by the administrators</p></li>
+<li><p>Это резко увеличило бы объём кода, который необходимо разрабатывать и поддерживать, фактически создав другие «версии» CryptPad для iOS и Android</p></li>
+<li><p>CryptPad имеет открытый исходный код и его может захостить любой, кто хочет предложить услугу. Поэтому пользователям мобильного приложения придётся указывать, к какому <a class="reference internal" href="user_guide/instances.html#cryptpad-instances"><span class="std std-ref">экземпляру CryptPad</span></a> они хотят подключиться, что может привести к путанице. Ещё больше усложняет ситуацию то, что на каждом экземпляре может работать другая версия программного обеспечения, в зависимости от того, установлены ли последние обновления администраторами</p></li>
 </ul>
 <p>Чтобы решить эти проблемы, команда разработчиков работает над превращением CryptPad в &quot;Прогрессивное веб-приложение&quot;(&quot;Progressive Web App&quot;). Это означает, что его можно использовать на мобильных устройствах через веб-браузер, и оно будет вести себя как приложение, оставаясь тем же программным обеспечением, которое работает в настольных браузерах. Преимущество этого заключается в том, что каждый экземпляр CryptPad превращается в поставщика веб-приложений, а не возлагает бремя выбора правильного экземпляра на пользователя.</p>
 </section>
@@ -918,9 +920,9 @@
 <h2>Может ли CryptPad синхронизировать документы с моей локальной файловой системой?<a class="headerlink" href="#can-cryptpad-sync-documents-to-my-local-filesystem" title="Permalink to this heading">¶</a></h2>
 <p>Способ шифрования, используемый в настоящее время в CryptPad, не позволяет синхронизировать с локальной файловой системой. Однако эта функция регулярно запрашивается, поэтому команда разработчиков надеется сделать ее доступной в будущем.</p>
 </section>
-<section id="what-is-the-relationship-between-cryptpad-and-onlyoffice">
-<span id="faq-oointegration"></span><h2>Какова связь между CryptPad и OnlyOffice?<a class="headerlink" href="#what-is-the-relationship-between-cryptpad-and-onlyoffice" title="Permalink to this heading">¶</a></h2>
-<p>The CryptPad <a class="reference internal" href="user_guide/apps/document.html#app-documents"><span class="std std-ref">Документ</span></a>, <a class="reference internal" href="user_guide/apps/presentation.html#app-presentation"><span class="std std-ref">Презентация</span></a> &amp; <a class="reference internal" href="user_guide/apps/sheets.html#app-sheets"><span class="std std-ref">Таблица</span></a> applications are an <a class="reference external" href="https://www.onlyoffice.com/en/office-suite.aspx">OnlyOffice Docs</a> integration. However, this only concerns the client-side code, CryptPad does not make use of the OnlyOffice Document Server. CryptPad's encrypted collaboration, used for document, presentation &amp; spreadsheets and other applications, is completely different from the encryption system used in parts of upstream OnlyOffice. Some of CryptPad's file format conversion tools are based on OnlyOffice code, but substantial work has been done to make it run in the browser rather than on the server, therefore avoiding the need to reveal the contents of users' documents when converting.</p>
+<section id="what-is-the-relationship-between-cryptpad-and-euro-office">
+<span id="faq-oointegration"></span><h2>What is the relationship between CryptPad and Euro-Office?<a class="headerlink" href="#what-is-the-relationship-between-cryptpad-and-euro-office" title="Permalink to this heading">¶</a></h2>
+<p>CryptPad-приложения <a class="reference internal" href="user_guide/apps/document.html#app-documents"><span class="std std-ref">Документ</span></a>, <a class="reference internal" href="user_guide/apps/presentation.html#app-presentation"><span class="std std-ref">Презентация</span></a> и <a class="reference internal" href="user_guide/apps/sheets.html#app-sheets"><span class="std std-ref">Таблица</span></a> являются интеграцией <a class="reference external" href="https://www.onlyoffice.com/ru/office-suite.aspx">OnlyOffice Docs</a> . Однако, это касается только кода на стороне клиента: CryptPad не использует Cервер Документов OnlyOffice. Зашифрованная совместная работа CryptPad, используемая для документов, презентаций, электронных таблиц и других приложений, полностью отличается от системы шифрования, используемой в некоторых частях OnlyOffice. Некоторые из инструментов преобразования форматов файлов CryptPad основаны на коде OnlyOffice, но была проделана значительная работа, чтобы он работал в браузере, а не на сервере, что позволяет избежать необходимости раскрывать содержимое пользовательских документов при конвертации.</p>
 </section>
 <section id="how-secure-is-cryptpad">
 <h2>Насколько безопасен CryptPad?<a class="headerlink" href="#how-secure-is-cryptpad" title="Permalink to this heading">¶</a></h2>
@@ -1001,7 +1003,7 @@
     <script type="text/javascript">
         var DOCUMENTATION_OPTIONS = {
             URL_ROOT:'./',
-            VERSION:'2026.5.0',
+            VERSION:'2026.10.2',
             LANGUAGE:'ru',
             COLLAPSE_INDEX:false,
             FILE_SUFFIX:'.html',

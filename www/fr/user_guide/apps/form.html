@@ -9,7 +9,7 @@
 
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   
-  <title>Formulaire &mdash; Documentation CryptPad 2026.5.0</title>
+  <title>Formulaire &mdash; Documentation CryptPad 2026.10.2</title>
   
 
   
@@ -38,7 +38,7 @@
     <link rel="index" title="Index" href="../../genindex.html" />
     <link rel="search" title="Recherche" href="../../search.html" />
     <link rel="next" title="Kanban" href="kanban.html" />
-    <link rel="prev" title="Présentation" href="slides.html" /> 
+    <link rel="prev" title="Slides markdown" href="slides.html" /> 
 
   
   <script src="../../_static/js/modernizr.min.js"></script>
@@ -60,7 +60,7 @@
             <a href="../../index.html" class="icon icon-home">
               <img src="../../_static/images/CryptPad_docs_logo.svg" class="logo" alt="Logo"/>
               <div class="icon-title">CryptPad</div>
-              <span class="release">Documentation 2026.5.0</span>
+              <span class="release">Documentation 2026.10.2</span>
             </a>
             
 <div role="search">
@@ -160,6 +160,7 @@
 <li class="toctree-l3"><a class="reference internal" href="../drive.html#display">Affichage</a></li>
 <li class="toctree-l3"><a class="reference internal" href="../drive.html#managing-documents">Gestion des documents</a><ul>
 <li class="toctree-l4"><a class="reference internal" href="../drive.html#folders">Dossiers</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../drive.html#open-in">Ouvrir avec</a></li>
 <li class="toctree-l4"><a class="reference internal" href="../drive.html#renaming">Renommer</a></li>
 <li class="toctree-l4"><a class="reference internal" href="../drive.html#deleting">Supprimer</a></li>
 </ul>
@@ -167,7 +168,7 @@
 <li class="toctree-l3"><a class="reference internal" href="../drive.html#history">Historique</a></li>
 <li class="toctree-l3"><a class="reference internal" href="../drive.html#tags">Mots-Clés</a></li>
 <li class="toctree-l3"><a class="reference internal" href="../drive.html#templates">Modèles</a></li>
-<li class="toctree-l3"><a class="reference internal" href="../drive.html#storage-quota">Storage quota</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../drive.html#storage-quota">Quota de stockage</a></li>
 </ul>
 </li>
 <li class="toctree-l2"><a class="reference internal" href="../collaboration.html">Collaboration / Social</a><ul>
@@ -275,7 +276,7 @@
 <li class="toctree-l4"><a class="reference internal" href="code.html#lightbox">Galerie</a></li>
 </ul>
 </li>
-<li class="toctree-l3"><a class="reference internal" href="slides.html">Présentation</a><ul>
+<li class="toctree-l3"><a class="reference internal" href="slides.html">Slides markdown</a><ul>
 <li class="toctree-l4"><a class="reference internal" href="slides.html#toolbar">Barre d'outils</a></li>
 <li class="toctree-l4"><a class="reference internal" href="slides.html#writing-slides-with-markdown">Rédaction en Markdown</a></li>
 <li class="toctree-l4"><a class="reference internal" href="slides.html#theme">Thème</a></li>
@@ -308,6 +309,7 @@
 </li>
 <li class="toctree-l3"><a class="reference internal" href="diagram.html">Diagramme</a><ul>
 <li class="toctree-l4"><a class="reference internal" href="diagram.html#documentation">Documentation</a></li>
+<li class="toctree-l4"><a class="reference internal" href="diagram.html#themes">Thèmes</a></li>
 <li class="toctree-l4"><a class="reference internal" href="diagram.html#toolbars">Barre d'outils</a></li>
 <li class="toctree-l4"><a class="reference internal" href="diagram.html#import-export">Importer/Exporter</a><ul>
 <li class="toctree-l5"><a class="reference internal" href="diagram.html#cryptpad-toolbar">Barre d'outils CryptPad</a></li>
@@ -354,7 +356,7 @@
 <li class="toctree-l3"><a class="reference internal" href="../../admin_guide/installation.html#install-cryptpad">Install Cryptpad</a><ul>
 <li class="toctree-l4"><a class="reference internal" href="../../admin_guide/installation.html#recommended">Recommended</a><ul>
 <li class="toctree-l5"><a class="reference internal" href="../../admin_guide/installation.html#dependencies">Dependencies</a></li>
-<li class="toctree-l5"><a class="reference internal" href="../../admin_guide/installation.html#onlyoffice-optional">OnlyOffice (optional)</a></li>
+<li class="toctree-l5"><a class="reference internal" href="../../admin_guide/installation.html#euro-office-optional">Euro-Office (optional)</a></li>
 <li class="toctree-l5"><a class="reference internal" href="../../admin_guide/installation.html#configuration">Configuration</a></li>
 <li class="toctree-l5"><a class="reference internal" href="../../admin_guide/installation.html#daemonization">Daemonization</a></li>
 <li class="toctree-l5"><a class="reference internal" href="../../admin_guide/installation.html#systemd">Systemd</a></li>
@@ -362,7 +364,7 @@
 </ul>
 </li>
 <li class="toctree-l4"><a class="reference internal" href="../../admin_guide/installation.html#docker">Docker</a></li>
-<li class="toctree-l4"><a class="reference internal" href="../../admin_guide/installation.html#install-onlyoffice-manually">Install OnlyOffice manually</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../admin_guide/installation.html#install-euro-office-manually">Install Euro-Office manually</a></li>
 </ul>
 </li>
 <li class="toctree-l3"><a class="reference internal" href="../../admin_guide/installation.html#admin-domain-config">Domains</a></li>
@@ -372,7 +374,7 @@
 <li class="toctree-l4"><a class="reference internal" href="../../admin_guide/installation.html#add-other-administrators">Add other administrators</a></li>
 <li class="toctree-l4"><a class="reference internal" href="../../admin_guide/installation.html#configure-support-help-desk">Configure support help-desk</a></li>
 <li class="toctree-l4"><a class="reference internal" href="../../admin_guide/installation.html#build-static-pages-open-graph-metadata">Build static pages &amp; Open Graph metadata</a></li>
-<li class="toctree-l4"><a class="reference internal" href="../../admin_guide/installation.html#change-the-servers-cryptography-library-optional">Change the server’s cryptography library (optional)</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../admin_guide/installation.html#change-the-servers-cryptography-library-deprecated">Change the server’s cryptography library (deprecated)</a></li>
 <li class="toctree-l4"><a class="reference internal" href="../../admin_guide/installation.html#diagnostics">Diagnostics</a></li>
 <li class="toctree-l4"><a class="reference internal" href="../../admin_guide/installation.html#support">Support</a></li>
 </ul>
@@ -646,7 +648,7 @@
 </ul>
 </li>
 <li class="toctree-l2"><a class="reference internal" href="../../FAQ.html#can-cryptpad-sync-documents-to-my-local-filesystem">CryptPad peut-il synchroniser des documents avec mon ordinateur ?</a></li>
-<li class="toctree-l2"><a class="reference internal" href="../../FAQ.html#what-is-the-relationship-between-cryptpad-and-onlyoffice">Quelle est la relation entre CryptPad et OnlyOffice ?</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../FAQ.html#what-is-the-relationship-between-cryptpad-and-euro-office">What is the relationship between CryptPad and Euro-Office?</a></li>
 <li class="toctree-l2"><a class="reference internal" href="../../FAQ.html#how-secure-is-cryptpad">À quel point CryptPad est sécurisé ?</a></li>
 <li class="toctree-l2"><a class="reference internal" href="../../FAQ.html#faq-for-cryptpad-fr">FAQ pour cryptpad.fr</a><ul>
 <li class="toctree-l3"><a class="reference internal" href="../../FAQ.html#can-i-pay-for-my-subscription-without-a-card">Puis-je payer mon abonnement sans utiliser de carte ?</a></li>
@@ -796,7 +798,7 @@
 <li><p>Dans l'éditeur, utilisez les boutons <i data-lucide='plus'></i> <strong>Ajouter</strong> entre les questions, ou la liste au bas du formulaire, pour ajouter une <i data-lucide='cp-form-conditional'></i> <strong>Section conditionnelle</strong>.</p></li>
 <li><p>Vérifier qu'au moins une question <a class="reference internal" href="#form-q-choice"><span class="std std-ref"> Choix</span></a> ou <a class="reference internal" href="#form-q-checkbox"><span class="std std-ref"> Cases</span></a> est placée avant la section (un message sera affiché si ce n'es pas le cas). Seules les questions placées <em>avant</em> la section peuvent être utilisées dans les conditions.</p></li>
 <li><p>Ajouter du contenu (texte de description, questions) à la section en utilisant le bouton <i data-lucide='plus'></i> <strong>Ajouter</strong> ou en faisant glisser les questions dans la zone de la section.</p></li>
-<li><p>Définir certaines conditions à l'aide des menus de sélection. Les conditions ET doivent toutes être vraies ensemble, seule une des conditions OU doit être vraie.</p></li>
+<li><p>Set some conditions using the selection menus. AND conditions must all be true together, only one of the OR conditions needs to be true.</p></li>
 <li><p>Sur la page des participant·es, la section ne s'affiche que si les conditions sont remplies.</p></li>
 </ol>
 </section>
@@ -949,7 +951,7 @@
 </div></blockquote>
 </section>
 <section id="editing-after-submission">
-<h4>Modifier les réponses après l'envoi<a class="headerlink" href="#editing-after-submission" title="Lien permanent vers cette rubrique">¶</a></h4>
+<span id="form-editing-after-submission"></span><h4>Modifier les réponses après l'envoi<a class="headerlink" href="#editing-after-submission" title="Lien permanent vers cette rubrique">¶</a></h4>
 <ul class="simple">
 <li><p>Une seule fois : les participant·es peuvent remplir le questionnaire une seule fois et ne peuvent pas modifier ou supprimer leurs réponses après les avoir envoyées.</p></li>
 <li><p>Une seule fois et modifier/supprimer : les participant·es peuvent répondre au questionnaire une seule fois mais sont autorisé·es à modifier ou supprimer leurs réponses après les avoir envoyées.</p></li>
@@ -981,6 +983,10 @@
 <section id="responses">
 <h3>Réponses<a class="headerlink" href="#responses" title="Lien permanent vers cette rubrique">¶</a></h3>
 <p>Les notifications concernant de nouvelles réponses sont envoyées à la ou au <em>propriétaire</em> du questionnaire avec le système de notifications intégrées.</p>
+<div class="admonition note">
+<p class="admonition-title">Note</p>
+<p>Merci de noter que le ou la <a class="reference internal" href="../share_and_access.html#owners"><span class="std std-ref">propriétaire</span></a> du formulaire peut supprimer les réponses. Les utilisateur·ices ajouté·es comme co-propriétaires peuvent voir les réponses mais ne peuvent pas les supprimer. Les participant·es peuvent toujours modifier ou supprimer leurs propres réponses si cela est autorisé par le paramètre de <a class="reference internal" href="#form-editing-after-submission"><span class="std std-ref">modification après l’envoi</span></a>.</p>
+</div>
 </section>
 <section id="advanced-use-cases">
 <h3>Usages avancés<a class="headerlink" href="#advanced-use-cases" title="Lien permanent vers cette rubrique">¶</a></h3>
@@ -1018,7 +1024,7 @@
         <a href="kanban.html" class="btn btn-neutral float-right" title="Kanban" accesskey="n" rel="next"><i data-lucide="circle-chevron-right" aria-hidden="true"></i></a>
       
       
-        <a href="slides.html" class="btn btn-neutral" title="Présentation" accesskey="p" rel="prev"><i data-lucide="circle-chevron-left" aria-hidden="true"></i></a>
+        <a href="slides.html" class="btn btn-neutral" title="Slides markdown" accesskey="p" rel="prev"><i data-lucide="circle-chevron-left" aria-hidden="true"></i></a>
       
     </div>
   
@@ -1052,7 +1058,7 @@
     <script type="text/javascript">
         var DOCUMENTATION_OPTIONS = {
             URL_ROOT:'../../',
-            VERSION:'2026.5.0',
+            VERSION:'2026.10.2',
             LANGUAGE:'fr',
             COLLAPSE_INDEX:false,
             FILE_SUFFIX:'.html',

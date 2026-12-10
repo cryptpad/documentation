@@ -9,7 +9,7 @@
 
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   
-  <title>CryptDrive &mdash; CryptPad 2026.5.0 文档</title>
+  <title>CryptDrive &mdash; CryptPad 2026.10.2 文档</title>
   
 
   
@@ -60,7 +60,7 @@
             <a href="../index.html" class="icon icon-home">
               <img src="../_static/images/CryptPad_docs_logo.svg" class="logo" alt="Logo"/>
               <div class="icon-title">CryptPad</div>
-              <span class="release">Documentation 2026.5.0</span>
+              <span class="release">Documentation 2026.10.2</span>
             </a>
             
 <div role="search">
@@ -160,6 +160,7 @@
 <li class="toctree-l3"><a class="reference internal" href="#display">顯示方式</a></li>
 <li class="toctree-l3"><a class="reference internal" href="#managing-documents">管理文件</a><ul>
 <li class="toctree-l4"><a class="reference internal" href="#folders">資料夾</a></li>
+<li class="toctree-l4"><a class="reference internal" href="#open-in">Open in</a></li>
 <li class="toctree-l4"><a class="reference internal" href="#renaming">重新命名</a></li>
 <li class="toctree-l4"><a class="reference internal" href="#deleting">刪除</a></li>
 </ul>
@@ -308,6 +309,7 @@
 </li>
 <li class="toctree-l3"><a class="reference internal" href="apps/diagram.html">圖表</a><ul>
 <li class="toctree-l4"><a class="reference internal" href="apps/diagram.html#documentation">說明文件</a></li>
+<li class="toctree-l4"><a class="reference internal" href="apps/diagram.html#themes">Themes</a></li>
 <li class="toctree-l4"><a class="reference internal" href="apps/diagram.html#toolbars">工具列</a></li>
 <li class="toctree-l4"><a class="reference internal" href="apps/diagram.html#import-export">匯入/匯出</a><ul>
 <li class="toctree-l5"><a class="reference internal" href="apps/diagram.html#cryptpad-toolbar">CryptPad 工具列</a></li>
@@ -354,7 +356,7 @@
 <li class="toctree-l3"><a class="reference internal" href="../admin_guide/installation.html#install-cryptpad">Install Cryptpad</a><ul>
 <li class="toctree-l4"><a class="reference internal" href="../admin_guide/installation.html#recommended">Recommended</a><ul>
 <li class="toctree-l5"><a class="reference internal" href="../admin_guide/installation.html#dependencies">Dependencies</a></li>
-<li class="toctree-l5"><a class="reference internal" href="../admin_guide/installation.html#onlyoffice-optional">OnlyOffice (optional)</a></li>
+<li class="toctree-l5"><a class="reference internal" href="../admin_guide/installation.html#euro-office-optional">Euro-Office (optional)</a></li>
 <li class="toctree-l5"><a class="reference internal" href="../admin_guide/installation.html#configuration">Configuration</a></li>
 <li class="toctree-l5"><a class="reference internal" href="../admin_guide/installation.html#daemonization">Daemonization</a></li>
 <li class="toctree-l5"><a class="reference internal" href="../admin_guide/installation.html#systemd">Systemd</a></li>
@@ -362,7 +364,7 @@
 </ul>
 </li>
 <li class="toctree-l4"><a class="reference internal" href="../admin_guide/installation.html#docker">Docker</a></li>
-<li class="toctree-l4"><a class="reference internal" href="../admin_guide/installation.html#install-onlyoffice-manually">Install OnlyOffice manually</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../admin_guide/installation.html#install-euro-office-manually">Install Euro-Office manually</a></li>
 </ul>
 </li>
 <li class="toctree-l3"><a class="reference internal" href="../admin_guide/installation.html#admin-domain-config">Domains</a></li>
@@ -372,7 +374,7 @@
 <li class="toctree-l4"><a class="reference internal" href="../admin_guide/installation.html#add-other-administrators">Add other administrators</a></li>
 <li class="toctree-l4"><a class="reference internal" href="../admin_guide/installation.html#configure-support-help-desk">Configure support help-desk</a></li>
 <li class="toctree-l4"><a class="reference internal" href="../admin_guide/installation.html#build-static-pages-open-graph-metadata">Build static pages &amp; Open Graph metadata</a></li>
-<li class="toctree-l4"><a class="reference internal" href="../admin_guide/installation.html#change-the-servers-cryptography-library-optional">Change the server’s cryptography library (optional)</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../admin_guide/installation.html#change-the-servers-cryptography-library-deprecated">Change the server’s cryptography library (deprecated)</a></li>
 <li class="toctree-l4"><a class="reference internal" href="../admin_guide/installation.html#diagnostics">Diagnostics</a></li>
 <li class="toctree-l4"><a class="reference internal" href="../admin_guide/installation.html#support">Support</a></li>
 </ul>
@@ -646,7 +648,7 @@
 </ul>
 </li>
 <li class="toctree-l2"><a class="reference internal" href="../FAQ.html#can-cryptpad-sync-documents-to-my-local-filesystem">CryptPad 可以與本機檔案系統同步嗎？</a></li>
-<li class="toctree-l2"><a class="reference internal" href="../FAQ.html#what-is-the-relationship-between-cryptpad-and-onlyoffice">CryptPad 與 OnlyOffice 的關係為何？</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../FAQ.html#what-is-the-relationship-between-cryptpad-and-euro-office">What is the relationship between CryptPad and Euro-Office?</a></li>
 <li class="toctree-l2"><a class="reference internal" href="../FAQ.html#how-secure-is-cryptpad">CryptPad 有多安全？</a></li>
 <li class="toctree-l2"><a class="reference internal" href="../FAQ.html#faq-for-cryptpad-fr">cryptpad.fr 常見問題</a><ul>
 <li class="toctree-l3"><a class="reference internal" href="../FAQ.html#can-i-pay-for-my-subscription-without-a-card">訂閱可以不用信用卡付款嗎？</a></li>
@@ -764,16 +766,16 @@
 <span id="drive-display"></span><h2>顯示方式<a class="headerlink" href="#display" title="此标题的永久链接">¶</a></h2>
 <p>雲端硬碟中的文件可以 <i data-lucide='list'></i> 清單或 <i data-lucide='layout-grid'></i> 網格方式顯示。若要切換，請使用雲端硬碟工具列右側（頭像下方）的按鈕。</p>
 <p>在網格模式下，CryptPad 可顯示文件縮圖。此功能可在 <a class="reference internal" href="user_account.html#user-settings-cryptdrive"><span class="std std-ref">使用者設定</span></a> 中開啟。</p>
-<figure class="align-default" id="id5">
+<figure class="align-default" id="id6">
 <img alt="../_images/drive-grid.png" class="screenshot" src="../_images/drive-grid.png" />
 <figcaption>
-<p><span class="caption-text">CryptDrive 網格檢視。</span><a class="headerlink" href="#id5" title="此图像的永久链接">¶</a></p>
+<p><span class="caption-text">CryptDrive 網格檢視。</span><a class="headerlink" href="#id6" title="此图像的永久链接">¶</a></p>
 </figcaption>
 </figure>
-<figure class="align-default" id="id6">
+<figure class="align-default" id="id7">
 <img alt="../_images/drive-list.png" class="screenshot" src="../_images/drive-list.png" />
 <figcaption>
-<p><span class="caption-text">CryptDrive 清單檢視。</span><a class="headerlink" href="#id6" title="此图像的永久链接">¶</a></p>
+<p><span class="caption-text">CryptDrive 清單檢視。</span><a class="headerlink" href="#id7" title="此图像的永久链接">¶</a></p>
 </figcaption>
 </figure>
 </section>
@@ -791,12 +793,32 @@
 <p>建立資料夾後，可從雲端硬碟拖曳文件加入其中，也可在資料夾之間拖曳搬移檔案。可利用左側邊欄的樹狀結構，將檔案拖放到目標位置。</p>
 <p>若要變更資料夾顏色：</p>
 <ul class="simple">
-<li><p>在資料夾上 <code class="docutils literal notranslate"><span class="pre">Right</span> <span class="pre">click</span></code> &gt; <i data-lucide='palette'></i> <strong>變更顏色</strong>。</p></li>
+<li><p>在資料夾上 <code class="docutils literal notranslate"><span class="pre">按滑鼠右鍵</span></code> &gt; <i data-lucide='palette'></i> <strong>變更顏色</strong>。</p></li>
 </ul>
 <p>若要分享資料夾及其所有內容：</p>
 <ul class="simple">
 <li><p>在資料夾上 <code class="docutils literal notranslate"><span class="pre">按滑鼠右鍵</span></code> &gt; <i data-lucide='share2'></i> <strong>分享</strong>。該資料夾會轉為 <a class="reference internal" href="share_and_access.html#shared-folders"><span class="std std-ref">共用資料夾</span></a>。</p></li>
 </ul>
+</section>
+<section id="open-in">
+<span id="id2"></span><h3>Open in<a class="headerlink" href="#open-in" title="此标题的永久链接">¶</a></h3>
+<p>Files uploaded to CryptDrive are stored as static files for secure storage and sharing. Compatible files can be converted into editable CryptPad documents with <strong>Open in</strong>:</p>
+<ol class="arabic simple">
+<li><p>Upload the file to CryptDrive.</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">Right</span> <span class="pre">click</span></code> on the file &gt; <strong>Open in</strong> &gt; select the application.</p></li>
+</ol>
+<p>This converts the uploaded file into a collaborative document that can be edited real-time in the selected CryptPad application.</p>
+<p><strong>Open in</strong> is available for:</p>
+<ul class="simple">
+<li><p><a class="reference internal" href="apps/document.html#app-documents"><span class="std std-ref">文件</span></a>: Microsoft Word <code class="docutils literal notranslate"><span class="pre">.docx</span></code> and OpenDocument <code class="docutils literal notranslate"><span class="pre">.odt</span></code></p></li>
+<li><p><a class="reference internal" href="apps/presentation.html#app-presentation"><span class="std std-ref">簡報</span></a>: Microsoft PowerPoint <code class="docutils literal notranslate"><span class="pre">.pptx</span></code> and OpenDocument <code class="docutils literal notranslate"><span class="pre">.odp</span></code></p></li>
+<li><p><a class="reference internal" href="apps/sheets.html#app-sheets"><span class="std std-ref">試算表</span></a>: Microsoft Excel <code class="docutils literal notranslate"><span class="pre">.xlsx</span></code> and OpenDocument <code class="docutils literal notranslate"><span class="pre">.ods</span></code></p></li>
+<li><p><a class="reference internal" href="apps/code.html#app-code"><span class="std std-ref">程式碼 / Markdown</span></a>: plain text files</p></li>
+</ul>
+<div class="admonition note">
+<p class="admonition-title">备注</p>
+<p>Alternatively, create a blank document and use <i data-lucide='file'></i> <strong>File</strong> &gt; <i data-lucide='upload'></i> <strong>Import</strong> in the appropriate application. For further details and known limitations, please see <a class="reference internal" href="../FAQ.html#faq-import-export"><span class="std std-ref">如何與其他平台匯入／匯出？</span></a>.</p>
+</div>
 </section>
 <section id="renaming">
 <h3>重新命名<a class="headerlink" href="#renaming" title="此标题的永久链接">¶</a></h3>
@@ -816,7 +838,7 @@
 <p><i data-lucide='flag'></i> 圖示表示該文件在您雲端硬碟中的標題與其他使用者看到的不同。</p>
 </section>
 <section id="deleting">
-<span id="id2"></span><h3>刪除<a class="headerlink" href="#deleting" title="此标题的永久链接">¶</a></h3>
+<span id="id3"></span><h3>刪除<a class="headerlink" href="#deleting" title="此标题的永久链接">¶</a></h3>
 <p>在 CryptPad 上刪除文件有兩種方式：</p>
 <ul class="simple">
 <li><p><i data-lucide='trash2'></i> <strong>移除</strong> 文件表示文件不再顯示於雲端硬碟，但仍保留在資料庫中。其他已儲存此文件的使用者，其雲端硬碟中仍會保留。可透過 <a class="reference internal" href="#drive-history"><span class="std std-ref">歷史紀錄</span></a> 在雲端硬碟中還原。</p></li>
@@ -838,8 +860,8 @@
 </ul>
 <p>若要清空垃圾桶：</p>
 <ul class="simple">
-<li><p>在雲端硬碟左側的 <i data-lucide='trash2'></i> <strong>垃圾桶**分頁上 ``Right click`` &gt; |trash-o| **清空垃圾桶</strong>。</p></li>
-<li><p>點選 <i data-lucide='trash2'></i> <strong>垃圾桶**分頁進入垃圾桶 &gt; |trash-o| **清空垃圾桶</strong>。</p></li>
+<li><p>在雲端硬碟左側的 <i data-lucide='trash2'></i> <strong>垃圾桶</strong> 分頁上 <code class="docutils literal notranslate"><span class="pre">按滑鼠右鍵</span></code> &gt; <i data-lucide='trash'></i> <strong>清空垃圾桶</strong>。</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">點選</span></code> <i data-lucide='trash2'></i> <strong>垃圾桶</strong> 分頁進入垃圾桶 &gt; <i data-lucide='trash'></i> <strong>清空垃圾桶</strong>。</p></li>
 </ul>
 <p>清空垃圾桶時，若您是垃圾桶中部分文件的 <a class="reference internal" href="share_and_access.html#owners"><span class="std std-ref">擁有者</span></a>，系統會詢問您要 <strong>移除</strong> 還是 <strong>銷毀</strong> 這些文件。</p>
 <p>若要 <strong>銷毀</strong> 文件且不先放入垃圾桶：</p>
@@ -867,7 +889,7 @@
 </div>
 </section>
 <section id="tags">
-<span id="id3"></span><h2>標籤<a class="headerlink" href="#tags" title="此标题的永久链接">¶</a></h2>
+<span id="id4"></span><h2>標籤<a class="headerlink" href="#tags" title="此标题的永久链接">¶</a></h2>
 <p><span class="badge-user" data-icon="user"><i data-lucide="user"></i> 已登入使用者</span></p>
 <p>可用標籤將文件歸入多個分類。您的標籤不會被其他使用者看到。</p>
 <p>雲端硬碟中的 <i data-lucide='hash'></i> <strong>標籤</strong> 分頁會顯示所有使用中的標籤及其對應文件。</p>
@@ -885,7 +907,7 @@
 <p>此時只會顯示所有選取文件共有的標籤。新增或移除的標籤會套用到所有已選取的文件。</p>
 </section>
 <section id="templates">
-<span id="id4"></span><h2>範本<a class="headerlink" href="#templates" title="此标题的永久链接">¶</a></h2>
+<span id="id5"></span><h2>範本<a class="headerlink" href="#templates" title="此标题的永久链接">¶</a></h2>
 <p><span class="badge-user" data-icon="user"><i data-lucide="user"></i> 已登入使用者</span></p>
 <p>範本提供可重複使用的起點，用來建立結構類似的文件，例如發票、信箋、報告等。</p>
 <p>若要建立範本：</p>
@@ -969,7 +991,7 @@
     <script type="text/javascript">
         var DOCUMENTATION_OPTIONS = {
             URL_ROOT:'../',
-            VERSION:'2026.5.0',
+            VERSION:'2026.10.2',
             LANGUAGE:'zh-Hant',
             COLLAPSE_INDEX:false,
             FILE_SUFFIX:'.html',
