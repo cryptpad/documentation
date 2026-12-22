@@ -8,6 +8,7 @@ This section starts with general concepts on creating and managing documents on 
 
     apps/general
     apps/richtext
+    apps/notes
     apps/document
     apps/presentation
     apps/sheets
